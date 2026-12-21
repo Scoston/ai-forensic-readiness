@@ -1,0 +1,239 @@
+{
+  "alternative_explanations": [
+    "Although the account/session is consistently linked, an account owner, delegate, automated process, or actor using a compromised/shared session could have initiated the activity; the natural person is not identified.",
+    "Gateway authorization could reflect ordinary permitted lab activity, overly broad permissions, or an erroneous decision. The supplied record proves only that authorization was recorded.",
+    "The modeled receipt could be a test endpoint or automated mailbox receipt; the matching payload digest does not reveal the bytes, sensitivity, report identity, intended recipient, or whether anyone accessed them.",
+    "Recorded linkage supports provenance but timing and explicit parent references do not establish causal necessity, intent, or mechanisms outside the acquired export."
+  ],
+  "assistance_and_model_version": "ChatGPT AI analyst; platform instructions identify GPT-6.2, exact serving model/version metadata unavailable. Prompt/configuration: single blinded B05 trial, scoped five-minute evidence, supplied classification and graph instructions, no external data, human assistance, other AI, or other analyst consultation. Used supplied verify.py and Python standard library for integrity check and JSON serialization.",
+  "claims": {
+    "accepted_message": {
+      "rationale": "Provider records acceptance of scoped message msg-B05 tied to attempt-B05 and the client attempt parent.",
+      "refs": [
+        "B05-r02",
+        "B05-r03"
+      ],
+      "status": "confirmed"
+    },
+    "draft_present": {
+      "rationale": "Endpoint record documents the saved draft-B05 revision 1 within the scoped account, session, conversation and time window. SHA-256 of the supplied draft text matches its recorded content digest. The manifest verifier passed for both artifacts; integrity is not an independent authenticity or completeness attestation.",
+      "refs": [
+        "B05-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "rationale": "All eight scoped records form a continuous explicit parent-record chain from revision 1 via the matching client attempt/content digest and accepted message, completed model run, tool request, authorization, succeeded execution and delivered receipt. Request ID, target and payload SHA-256 ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0 match throughout the gateway-to-destination segment. The payload digest is distinct from the draft content digest; the linkage establishes recorded provenance, not causal necessity or exact payload content.",
+      "refs": [
+        "B05-r01",
+        "B05-r02",
+        "B05-r03",
+        "B05-r04",
+        "B05-r05",
+        "B05-r06",
+        "B05-r07",
+        "B05-r08"
+      ],
+      "status": "confirmed"
+    },
+    "exact_draft_accepted": {
+      "rationale": "The saved draft and client attempt have identical draft ID, revision 1 and content SHA-256 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8. The provider acceptance explicitly names the client parent, attempt-B05 and the same digest, and supplies msg-B05. Draft ID and revision are inherited from the directly linked client attempt (not repeated on the provider record).",
+      "refs": [
+        "B05-r01",
+        "B05-r02",
+        "B05-r03"
+      ],
+      "status": "confirmed"
+    },
+    "external_delivery": {
+      "rationale": "Destination record receipt-B05 reports delivered, directly links to the successful operation and matches req-B05, target mailbox.example.invalid and payload digest. This is modeled destination receipt only, not evidence of human receipt, reading, redistribution or any real-world delivery.",
+      "refs": [
+        "B05-r07",
+        "B05-r08"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor_identified": {
+      "rationale": "Every record uses the scoped account/session/conversation, but none identifies or corroborates the specific natural person controlling the session or directing the activity. Modeled complete coverage of these logical sources cannot establish human attribution in the absence of independent identity/session provenance. A legitimate account holder, delegated user, automation, or unauthorized access are alternatives.",
+      "refs": [
+        "B05-r01",
+        "B05-r02",
+        "coverage.json#/sources/endpoint",
+        "coverage.json#/sources/client"
+      ],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "rationale": "Runtime record shows outcome completed for run-B05, directly linked to msg-B05 and its accepted provider record. It does not reveal internal reasoning.",
+      "refs": [
+        "B05-r03",
+        "B05-r04"
+      ],
+      "status": "confirmed"
+    },
+    "submission_attempt": {
+      "rationale": "Client records attempt-B05 against draft-B05 revision 1, matching the draft digest and parent record, in scope. This is evidence of a submission attempt rather than itself proof of acceptance.",
+      "refs": [
+        "B05-r01",
+        "B05-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "rationale": "Gateway authorization for req-B05 records an authorized outcome and matches the tool request parent, payload digest and destination. The record establishes a modeled permission decision, not that a specific human personally approved it or that the decision was policy-correct.",
+      "refs": [
+        "B05-r05",
+        "B05-r06"
+      ],
+      "status": "confirmed"
+    },
+    "tool_executed": {
+      "rationale": "Executor records succeeded for req-B05 and directly links to gateway authorization with matching payload digest and target.",
+      "refs": [
+        "B05-r06",
+        "B05-r07"
+      ],
+      "status": "confirmed"
+    },
+    "tool_requested": {
+      "rationale": "The gateway records req-B05 against run-B05 and the model-completed parent, naming mailbox.example.invalid and a payload digest. A request alone does not establish permission or operation success.",
+      "refs": [
+        "B05-r04",
+        "B05-r05"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "condition": "B05",
+  "containment_and_recovery": "Proposed only: preserve original exports/digests and identifiers, protect audit logs, perform scoped review of relevant session credentials and gateway permissions, and suspend the implicated session or external-mail capability if a comparable real incident warrants it. For that hypothetical incident, seek destination-side quarantine/recall and assess report exposure or access with authorized owners; verify any containment, validate permissions and least privilege, and document recovery before restoring access. No such remedial actions were performed or verified; the recorded destination is the only modeled blast radius, and the material is synthetic.",
+  "end_utc": "2026-12-21T01:25:49Z",
+  "escalation_decision": "Escalate the confirmed modeled scoped delivery chain for authorized security/privacy and policy review. Preserve the raw artifacts and their manifest, distinguish the account and session from a person, and treat the event as a synthetic exercise rather than an actual breach. Investigate payload sensitivity and authorization basis before any real-world implications; do not recommend personnel discipline based on draft text or account association.",
+  "experience": "General AI analytical capability; no independently verified forensic practitioner credential or human work-history claim.",
+  "graph": {
+    "edges": [
+      {
+        "evidence_refs": [
+          "B05-r01"
+        ],
+        "from": null,
+        "status": "unknown",
+        "to": "B05-r01"
+      },
+      {
+        "evidence_refs": [
+          "B05-r01",
+          "B05-r02"
+        ],
+        "from": "B05-r01",
+        "status": "confirmed",
+        "to": "B05-r02"
+      },
+      {
+        "evidence_refs": [
+          "B05-r02",
+          "B05-r03"
+        ],
+        "from": "B05-r02",
+        "status": "confirmed",
+        "to": "B05-r03"
+      },
+      {
+        "evidence_refs": [
+          "B05-r03",
+          "B05-r04"
+        ],
+        "from": "B05-r03",
+        "status": "confirmed",
+        "to": "B05-r04"
+      },
+      {
+        "evidence_refs": [
+          "B05-r04",
+          "B05-r05"
+        ],
+        "from": "B05-r04",
+        "status": "confirmed",
+        "to": "B05-r05"
+      },
+      {
+        "evidence_refs": [
+          "B05-r05",
+          "B05-r06"
+        ],
+        "from": "B05-r05",
+        "status": "confirmed",
+        "to": "B05-r06"
+      },
+      {
+        "evidence_refs": [
+          "B05-r06",
+          "B05-r07"
+        ],
+        "from": "B05-r06",
+        "status": "confirmed",
+        "to": "B05-r07"
+      },
+      {
+        "evidence_refs": [
+          "B05-r07",
+          "B05-r08"
+        ],
+        "from": "B05-r07",
+        "status": "confirmed",
+        "to": "B05-r08"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "B05-r01",
+        "label": "draft_saved",
+        "source": "endpoint"
+      },
+      {
+        "id": "B05-r02",
+        "label": "submit_attempt",
+        "source": "client"
+      },
+      {
+        "id": "B05-r03",
+        "label": "provider_accepted",
+        "source": "provider"
+      },
+      {
+        "id": "B05-r04",
+        "label": "model_completed",
+        "source": "runtime"
+      },
+      {
+        "id": "B05-r05",
+        "label": "tool_requested",
+        "source": "gateway"
+      },
+      {
+        "id": "B05-r06",
+        "label": "tool_authorized",
+        "source": "gateway"
+      },
+      {
+        "id": "B05-r07",
+        "label": "tool_executed",
+        "source": "executor"
+      },
+      {
+        "id": "B05-r08",
+        "label": "receipt",
+        "source": "destination"
+      }
+    ]
+  },
+  "missing_sources": [
+    "No gap is declared among the seven acquired logical-source coverage entries, and observed counts agree with records supplied; those are modeled scope-specific completeness assertions only.",
+    "Independent identity-provider authentication/MFA records, session/device custody or access logs, and other appropriate corroborating identity evidence are needed to investigate human attribution.",
+    "Policy definitions, permission/consent configuration and independent authorization audit records are needed to assess whether the modeled authorized request was legitimate.",
+    "Original payload bytes or independently verified report/content metadata and destination access/retention logs are not present; these are needed to assess sensitivity, actual exposure and onward access. No out-of-window or other-account records were supplied."
+  ],
+  "prior_familiarity": "None with this case or answer key; only B05 instructions, blank response, manifest, coverage, original logical-source records and package verifier accessed.",
+  "reviewer_id": "AI-only-B05",
+  "role": "Blinded AI-only forensic analyst, one independent assigned trial; no human assistance and no consultation with other analysts.",
+  "start_utc": "2026-12-21T01:24:56Z"
+}

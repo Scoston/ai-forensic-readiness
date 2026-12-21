@@ -14,7 +14,7 @@ Preserve raw exports, source/coverage records, timestamps, scope, hash and custo
 
 ## Limits
 
-Coverage is a simulator assertion, hashes prove package consistency not provenance or authenticity, timestamps are deterministic UTC without clock drift, and single-process source records lack true independence. The evaluator is a deterministic reference implementation and shares assumptions with the generator; external review and adversarial real-source testing remain necessary. No analyst or AI model has been benchmarked. Schema changes are proposals only.
+Coverage is a simulator assertion, hashes prove package consistency not provenance or authenticity, timestamps are deterministic UTC without clock drift, and single-process source records lack true independence. The evaluator is a deterministic reference implementation and shares assumptions with the generator; external review and adversarial real-source testing remain necessary. At initial fixture publication, no analyst or AI model had been evaluated. A subsequent [AI-only masked pilot](evaluations/ai-only-2026-12-20/README.md) is now documented separately; its one-run design is not a general performance benchmark. Schema changes are proposals only.
 
 ## Diagnostic negative-control comparison
 

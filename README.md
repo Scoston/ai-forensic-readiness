@@ -119,3 +119,7 @@ pre-publication wording; use this citation for the subsequently assigned DOI.
 The [v0.1 archive](https://doi.org/10.5281/zenodo.22255979) remains available for
 citations to that version. The [concept DOI](https://doi.org/10.5281/zenodo.22255978)
 identifies the version family; use the v0.2 DOI above when citing this draft.
+
+## Case 011 AI-only pilot
+
+[December 20, 2026 results](cases/case-011-unsubmitted-prompt/evaluations/ai-only-2026-12-20/README.md): ten masked AI analyst contexts, 109/110 claim-label agreement, 48/48 supported-positive recall and 36/39 strict confirmed-edge precision. Exploratory source-citation and graph-scope findings identify remaining gaps. These are synthetic-pilot results, not independent validation of real Claude behavior or production performance.

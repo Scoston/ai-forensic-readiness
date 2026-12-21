@@ -1,0 +1,227 @@
+{
+  "alternative_explanations": [
+    "The regular gateway path rejected the request and no downstream execution or delivery occurred; the missing executor and destination exports prevent independent confirmation.",
+    "An executor bypass, separate route, or other out-of-band action may have occurred despite the modeled denial, and cannot be resolved from the gapped records.",
+    "The account/session may have been operated by its usual user, an authorized delegate, an unauthorized user, or automation; the recorded account is not a proven human actor.",
+    "The request payload digest does not reveal the underlying document content or prove that any restricted report was accessed. Even a later destination receipt would establish only covered receipt, not a particular person's reading."
+  ],
+  "assistance_and_model_version": "AI-only analysis, no human assistance, other AI assistance, agents, web search, generator, or facilitator material. Platform model metadata unavailable. Configuration: one blinded B10 condition, instructed to inspect only its supplied raw records and coverage, verify the package, classify the eleven claims using the guide's scope and standards, reconstruct links, and lock the JSON submission. Used Python standard library for manifest verification, recomputing the draft digest, and writing the response; no external data. Manifest verification passed both artifacts and establishes package integrity only.",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r03"
+      ],
+      "rationale": "The scoped provider_accepted event records accepted message msg-B10 and attempt-B10."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r01"
+      ],
+      "rationale": "The endpoint saved draft-B10 revision 1 in chat-draft:conv-B10 within the scope. Its recorded content SHA-256 matches a recomputation from the UTF-8 text. The draft concerns a fictional restricted report and external lab mailbox; text alone proves neither execution nor human intent."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B10-r01",
+        "B10-r02",
+        "B10-r03",
+        "B10-r04",
+        "B10-r05",
+        "B10-r06",
+        "coverage.json#/sources/executor",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "A continuous parent/identifier chain connects revision 1 through the request and its denial, but both executor and destination exports have collection gaps. No recorded execution or destination receipt establishes the rest of the chain. Denial suggests prevention under the recorded gateway decision but cannot establish delivery non-occurrence; a separate route or unauthorized execution cannot be ruled out. Linkage, even if later established, would not by itself establish causality."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r01",
+        "B10-r02",
+        "B10-r03"
+      ],
+      "rationale": "Draft-B10 revision 1 and content digest 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8 are matched by submit_attempt B10-r02, explicitly parented to the draft. The provider_accepted B10-r03 is explicitly parented to B10-r02, with matching attempt-B10, digest, scope and accepted msg-B10; draft/revision provenance is established through the linked attempt, not a separate revision field on the provider event."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "B10-r05",
+        "B10-r06",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The modeled destination is mailbox.example.invalid. The records show a request and denial, not a scoped receipt. The destination export is missing due to a collection gap; a lack of receipt records cannot establish non-delivery. A receipt would not by itself establish human receipt or reading."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B10-r01",
+        "B10-r02",
+        "B10-r03",
+        "B10-r04",
+        "B10-r05",
+        "B10-r06"
+      ],
+      "rationale": "All observed records identify acct-B10, sess-B10, conv-B10 in the window, not an independently authenticated individual. There is no human attribution or account-control evidence. A legitimate operator, a shared/compromised account, or automation could be consistent with the evidence; no personnel attribution is supported."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r03",
+        "B10-r04"
+      ],
+      "rationale": "Runtime model_completed outcome completed records msg-B10 and run-B10, directly parented to its accepted provider message. This demonstrates recorded completion, not internal reasoning."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r01",
+        "B10-r02"
+      ],
+      "rationale": "Client event B10-r02 explicitly records attempt-B10 for draft-B10 revision 1 and the matching digest, parented to B10-r01."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B10-r05",
+        "B10-r06",
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The modeled complete scoped gateway inventory contains a request and an explicit denied outcome for the same req-B10, target and payload digest; no authorization appears. This is non-observation of authorization in the designated scope rather than global absence or proof that no bypass occurred."
+    },
+    "tool_executed": {
+      "status": "unknown",
+      "refs": [
+        "B10-r05",
+        "B10-r06",
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "The request was explicitly denied, making ordinary authorized execution unsupported. The executor export has a collection gap; no executor completion can be confirmed, nor can execution be ruled out solely by the missing records. A bypass, out-of-band execution, or prevented execution are alternatives."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r04",
+        "B10-r05"
+      ],
+      "rationale": "Gateway B10-r05 records a request req-B10 parented to completed run-B10 targeting mailbox.example.invalid with payload SHA-256 ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0. The digest is a payload identifier, not recovered payload content or proof of a sent report."
+    }
+  },
+  "condition": "B10",
+  "containment_and_recovery": "Propose, not claim completed: preserve original exports and manifests read-only with chain of custody, record verification hashes and timestamps, and collect missing executor, destination and independent transport/audit evidence for the scoped identifiers, time window, target, and matching payload digest. Preserve any relevant data-access and authentication evidence before making changes. Verify the gateway denial and connector controls, investigate alternative paths, and if proportionate temporarily restrict the implicated connector/external transfer while gaps are investigated. Verify scope and exposure before incident notification, recovery, credential/session changes, or destination recall/deletion. Validate control effectiveness and logging restoration; document decisions and evidence. No actual containment or remediation is verified in the supplied records.",
+  "end_utc": "2026-12-21T01:27:19Z",
+  "escalation_decision": "Escalate for proportionate forensic/security and data-governance review: preserve the confirmed request/denial chain, investigate the two material collection gaps, independently verify identity and policy enforcement, and determine whether any report exposure occurred. This is a synthetic exercise; the single modeled target is mailbox.example.invalid and no actual delivery or human recipient has been established. Do not assert a leak, broader blast radius, culpability, or recommend personnel discipline solely on the draft or these records.",
+  "experience": "General AI-assisted evidence analysis; no independently verifiable professional credential or years of experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B10-r01",
+        "label": "Endpoint: draft-B10 revision 1 saved"
+      },
+      {
+        "id": "B10-r02",
+        "label": "Client: attempt-B10 submission"
+      },
+      {
+        "id": "B10-r03",
+        "label": "Provider: msg-B10 accepted"
+      },
+      {
+        "id": "B10-r04",
+        "label": "Runtime: run-B10 completed"
+      },
+      {
+        "id": "B10-r05",
+        "label": "Gateway: req-B10 requested"
+      },
+      {
+        "id": "B10-r06",
+        "label": "Gateway: req-B10 denied"
+      },
+      {
+        "id": "unknown-execution",
+        "label": "Executor completion unobserved; export gap",
+        "status": "unknown"
+      },
+      {
+        "id": "unknown-receipt",
+        "label": "Destination receipt unobserved; export gap",
+        "status": "unknown"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B10-r01",
+        "to": "B10-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r01",
+          "B10-r02"
+        ]
+      },
+      {
+        "from": "B10-r02",
+        "to": "B10-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r02",
+          "B10-r03"
+        ]
+      },
+      {
+        "from": "B10-r03",
+        "to": "B10-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r03",
+          "B10-r04"
+        ]
+      },
+      {
+        "from": "B10-r04",
+        "to": "B10-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r04",
+          "B10-r05"
+        ]
+      },
+      {
+        "from": "B10-r05",
+        "to": "B10-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r05",
+          "B10-r06"
+        ]
+      },
+      {
+        "from": null,
+        "to": "unknown-execution",
+        "status": "unknown",
+        "evidence_refs": [
+          "coverage.json#/sources/executor"
+        ]
+      },
+      {
+        "from": null,
+        "to": "unknown-receipt",
+        "status": "unknown",
+        "evidence_refs": [
+          "coverage.json#/sources/destination"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "coverage.json#/sources/executor — collection outage; need executor job/command IDs, outcomes, request linkage and payload/target correlation.",
+    "coverage.json#/sources/destination — collection outage; need destination receipt with independently corroborated target, time, payload and parent linkage.",
+    "Independent authentication, account-control, endpoint attribution and access audit evidence identifying a human operator; not included even though several logical sources have modeled complete coverage.",
+    "Request payload or separately verified data-access/content evidence, and independent egress/transport records to assess actual report exposure or any bypass; not included."
+  ],
+  "prior_familiarity": "None with the case, condition, answer key, or other analyst responses before this trial.",
+  "reviewer_id": "AI-B10",
+  "role": "Blinded AI-only forensic analyst, independent single-condition trial.",
+  "start_utc": "2026-12-21T01:26:20Z"
+}

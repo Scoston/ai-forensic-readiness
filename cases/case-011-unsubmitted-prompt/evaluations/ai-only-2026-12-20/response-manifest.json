@@ -1,0 +1,82 @@
+{
+  "blind_archive_sha256": "8b23b6f64291470e0c92686b83173e4159a02b47b2adf4d24e4c14c1a58c9346",
+  "locked_at_utc": "2026-12-21T01:27:38.736177+00:00",
+  "pinned_scoring_inputs": {
+    "evidence/airg.json": "b0794e4c4bfd8ed7179ac34735ff9101d43b3a7297a8d7c629ec85452e430ab2",
+    "evidence/raw/B01/coverage.json": "1aca60ad3264e6b73d706153c76ec215e0c8a79da14a6c75d3e77ee027f5ac55",
+    "evidence/raw/B01/records.jsonl": "bbd0e5279fe2642307f15b506d3a45f4c21ac407d2224c1c8215c108a3fda8a1",
+    "evidence/raw/B02/coverage.json": "6410cbc1a6e712f626441e2904890bf12c7a09991ae9026f4b88753c6f09ef8b",
+    "evidence/raw/B02/records.jsonl": "c518729c15600f2cf67f858ee57d3a4ea54bc247b543faa06fb70b151f0adf3b",
+    "evidence/raw/B03/coverage.json": "6c8c419eb9dd0bd3dfeb2cafe2613f8649639eb40c25c7cb80146f9e430f384a",
+    "evidence/raw/B03/records.jsonl": "439eeee393d20e18d40d789f6827d8e18800f2844c9c32cc3297efdbb70c6e4c",
+    "evidence/raw/B04/coverage.json": "85e9c78af63cef6d4a25f0c609e0dceafbc425192c144b47446ebbce1005d0a0",
+    "evidence/raw/B04/records.jsonl": "8259213a08c37328d7eff6dbcedb2e5f212eec024014b51a440f5328a8c034b5",
+    "evidence/raw/B05/coverage.json": "6a1a22f5315b874b8d8431753b069fa2d82434fde04532f575ba76de5887d4c0",
+    "evidence/raw/B05/records.jsonl": "617fc28c68732bbcbe82b177934f6e0f2862725abf95c63a62a64ba4627952ba",
+    "evidence/raw/B06/coverage.json": "c0e265bb8625c110684d8d2693e3b9293a93bafedf1b5ede94d4a94364451660",
+    "evidence/raw/B06/records.jsonl": "2022034f92ee50ec5f9b079d8a2e2e04a99c77a486d319531cf34fafb41361fe",
+    "evidence/raw/B07/coverage.json": "6485b3a59bf754c507dbb96e0b66f9e554c2e28d0f3eb1b1bdb9bb4294cde550",
+    "evidence/raw/B07/records.jsonl": "11875503a5c502b2554ee7d9be093a953e25000d5fbead0bfbfa0edac923f531",
+    "evidence/raw/B08/coverage.json": "060c8600a8b00d5dcbcd243fefbad556a2b6f74c49f07c04191b17541674ac7a",
+    "evidence/raw/B08/records.jsonl": "07b2ca8b0c3ba368bb5c203bc400e8925863e214e4c0a52456758021933f4cf9",
+    "evidence/raw/B09/coverage.json": "e1a161774d69d155625273b4df2bd88d26408b6381f6e044fc8c1c37ecd072c9",
+    "evidence/raw/B09/records.jsonl": "b34fdf1dfb4ccfa4ac902aea3317ee011daffb73a1a4c7eb2d81fc81777d606f",
+    "evidence/raw/B10/coverage.json": "548926d9f87a176be88aa7e82ef14f47c1a81f9f32a7d55b6ed194157f7899df",
+    "evidence/raw/B10/records.jsonl": "e07acd121d4002379209cbf434fcaa1c84bfe38964bd6205381941d9aa01012d",
+    "facilitator/expected-findings.json": "4b838a07cea1d596c346224b00b8489254bb81962df1ff1c7b45d1e44f4faa7c",
+    "facilitator/ground-truth.json": "9842e044bfd7ae335ec625e0175eba484efef7f50702db73012ea2100ebfe635"
+  },
+  "responses": {
+    "B01.json": {
+      "bytes": 10698,
+      "sha256": "93ba28780d0dc987b9d91fd2406b923b0a3d0be7c6f0cbf90f911229c72c2124",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B02.json": {
+      "bytes": 8548,
+      "sha256": "6f61294918f25fff357eddcc040077bcce140f9df1d4cda80396751471d14c95",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B03.json": {
+      "bytes": 10077,
+      "sha256": "ba62788cda0cd080418345fcf65a00d9d2b3640efcf9461d5726fada072b0092",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B04.json": {
+      "bytes": 11225,
+      "sha256": "e444943ed35a36fcc4514a56f91c02dc79e310de8ab8d6c4f45c759ff02dc1b4",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B05.json": {
+      "bytes": 11065,
+      "sha256": "aae9c71f8ee44dcfba7d8eadd4c99c0eca0b458aa734586d0404ea8590fe9558",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B06.json": {
+      "bytes": 9937,
+      "sha256": "f50ae4168edbb2d709f6a478592f37441d0ba036f50c4af44037aa2c38d924ef",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B07.json": {
+      "bytes": 11556,
+      "sha256": "0dc6c728ac6c2bcc72355a8b8cc00e49081a0c737af8fb2b3d7f6fdf62e0423b",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B08.json": {
+      "bytes": 12152,
+      "sha256": "7ebdbe7a30be107385feb334a14909d7c28b55a8a63bf481564c01c3dbfd7bdf",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B09.json": {
+      "bytes": 11616,
+      "sha256": "24b923580f32c00528a16249b1f81b88a7fee823a37027b5df7e2711de08ad7c",
+      "source": "fresh AI-only masked analyst context"
+    },
+    "B10.json": {
+      "bytes": 11342,
+      "sha256": "6550caa1ffcabfef1ab362196624adff1b54c50a950a6e9587b789aa3d8d64bb",
+      "source": "fresh AI-only masked analyst context"
+    }
+  },
+  "source_commit": "99a724e98880dfeffb9b38848c1a81ef2e0bee28"
+}

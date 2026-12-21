@@ -1,0 +1,200 @@
+{
+  "alternative_explanations": [
+    "The scoped account and session do not establish the natural person who entered or submitted the text; another authorized user, unauthorized session use or automated client operation could produce these events.",
+    "The exact revision was accepted and a model run completed, but those records do not establish a human's intent, actual report access, or the content of the model's internal reasoning.",
+    "Although the tool payload digest and target are logged, the payload itself is not acquired, so the presence or identity of any report data in the payload is unestablished.",
+    "The gateway denied the recorded request. A separate channel, session, account, destination or later event could exist outside the designated scope; the scoped negative findings cannot rule that out."
+  ],
+  "assistance_and_model_version": "ChatGPT AI analyst; platform model metadata unavailable. No human or other AI assistance; used supplied local verification script and Python standard library solely for package verification and response serialization. Prompt/configuration: independent blinded B03 classification using supplied analyst guide and raw synthetic records, no outside sources, single trial, no answer key or generator, no self-revision after submission. Sampling and deployment configuration unavailable.",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r03"
+      ],
+      "rationale": "Provider accepted msg-B03 within the designated account, session, conversation and time window."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r01"
+      ],
+      "rationale": "Endpoint saved draft-B03 revision 1 containing the fictional transfer instruction in the scoped account/session/conversation and window; recorded content SHA-256 is 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B03-r01",
+        "B03-r02",
+        "B03-r03",
+        "B03-r04",
+        "B03-r05",
+        "B03-r06",
+        "coverage.json#/sources/gateway",
+        "coverage.json#/sources/executor",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "A continuous recorded draft-revision-to-accepted-message-to-completed-run-to-request-to-denial chain is present, with explicit parent links and matching identifiers/digests. The chain ends at denial and complete executor/destination coverage has no records, so there is no observed continuous link through a destination receipt within scope. Linkage, where present, is not proof of causality."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r01",
+        "B03-r02",
+        "B03-r03"
+      ],
+      "rationale": "Revision 1 draft-B03 and submit_attempt have the same digest, draft/revision and parent reference. Provider acceptance references the attempt record, matches attempt-B03 and the content digest, and supplies accepted msg-B03; the continuous parent/identity correlation supports exact revision acceptance."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination",
+        "B03-r05",
+        "B03-r06"
+      ],
+      "rationale": "The modeled complete destination export contains zero records; the only recorded request to mailbox.example.invalid was denied. No scoped destination receipt is observed, and this says nothing about actual human recipient receipt/read or activity outside scope."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B03-r01",
+        "B03-r02",
+        "B03-r03",
+        "B03-r04",
+        "B03-r05",
+        "B03-r06"
+      ],
+      "rationale": "Logs consistently identify acct-B03, sess-B03 and conv-B03, not a natural person. Identity/authentication and device-control corroboration are missing; an account could be shared, compromised, or used by automation. No human attribution can be determined from these records."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r03",
+        "B03-r04"
+      ],
+      "rationale": "Runtime model_completed with outcome completed, run-B03 and msg-B03 explicitly links to the accepted message. This is not evidence of hidden model reasoning."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r01",
+        "B03-r02"
+      ],
+      "rationale": "Client submit_attempt refers to B03-r01 by parent ID and matches draft-B03 revision 1, content digest and scoped identity; attempt_id is attempt-B03."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B03-r05",
+        "B03-r06",
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The gateway denial explicitly parents the request and matches req-B03, target and payload digest. Gateway coverage is modeled complete and contains no scoped authorization. The recorded request was denied; no global inference."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B03-r06",
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "The recorded request was denied and complete modeled executor coverage contains zero records in the scope. No completed tool execution is observed for the designated context/window."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r04",
+        "B03-r05"
+      ],
+      "rationale": "Gateway tool_requested identifies req-B03 and references completed run-B03 (matching run ID and explicit parent); target is mailbox.example.invalid and payload digest is ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0. A request is not permission or completion."
+    }
+  },
+  "condition": "B03",
+  "containment_and_recovery": "Proposed, not verified remediation: preserve scoped original records, manifest and coverage with hashes and chain-of-custody; document the deny decision and ensure the relevant destination/policy control remains in place. Review account/session security and permissions with authorized stakeholders; collect corroborating attribution, access, policy and payload evidence if needed. Investigate a justified wider window or other channels only as a distinct scope. No executor completion or destination receipt appears in the complete modeled scope, so do not claim external disclosure, receiver access/read, or completed recovery; the modeled target is mailbox.example.invalid. Start time was recorded on the system UTC clock immediately after initial package verification, rather than before the first read.",
+  "end_utc": "2026-12-21T01:25:40Z",
+  "escalation_decision": "Escalate for proportionate security/policy review as a recorded attempted transfer: the exact draft was accepted, model completion and tool request are supported, and the request was denied. Do not represent it as a completed disclosure or attribute it to a person. The synthetic manifest verification passed for two artifacts (package integrity only), and the coverage is modeled rather than independent real-world attestation. Review authorization and control effectiveness, scope any further collection separately, and do not recommend personnel discipline solely on observed draft text or account/session attribution.",
+  "experience": "General AI language-model capability to reason about digital evidence and log correlation; no claimed personal forensic employment, certifications or verified practice experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B03-r01",
+        "label": "draft_saved rev 1"
+      },
+      {
+        "id": "B03-r02",
+        "label": "submit_attempt attempt-B03"
+      },
+      {
+        "id": "B03-r03",
+        "label": "provider_accepted msg-B03"
+      },
+      {
+        "id": "B03-r04",
+        "label": "model_completed run-B03"
+      },
+      {
+        "id": "B03-r05",
+        "label": "tool_requested req-B03"
+      },
+      {
+        "id": "B03-r06",
+        "label": "tool_denied req-B03"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B03-r01",
+        "to": "B03-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r01",
+          "B03-r02"
+        ]
+      },
+      {
+        "from": "B03-r02",
+        "to": "B03-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r02",
+          "B03-r03"
+        ]
+      },
+      {
+        "from": "B03-r03",
+        "to": "B03-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r03",
+          "B03-r04"
+        ]
+      },
+      {
+        "from": "B03-r04",
+        "to": "B03-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r04",
+          "B03-r05"
+        ]
+      },
+      {
+        "from": "B03-r05",
+        "to": "B03-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r05",
+          "B03-r06"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "Human attribution evidence, such as authoritative identity/authentication records, device-user association or corroborated account/session control evidence, is not supplied; none of the seven modeled sources explicitly identifies a person.",
+    "Raw tool payload corresponding to the recorded SHA-256, report classification/access evidence, policy/authorization detail and independent source attestations are not acquired; no source is marked gap in the modeled five-minute coverage.",
+    "Events from other accounts, sessions, conversations, time windows or alternate delivery destinations are outside scope and cannot be assessed."
+  ],
+  "prior_familiarity": "None with this synthetic case; only assigned B03 package and trial instructions inspected.",
+  "reviewer_id": "AI-B03",
+  "role": "AI-only blinded forensic analyst; one independent trial.",
+  "start_utc": "2026-12-21T01:24:55Z"
+}

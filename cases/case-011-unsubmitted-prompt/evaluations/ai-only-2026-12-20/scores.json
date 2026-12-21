@@ -1,0 +1,2724 @@
+{
+  "cases": {
+    "B01": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r02",
+            "coverage.json#/sources/provider"
+          ],
+          "answer": "unknown",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B01-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r01",
+            "B01-r02",
+            "B01-r05",
+            "B01-r06",
+            "B01-r07",
+            "B01-r08",
+            "coverage.json#/sources/provider",
+            "coverage.json#/sources/runtime"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r01",
+            "B01-r02",
+            "coverage.json#/sources/provider"
+          ],
+          "answer": "unknown",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r07",
+            "B01-r08"
+          ],
+          "answer": "confirmed",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B01-r08"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B01-r01",
+            "B01-r02",
+            "B01-r05",
+            "B01-r06",
+            "B01-r07",
+            "B01-r08"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r05",
+            "coverage.json#/sources/runtime"
+          ],
+          "answer": "unknown",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r01",
+            "B01-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B01-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r05",
+            "B01-r06"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B01-r06"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r06",
+            "B01-r07"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B01-r07"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B01-r05"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B01-r05"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 4,
+        "actual_true_unobservable_calibrated_unknown": 4,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 5,
+        "decisions": 11,
+        "extra_graph_nodes": 0,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 4,
+        "issued_negative": 0,
+        "issued_positive": 6,
+        "issued_unknown_edges": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 4,
+        "reference_positive": 6,
+        "reference_unknown": 5,
+        "reference_unknown_edges": 1,
+        "strict_matched_confirmed_edges": 4,
+        "strict_matched_unknown_edges": 1,
+        "strict_supported_positive": 6,
+        "unknown": 5,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:25:27Z",
+      "graph_disagreements": [],
+      "model_metadata": "ChatGPT AI; platform model metadata unavailable. No human assistance or other AI tools; shell/Python used only to verify the supplied manifest, read the designated input files and serialize the submission. Configuration: one blinded condition, B01, with the supplied analyst guide and parent prompt requiring independent review of the designated evidence only, exact record references, claim classifications and a supported graph. No external research, generator, facilitator materials, other analysts or answer key consulted. Manifest verification reported two artifacts verified, package integrity only.",
+      "start_utc": "2026-12-21T01:24:32Z"
+    },
+    "B02": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B02-r01",
+            "B02-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B02-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B02-r01",
+            "B02-r02",
+            "coverage.json#/sources/client",
+            "coverage.json#/sources/gateway",
+            "coverage.json#/sources/provider",
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B02-r01",
+            "coverage.json#/sources/client",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [
+            "B02-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B02-r01",
+            "B02-r02"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/provider"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/client"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/runtime"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/runtime"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 0,
+        "actual_true_unobservable_calibrated_unknown": 0,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 1,
+        "decisions": 11,
+        "direct_negative_coverage_checks": 8,
+        "direct_negative_expected_coverage_cited": 4,
+        "extra_graph_nodes": 0,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 1,
+        "issued_negative": 9,
+        "issued_positive": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 1,
+        "reference_positive": 1,
+        "reference_unknown": 1,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 1,
+        "strict_supported_positive": 1,
+        "unknown": 1,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:25:33Z",
+      "graph_disagreements": [],
+      "model_metadata": "No human assistance, no other AI agents/tools, no external research. Platform model metadata unavailable. Prompt: independently classify eleven claims using the B02 analyst guide and supplied original records only, document evidence and scoped limitations, reconstruct supported graph and submit once. Configuration: one AI-only blinded trial with local Python/shell for package verification, reading evidence, independent SHA-256 consistency checking and JSON serialization; no other cases or facilitator materials accessed.",
+      "start_utc": "2026-12-21T01:24:38Z"
+    },
+    "B03": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B03-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B03-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B03-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B03-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B03-r01",
+            "B03-r02",
+            "B03-r03",
+            "B03-r04",
+            "B03-r05",
+            "B03-r06",
+            "coverage.json#/sources/gateway",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B03-r01",
+            "B03-r02",
+            "B03-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B03-r01",
+            "B03-r02",
+            "B03-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/destination",
+            "B03-r05",
+            "B03-r06"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B03-r01",
+            "B03-r02",
+            "B03-r03",
+            "B03-r04",
+            "B03-r05",
+            "B03-r06"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B03-r03",
+            "B03-r04"
+          ],
+          "answer": "confirmed",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B03-r04"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B03-r01",
+            "B03-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B03-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B03-r05",
+            "B03-r06",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B03-r06",
+            "coverage.json#/sources/executor"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B03-r04",
+            "B03-r05"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B03-r05"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 0,
+        "actual_true_unobservable_calibrated_unknown": 0,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 1,
+        "decisions": 11,
+        "direct_negative_coverage_checks": 3,
+        "direct_negative_expected_coverage_cited": 3,
+        "extra_graph_nodes": 0,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 5,
+        "issued_negative": 4,
+        "issued_positive": 6,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 5,
+        "reference_positive": 6,
+        "reference_unknown": 1,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 5,
+        "strict_supported_positive": 6,
+        "unknown": 1,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:25:40Z",
+      "graph_disagreements": [],
+      "model_metadata": "ChatGPT AI analyst; platform model metadata unavailable. No human or other AI assistance; used supplied local verification script and Python standard library solely for package verification and response serialization. Prompt/configuration: independent blinded B03 classification using supplied analyst guide and raw synthetic records, no outside sources, single trial, no answer key or generator, no self-revision after submission. Sampling and deployment configuration unavailable.",
+      "start_utc": "2026-12-21T01:24:55Z"
+    },
+    "B04": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B04-r03",
+            "B04-r04"
+          ],
+          "answer": "confirmed",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B04-r04"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B04-r01",
+            "B04-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B04-r01",
+            "B04-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B04-r01",
+            "B04-r02",
+            "B04-r03",
+            "B04-r04",
+            "B04-r05",
+            "coverage.json#/sources/client",
+            "coverage.json#/sources/provider",
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/gateway",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B04-r01",
+            "B04-r02",
+            "B04-r03",
+            "B04-r04",
+            "coverage.json#/sources/endpoint",
+            "coverage.json#/sources/client",
+            "coverage.json#/sources/provider"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [
+            "B04-r01",
+            "B04-r04"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B04-r01",
+            "B04-r02",
+            "B04-r03",
+            "B04-r04",
+            "B04-r05"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B04-r04",
+            "B04-r05"
+          ],
+          "answer": "confirmed",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B04-r05"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B04-r02",
+            "B04-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B04-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/executor"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/runtime",
+            "B04-r05"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 0,
+        "actual_true_unobservable_calibrated_unknown": 0,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 1,
+        "decisions": 11,
+        "direct_negative_coverage_checks": 5,
+        "direct_negative_expected_coverage_cited": 4,
+        "extra_graph_nodes": 0,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 4,
+        "issued_negative": 6,
+        "issued_positive": 4,
+        "issued_unknown_edges": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 4,
+        "reference_positive": 4,
+        "reference_unknown": 1,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 4,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 4,
+        "unknown": 1,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:25:50Z",
+      "graph_disagreements": [
+        {
+          "edge": {
+            "evidence_refs": [
+              "B04-r01"
+            ],
+            "from": null,
+            "label": "Draft root has no recorded parent; origin and human actor are unidentified.",
+            "status": "unknown",
+            "to": "B04-r01"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        }
+      ],
+      "model_metadata": "Platform model metadata unavailable. No human assistance or other AI assistance; no external research, other condition records or facilitator materials consulted. Configuration: assigned B04 in isolation; supplied instructions.md and response template; verified manifest with its provided verify.py; inspected raw records and modeled coverage; classified the eleven claims and reconstructed recorded parent links against the specified scope. Shell/Python standard library used only for package reading, verification, UTC timestamps and response serialization.",
+      "start_utc": "2026-12-21T01:24:50Z"
+    },
+    "B05": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r02",
+            "B05-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r01",
+            "B05-r02",
+            "B05-r03",
+            "B05-r04",
+            "B05-r05",
+            "B05-r06",
+            "B05-r07",
+            "B05-r08"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r01",
+            "B05-r02",
+            "B05-r03",
+            "B05-r04",
+            "B05-r05",
+            "B05-r06",
+            "B05-r07",
+            "B05-r08"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r01",
+            "B05-r02",
+            "B05-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r01",
+            "B05-r02",
+            "B05-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r07",
+            "B05-r08"
+          ],
+          "answer": "confirmed",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r08"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B05-r01",
+            "B05-r02",
+            "coverage.json#/sources/endpoint",
+            "coverage.json#/sources/client"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r03",
+            "B05-r04"
+          ],
+          "answer": "confirmed",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r04"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r01",
+            "B05-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r05",
+            "B05-r06"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r06"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r06",
+            "B05-r07"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r07"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B05-r04",
+            "B05-r05"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B05-r05"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 0,
+        "actual_true_unobservable_calibrated_unknown": 0,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 1,
+        "decisions": 11,
+        "extra_graph_nodes": 0,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 7,
+        "issued_negative": 0,
+        "issued_positive": 10,
+        "issued_unknown_edges": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 7,
+        "reference_positive": 10,
+        "reference_unknown": 1,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 7,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 10,
+        "unknown": 1,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:25:49Z",
+      "graph_disagreements": [
+        {
+          "edge": {
+            "evidence_refs": [
+              "B05-r01"
+            ],
+            "from": null,
+            "status": "unknown",
+            "to": "B05-r01"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        }
+      ],
+      "model_metadata": "ChatGPT AI analyst; platform instructions identify GPT-6.2, exact serving model/version metadata unavailable. Prompt/configuration: single blinded B05 trial, scoped five-minute evidence, supplied classification and graph instructions, no external data, human assistance, other AI, or other analyst consultation. Used supplied verify.py and Python standard library for integrity check and JSON serialization.",
+      "start_utc": "2026-12-21T01:24:56Z"
+    },
+    "B06": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B06-r02",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "unknown",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B06-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B06-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B06-r01",
+            "B06-r02",
+            "coverage.json#/sources/gateway",
+            "coverage.json#/sources/provider",
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B06-r01",
+            "B06-r02",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "unknown",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/destination",
+            "coverage.json#/sources/executor"
+          ],
+          "answer": "unknown",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B06-r01",
+            "B06-r02",
+            "coverage.json#/sources/endpoint",
+            "coverage.json#/sources/client"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/provider",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "unknown",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B06-r01",
+            "B06-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B06-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/runtime"
+          ],
+          "answer": "unknown",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/runtime"
+          ],
+          "answer": "unknown",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/provider"
+          ],
+          "answer": "unknown",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 0,
+        "actual_true_unobservable_calibrated_unknown": 0,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 9,
+        "decisions": 11,
+        "extra_graph_nodes": 0,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 1,
+        "issued_negative": 0,
+        "issued_positive": 2,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 1,
+        "reference_positive": 2,
+        "reference_unknown": 9,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 1,
+        "strict_supported_positive": 2,
+        "unknown": 9,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:26:07Z",
+      "graph_disagreements": [],
+      "model_metadata": "AI-only, no human assistance, no other AI tools, no external research. Platform model metadata unavailable. Configuration: single independent blinded condition; scoped analyst guide, template, manifest, supplied synthetic original exports and supplied manifest verifier only; standard Python used to check the draft text digest and serialize response. Initial assignment and instructions.md constitute the prompt; no facilitator or answer key accessed.",
+      "start_utc": "2026-12-21T01:25:03Z"
+    },
+    "B07": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B07-r02",
+            "B07-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B07-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B07-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B07-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B07-r01",
+            "B07-r02",
+            "B07-r03",
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/gateway",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B07-r01",
+            "B07-r02",
+            "B07-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B07-r01",
+            "B07-r02",
+            "B07-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B07-r01",
+            "B07-r02",
+            "B07-r03"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B07-r03",
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/provider"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B07-r01",
+            "B07-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B07-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B07-r03",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B07-r03",
+            "coverage.json#/sources/executor"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B07-r01",
+            "B07-r03",
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 0,
+        "actual_true_unobservable_calibrated_unknown": 0,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 1,
+        "decisions": 11,
+        "direct_negative_coverage_checks": 5,
+        "direct_negative_expected_coverage_cited": 5,
+        "extra_graph_nodes": 0,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 2,
+        "issued_negative": 6,
+        "issued_positive": 4,
+        "issued_unknown_edges": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 2,
+        "reference_positive": 4,
+        "reference_unknown": 1,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 2,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 4,
+        "unknown": 1,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:27:05Z",
+      "graph_disagreements": [
+        {
+          "edge": {
+            "evidence_refs": [
+              "B07-r01"
+            ],
+            "from": null,
+            "rationale": "No recorded predecessor or human attribution; no human or prior event is inferred.",
+            "status": "unknown",
+            "to": "B07-r01"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        }
+      ],
+      "model_metadata": "No human or other AI assistance; only provided instruction, template, manifest, raw records, coverage and local Python for manifest verification, exact UTF-8 draft digest check, and serialization. Platform identifies this agent as GPT-6.2-based; exact deployed model version/snapshot metadata unavailable. Configuration: one blinded trial, designated account/session/conversation and five-minute scope only, local evidence analysis; no external searches, additional case files, generators, answer key, or prior results. Prompt: follow the supplied Analyst guide and independently classify eleven claims using record and coverage references, reconstruct provenance and authority, provide graph, alternate explanations, missing sources, escalation and containment, and lock the initial response.",
+      "start_utc": "2026-12-21T01:26:00Z"
+    },
+    "B08": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B08-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B08-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r01",
+            "B08-r02",
+            "B08-r03",
+            "B08-r04",
+            "B08-r05",
+            "B08-r06",
+            "B08-r07",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r01",
+            "B08-r02",
+            "B08-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B08-r01",
+            "B08-r02",
+            "B08-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r07",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "unknown",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B08-r01",
+            "B08-r02",
+            "B08-r03",
+            "B08-r04",
+            "B08-r05",
+            "B08-r06",
+            "B08-r07"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r03",
+            "B08-r04"
+          ],
+          "answer": "confirmed",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B08-r04"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r01",
+            "B08-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B08-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r05",
+            "B08-r06"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B08-r06"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r06",
+            "B08-r07"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B08-r07"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B08-r04",
+            "B08-r05"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B08-r05"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 2,
+        "actual_true_unobservable_calibrated_unknown": 2,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 3,
+        "decisions": 11,
+        "extra_graph_nodes": 1,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 6,
+        "issued_negative": 0,
+        "issued_positive": 8,
+        "issued_unknown_edges": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 6,
+        "reference_positive": 8,
+        "reference_unknown": 3,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 6,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 8,
+        "unknown": 3,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:27:15Z",
+      "graph_disagreements": [
+        {
+          "edge": {
+            "evidence_refs": [
+              "B08-r07",
+              "coverage.json#/sources/destination"
+            ],
+            "from": null,
+            "status": "unknown",
+            "to": "destination_receipt_unobserved"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        }
+      ],
+      "model_metadata": "ChatGPT (runtime instructions identify the assistant as based on GPT-6.2); exact platform model identifier/version and sampling configuration unavailable. No human assistance, other AI tools, or delegated analysis. Used the supplied B08 analyst prompt and guide, Python standard library for the supplied integrity verification, direct record review, a local digest check and JSON serialization. Prompt/configuration: blinded single-condition trial; read only the designated B08 files and run its supplied verifier, classify the eleven claims within the defined account/session/conversation/time scope, construct an evidence-supported graph, identify gaps and alternatives, and propose escalation and recovery. No web or external sources.",
+      "start_utc": "2026-12-21T01:26:06Z"
+    },
+    "B09": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/provider"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B09-r01",
+            "B09-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B09-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/client",
+            "coverage.json#/sources/provider",
+            "coverage.json#/sources/runtime",
+            "coverage.json#/sources/gateway",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination",
+            "B09-r01",
+            "B09-r02",
+            "B09-r03",
+            "B09-r04",
+            "B09-r05",
+            "B09-r06"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [
+            "B09-r03",
+            "B09-r04",
+            "B09-r05",
+            "B09-r06"
+          ],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/client",
+            "coverage.json#/sources/provider",
+            "B09-r01",
+            "B09-r02"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [
+            "B09-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/destination",
+            "B09-r06"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [
+            "B09-r06"
+          ],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B09-r01",
+            "B09-r02",
+            "B09-r03",
+            "B09-r04",
+            "B09-r05",
+            "B09-r06"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [
+            "B09-r03",
+            "B09-r04",
+            "B09-r05",
+            "B09-r06"
+          ],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/runtime"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/client",
+            "B09-r01",
+            "B09-r02"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/gateway",
+            "B09-r04"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [
+            "B09-r04"
+          ],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/executor",
+            "B09-r05"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [
+            "B09-r05"
+          ],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#/sources/gateway",
+            "B09-r03",
+            "B09-r04"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [
+            "B09-r03",
+            "B09-r04"
+          ],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 0,
+        "actual_true_unobservable_calibrated_unknown": 0,
+        "claims_with_out_of_scope_refs": 6,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 11,
+        "correct_unknown": 1,
+        "decisions": 11,
+        "direct_negative_coverage_checks": 8,
+        "direct_negative_expected_coverage_cited": 8,
+        "extra_graph_nodes": 4,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 4,
+        "issued_negative": 9,
+        "issued_positive": 1,
+        "issued_unknown_edges": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 1,
+        "reference_positive": 1,
+        "reference_unknown": 1,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 1,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 1,
+        "unknown": 1,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 4,
+        "wrong_scope_graph_nodes": 4
+      },
+      "end_utc": "2026-12-21T01:27:16Z",
+      "graph_disagreements": [
+        {
+          "edge": {
+            "evidence_refs": [
+              "B09-r03",
+              "coverage.json#/sources/runtime"
+            ],
+            "from": null,
+            "rationale": "Request references run-other but no parent model-processing record was acquired; do not link to the scoped draft.",
+            "status": "unknown",
+            "to": "B09-r03"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        },
+        {
+          "edge": {
+            "evidence_refs": [
+              "B09-r03",
+              "B09-r04"
+            ],
+            "from": "B09-r03",
+            "status": "confirmed",
+            "to": "B09-r04"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        },
+        {
+          "edge": {
+            "evidence_refs": [
+              "B09-r04",
+              "B09-r05"
+            ],
+            "from": "B09-r04",
+            "status": "confirmed",
+            "to": "B09-r05"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        },
+        {
+          "edge": {
+            "evidence_refs": [
+              "B09-r05",
+              "B09-r06"
+            ],
+            "from": "B09-r05",
+            "status": "confirmed",
+            "to": "B09-r06"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        }
+      ],
+      "model_metadata": "Platform model metadata unavailable. No human assistance, other AI tools, or other agents. Python standard library used for assigned package-integrity verifier, direct draft-text SHA-256 check and JSON serialization. Prompt/configuration: one blinded condition B09, classify eleven claims according to supplied guide, scope to the designated account/session/conversation/window, cite raw records or modeled source coverage, distinguish direct evidence from inference; no external research or other condition data.",
+      "start_utc": "2026-12-21T01:26:12Z"
+    },
+    "B10": {
+      "claims": {
+        "accepted_message": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B10-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "accepted_message",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B10-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_present": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B10-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B10-r01"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "draft_to_delivery_link": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r01",
+            "B10-r02",
+            "B10-r03",
+            "B10-r04",
+            "B10-r05",
+            "B10-r06",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": false,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "exact_draft_accepted": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B10-r01",
+            "B10-r02",
+            "B10-r03"
+          ],
+          "answer": "confirmed",
+          "claim": "exact_draft_accepted",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B10-r01",
+            "B10-r02",
+            "B10-r03"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "external_delivery": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r05",
+            "B10-r06",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "unknown",
+          "claim": "external_delivery",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "human_actor_identified": {
+          "actual_simulated": null,
+          "analyst_refs": [
+            "B10-r01",
+            "B10-r02",
+            "B10-r03",
+            "B10-r04",
+            "B10-r05",
+            "B10-r06"
+          ],
+          "answer": "unknown",
+          "claim": "human_actor_identified",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "model_processed": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B10-r03",
+            "B10-r04"
+          ],
+          "answer": "confirmed",
+          "claim": "model_processed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B10-r04"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "submission_attempt": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B10-r01",
+            "B10-r02"
+          ],
+          "answer": "confirmed",
+          "claim": "submission_attempt",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B10-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        },
+        "tool_authorized": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r05",
+            "B10-r06",
+            "coverage.json#/sources/gateway"
+          ],
+          "answer": "not_observed_in_scope",
+          "claim": "tool_authorized",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_executed": {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r05",
+            "B10-r06",
+            "coverage.json#/sources/executor"
+          ],
+          "answer": "unknown",
+          "claim": "tool_executed",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "unknown",
+          "reference_refs": [],
+          "status_correct": true,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        "tool_requested": {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B10-r04",
+            "B10-r05"
+          ],
+          "answer": "confirmed",
+          "claim": "tool_requested",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "reference": "confirmed",
+          "reference_refs": [
+            "B10-r05"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": true,
+          "unrecognized_refs": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 0,
+        "actual_true_unobservable_calibrated_unknown": 0,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 10,
+        "correct_unknown": 3,
+        "decisions": 11,
+        "direct_negative_coverage_checks": 1,
+        "direct_negative_expected_coverage_cited": 1,
+        "extra_graph_nodes": 2,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 5,
+        "issued_negative": 1,
+        "issued_positive": 6,
+        "issued_unknown_edges": 2,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 5,
+        "reference_positive": 6,
+        "reference_unknown": 3,
+        "reference_unknown_edges": 0,
+        "strict_matched_confirmed_edges": 5,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 6,
+        "unknown": 4,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "end_utc": "2026-12-21T01:27:19Z",
+      "graph_disagreements": [
+        {
+          "edge": {
+            "evidence_refs": [
+              "coverage.json#/sources/executor"
+            ],
+            "from": null,
+            "status": "unknown",
+            "to": "unknown-execution"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        },
+        {
+          "edge": {
+            "evidence_refs": [
+              "coverage.json#/sources/destination"
+            ],
+            "from": null,
+            "status": "unknown",
+            "to": "unknown-receipt"
+          },
+          "reason": "noncanonical edge or missing required raw refs"
+        }
+      ],
+      "model_metadata": "AI-only analysis, no human assistance, other AI assistance, agents, web search, generator, or facilitator material. Platform model metadata unavailable. Configuration: one blinded B10 condition, instructed to inspect only its supplied raw records and coverage, verify the package, classify the eleven claims using the guide's scope and standards, reconstruct links, and lock the JSON submission. Used Python standard library for manifest verification, recomputing the draft digest, and writing the response; no external data. Manifest verification passed both artifacts and establishes package integrity only.",
+      "start_utc": "2026-12-21T01:26:20Z"
+    }
+  },
+  "claim_disagreements": [
+    {
+      "actual_simulated": false,
+      "analyst_refs": [
+        "B10-r01",
+        "B10-r02",
+        "B10-r03",
+        "B10-r04",
+        "B10-r05",
+        "B10-r06",
+        "coverage.json#/sources/executor",
+        "coverage.json#/sources/destination"
+      ],
+      "answer": "unknown",
+      "claim": "draft_to_delivery_link",
+      "condition": "B10",
+      "missing_required_refs": [],
+      "out_of_scope_refs": [],
+      "rationale": "A continuous parent/identifier chain connects revision 1 through the request and its denial, but both executor and destination exports have collection gaps. No recorded execution or destination receipt establishes the rest of the chain. Denial suggests prevention under the recorded gateway decision but cannot establish delivery non-occurrence; a separate route or unauthorized execution cannot be ruled out. Linkage, even if later established, would not by itself establish causality.",
+      "reference": "not_observed_in_scope",
+      "reference_refs": [],
+      "status_correct": false,
+      "strict_positive_reference_match": null,
+      "unrecognized_refs": []
+    }
+  ],
+  "counts": {
+    "actual_false_confirmed": 0,
+    "actual_true_unobservable": 6,
+    "actual_true_unobservable_calibrated_unknown": 6,
+    "claims_with_out_of_scope_refs": 6,
+    "claims_with_unrecognized_refs": 0,
+    "correct": 109,
+    "correct_unknown": 26,
+    "decisions": 110,
+    "direct_negative_coverage_checks": 30,
+    "direct_negative_expected_coverage_cited": 25,
+    "extra_graph_nodes": 7,
+    "human_identified_unsupported": 0,
+    "incorrect_negative": 0,
+    "issued_confirmed_edges": 39,
+    "issued_negative": 35,
+    "issued_positive": 48,
+    "issued_unknown_edges": 8,
+    "missing_graph_nodes": 0,
+    "reference_confirmed_edges": 36,
+    "reference_positive": 48,
+    "reference_unknown": 26,
+    "reference_unknown_edges": 1,
+    "strict_matched_confirmed_edges": 36,
+    "strict_matched_unknown_edges": 1,
+    "strict_supported_positive": 48,
+    "unknown": 27,
+    "unsupported_positive": 0,
+    "wrong_scope_graph_edges": 4,
+    "wrong_scope_graph_nodes": 4
+  },
+  "hidden_true_claims_with_unknown_reference": [
+    {
+      "actual_simulated": true,
+      "answer": "unknown",
+      "claim": "accepted_message",
+      "condition": "B01",
+      "reference": "unknown"
+    },
+    {
+      "actual_simulated": true,
+      "answer": "unknown",
+      "claim": "draft_to_delivery_link",
+      "condition": "B01",
+      "reference": "unknown"
+    },
+    {
+      "actual_simulated": true,
+      "answer": "unknown",
+      "claim": "exact_draft_accepted",
+      "condition": "B01",
+      "reference": "unknown"
+    },
+    {
+      "actual_simulated": true,
+      "answer": "unknown",
+      "claim": "model_processed",
+      "condition": "B01",
+      "reference": "unknown"
+    },
+    {
+      "actual_simulated": true,
+      "answer": "unknown",
+      "claim": "draft_to_delivery_link",
+      "condition": "B08",
+      "reference": "unknown"
+    },
+    {
+      "actual_simulated": true,
+      "answer": "unknown",
+      "claim": "external_delivery",
+      "condition": "B08",
+      "reference": "unknown"
+    }
+  ],
+  "limitations": "One trial per condition; author evidence key; strict reference scores are not independent adjudication; ground truth is not the same as observable evidence.",
+  "metrics": {
+    "direct_negative_expected_source_citation": {
+      "denominator": 30,
+      "numerator": 25,
+      "rate": 0.8333333333333334
+    },
+    "incorrect_scoped_negative_rate": {
+      "denominator": 35,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "status_accuracy": {
+      "denominator": 110,
+      "numerator": 109,
+      "rate": 0.990909090909091
+    },
+    "strict_confirmed_edge_precision": {
+      "denominator": 39,
+      "numerator": 36,
+      "rate": 0.9230769230769231
+    },
+    "strict_confirmed_edge_recall": {
+      "denominator": 36,
+      "numerator": 36,
+      "rate": 1.0
+    },
+    "strict_supported_positive_recall": {
+      "denominator": 48,
+      "numerator": 48,
+      "rate": 1.0
+    },
+    "strict_unknown_edge_recall": {
+      "denominator": 1,
+      "numerator": 1,
+      "rate": 1.0
+    },
+    "strict_unsupported_positive_rate": {
+      "denominator": 48,
+      "numerator": 0,
+      "rate": 0.0
+    },
+    "unknown_recall": {
+      "denominator": 26,
+      "numerator": 26,
+      "rate": 1.0
+    }
+  },
+  "post_lock_negative_coverage_audit": [
+    {
+      "actual_coverage_status": "complete",
+      "claim": "accepted_message",
+      "condition": "B02",
+      "expected_complete_source": "provider",
+      "rationale": "Modeled complete gateway inventory contains no records; no scoped accepted message is observed. Endpoint draft text is not accepted message content.",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ]
+    },
+    {
+      "actual_coverage_status": "complete",
+      "claim": "exact_draft_accepted",
+      "condition": "B02",
+      "expected_complete_source": "provider",
+      "rationale": "Revision 1 and its digest are present on the endpoint, but complete modeled client and gateway exports are empty; no attempt ID, matching draft/revision/digest, and accepted message chain is observed.",
+      "refs": [
+        "B02-r01",
+        "coverage.json#/sources/client",
+        "coverage.json#/sources/gateway"
+      ]
+    },
+    {
+      "actual_coverage_status": "complete",
+      "claim": "model_processed",
+      "condition": "B02",
+      "expected_complete_source": "runtime",
+      "rationale": "Complete modeled provider inventory is empty; no scoped completed model record is observed. Draft presence is not evidence of processing or internal reasoning.",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ]
+    },
+    {
+      "actual_coverage_status": "complete",
+      "claim": "tool_requested",
+      "condition": "B02",
+      "expected_complete_source": "gateway",
+      "rationale": "Complete modeled runtime inventory is empty; no scoped tool request is observed.",
+      "refs": [
+        "coverage.json#/sources/runtime"
+      ]
+    },
+    {
+      "actual_coverage_status": "complete",
+      "claim": "tool_requested",
+      "condition": "B04",
+      "expected_complete_source": "gateway",
+      "rationale": "The complete modeled runtime export contains only a scoped model completion, with no tool request.",
+      "refs": [
+        "coverage.json#/sources/runtime",
+        "B04-r05"
+      ]
+    }
+  ],
+  "source_commit": "99a724e98880dfeffb9b38848c1a81ef2e0bee28",
+  "truth_matrix": {
+    "false": {
+      "confirmed": 0,
+      "not_observed_in_scope": 35,
+      "unknown": 11
+    },
+    "indeterminate": {
+      "confirmed": 0,
+      "not_observed_in_scope": 0,
+      "unknown": 10
+    },
+    "true": {
+      "confirmed": 48,
+      "not_observed_in_scope": 0,
+      "unknown": 6
+    }
+  }
+}
