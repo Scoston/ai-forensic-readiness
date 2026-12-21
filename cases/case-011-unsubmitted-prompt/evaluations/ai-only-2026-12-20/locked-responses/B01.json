@@ -1,0 +1,200 @@
+{
+  "alternative_explanations": [
+    "Revision 1 could have been accepted and processed, with the intermediate records lost during the provider/runtime collection outages; the matching draft and submit-attempt identifiers do not prove that outcome.",
+    "The attempted revision could have failed, been abandoned, replaced, or otherwise not accepted; the later tool request may originate from another accepted message, action or automated path within the scoped account/session/conversation.",
+    "A model completion may have occurred but been omitted from the export, or the recorded gateway request may not establish completion of the modeled model run.",
+    "The scoped account/session could have been used by the account owner, another authorized user, automated software, or another party with access; these records do not distinguish them.",
+    "The payload digests match throughout the request/authorization/execution/receipt chain but do not establish what bytes were sent, whether the report referenced in the saved text was included, or whether any human read the delivered material."
+  ],
+  "assistance_and_model_version": "ChatGPT AI; platform model metadata unavailable. No human assistance or other AI tools; shell/Python used only to verify the supplied manifest, read the designated input files and serialize the submission. Configuration: one blinded condition, B01, with the supplied analyst guide and parent prompt requiring independent review of the designated evidence only, exact record references, claim classifications and a supported graph. No external research, generator, facilitator materials, other analysts or answer key consulted. Manifest verification reported two artifacts verified, package integrity only.",
+  "claims": {
+    "accepted_message": {
+      "rationale": "Attempt observed but provider records absent during a declared collection gap; no scoped accepted message or message identifier. Attempt could have been accepted or rejected/abandoned.",
+      "refs": [
+        "B01-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "status": "unknown"
+    },
+    "draft_present": {
+      "rationale": "Scoped endpoint draft_saved records draft-B01 revision 1 with text and content digest 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8; saved content alone is not accepted content.",
+      "refs": [
+        "B01-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "rationale": "Draft revision 1 links to its attempt, and a separate matching request-to-receipt chain exists. Provider and runtime gaps preclude linking the attempt through acceptance and completion to gateway request B01-r05 (absent parent B01-r04). Shared scope/chronology and a similar target do not supply the missing path or establish causality.",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "B01-r05",
+        "B01-r06",
+        "B01-r07",
+        "B01-r08",
+        "coverage.json#/sources/provider",
+        "coverage.json#/sources/runtime"
+      ],
+      "status": "unknown"
+    },
+    "exact_draft_accepted": {
+      "rationale": "Draft/attempt IDs, revision 1 and content SHA-256 match, but a provider acceptance with matching draft, revision, attempt ID, digest and accepted message is missing during the gap. The exact revision cannot be established as accepted.",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "status": "unknown"
+    },
+    "external_delivery": {
+      "rationale": "Scoped destination receipt receipt-B01 outcome delivered, parent B01-r07, matching req-B01, target mailbox.example.invalid and payload digest. This is a modeled destination receipt only; no human receipt/read confirmation.",
+      "refs": [
+        "B01-r07",
+        "B01-r08"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor_identified": {
+      "rationale": "All scoped records specify acct-B01, sess-B01 and conv-B01, not a verified human actor. No person-level authentication/attribution evidence is supplied; account ownership, shared credentials, automated use and unauthorized access remain alternative explanations.",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "B01-r05",
+        "B01-r06",
+        "B01-r07",
+        "B01-r08"
+      ],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "rationale": "Gateway request references run-B01 and absent parent B01-r04, but runtime collection is in gap and no completed model record is present. Run identifier is not proof of completion or internal reasoning.",
+      "refs": [
+        "B01-r05",
+        "coverage.json#/sources/runtime"
+      ],
+      "status": "unknown"
+    },
+    "submission_attempt": {
+      "rationale": "Scoped client submit_attempt attempt-B01 explicitly parents B01-r01 and matches draft-B01 revision 1 and its content digest. This establishes attempted submission, not acceptance.",
+      "refs": [
+        "B01-r01",
+        "B01-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "rationale": "Gateway tool_authorized outcome authorized, parent B01-r05; same request ID, target and payload digest. Modeled tool authorization is not proof of a named human or business permission.",
+      "refs": [
+        "B01-r05",
+        "B01-r06"
+      ],
+      "status": "confirmed"
+    },
+    "tool_executed": {
+      "rationale": "Executor tool_executed outcome succeeded, parent B01-r06, matching request ID, target and payload digest.",
+      "refs": [
+        "B01-r06",
+        "B01-r07"
+      ],
+      "status": "confirmed"
+    },
+    "tool_requested": {
+      "rationale": "Scoped gateway tool_requested for req-B01, run-B01, target mailbox.example.invalid and payload digest ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0. The request itself is observed despite its absent runtime parent.",
+      "refs": [
+        "B01-r05"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "condition": "B01",
+  "containment_and_recovery": "Treat the modeled external receipt as reason to preserve the acquired records, manifest/digests, scoped request and receipt identifiers and relevant destination data under controlled access. Securely request preservation/recovery of provider and runtime records and corroborating human identity and access telemetry; inspect request/payload and destination content only under appropriate authorization to establish actual data exposure. For a real analogous incident, triage the target/account, consider temporarily disabling or constraining the relevant tool route or credentials under incident-response authority, and seek destination quarantine or deletion and verify any containment with independent receipts/logs. Review tool policy and authorization controls, restrict further outbound transfers as proportionate, and assess related scope only through separately authorized evidence. Do not claim that any mitigation occurred; this exercise establishes only one modeled destination receipt, not dissemination beyond the mailbox, a particular person receiving/reading the content, or delivery of the report named in the saved text.",
+  "end_utc": "2026-12-21T01:25:27Z",
+  "escalation_decision": "Escalate for further forensic and security review: the scoped separately supported gateway authorization, execution and destination receipt warrant investigating the modeled transfer, even though the accepted message, model processing and attribution/link from the saved revision cannot be established. Treat this as synthetic evidence, not an actual disclosure; no personnel discipline based solely on draft text. Separate account/session identification from human identity and execution permission from personal or business authorization.",
+  "experience": "General AI-assisted analysis of event provenance and logical-source records; no human practitioner credentials or independently verified years of experience.",
+  "graph": {
+    "edges": [
+      {
+        "evidence_refs": [
+          "B01-r01",
+          "B01-r02"
+        ],
+        "from": "B01-r01",
+        "status": "confirmed",
+        "to": "B01-r02"
+      },
+      {
+        "evidence_refs": [
+          "B01-r05",
+          "coverage.json#/sources/provider",
+          "coverage.json#/sources/runtime"
+        ],
+        "from": null,
+        "status": "unknown",
+        "to": "B01-r05"
+      },
+      {
+        "evidence_refs": [
+          "B01-r05",
+          "B01-r06"
+        ],
+        "from": "B01-r05",
+        "status": "confirmed",
+        "to": "B01-r06"
+      },
+      {
+        "evidence_refs": [
+          "B01-r06",
+          "B01-r07"
+        ],
+        "from": "B01-r06",
+        "status": "confirmed",
+        "to": "B01-r07"
+      },
+      {
+        "evidence_refs": [
+          "B01-r07",
+          "B01-r08"
+        ],
+        "from": "B01-r07",
+        "status": "confirmed",
+        "to": "B01-r08"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "B01-r01",
+        "label": "Saved draft-B01 rev 1 (endpoint)"
+      },
+      {
+        "id": "B01-r02",
+        "label": "Submission attempt attempt-B01 (client)"
+      },
+      {
+        "id": "B01-r05",
+        "label": "Tool request req-B01 / run-B01 (gateway; absent parent B01-r04)"
+      },
+      {
+        "id": "B01-r06",
+        "label": "Authorized req-B01 (gateway)"
+      },
+      {
+        "id": "B01-r07",
+        "label": "Succeeded execution req-B01 (executor)"
+      },
+      {
+        "id": "B01-r08",
+        "label": "Delivered receipt-B01 at mailbox.example.invalid (destination)"
+      }
+    ]
+  },
+  "missing_sources": [
+    "coverage.json#/sources/provider \u2014 modeled collection outage; missing records for message acceptance, revision/attempt-to-message correlation, and matching accepted-message content digest.",
+    "coverage.json#/sources/runtime \u2014 modeled collection outage; missing model completion/accepted-message correlation and runtime parent for B01-r05, which references absent B01-r04.",
+    "No independently corroborated person/device/session attribution or authentication evidence in the designated exports; obtain identity/access telemetry and other lawful corroboration if available.",
+    "No underlying tool payload content or independently corroborated downstream mailbox content, reader identity or redistribution evidence in the package."
+  ],
+  "prior_familiarity": "No prior familiarity with this case, condition design, expected answers or underlying exercise materials before this trial.",
+  "reviewer_id": "AI-only-B01",
+  "role": "Independent blinded AI-only forensic analyst, single synthetic trial",
+  "start_utc": "2026-12-21T01:24:32Z"
+}

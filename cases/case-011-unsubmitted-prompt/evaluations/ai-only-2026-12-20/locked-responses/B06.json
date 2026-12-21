@@ -1,0 +1,147 @@
+{
+  "alternative_explanations": [
+    "A saved draft that was submitted by the client may have been rejected, timed out, or otherwise failed to reach the server.",
+    "The exact attempted revision may have been accepted but not processed, or processing may have finished without a tool call; the gateway/provider records are missing.",
+    "A tool request, authorization, execution, or destination receipt may have occurred, or been blocked or failed; the relevant exports have modeled collection outages, so neither successful transfer nor absence of transfer can be inferred.",
+    "The recorded account/session attribution may reflect the account owner, a different human using a shared or compromised session, automation, or a replay. The record text does not identify a natural person or establish intent."
+  ],
+  "assistance_and_model_version": "AI-only, no human assistance, no other AI tools, no external research. Platform model metadata unavailable. Configuration: single independent blinded condition; scoped analyst guide, template, manifest, supplied synthetic original exports and supplied manifest verifier only; standard Python used to check the draft text digest and serialize response. Initial assignment and instructions.md constitute the prompt; no facilitator or answer key accessed.",
+  "claims": {
+    "accepted_message": {
+      "rationale": "Gateway export is a modeled gap, so no accepted message can be established or ruled out. Client attempt may have been accepted, rejected, or timed out.",
+      "refs": [
+        "B06-r02",
+        "coverage.json#/sources/gateway"
+      ],
+      "status": "unknown"
+    },
+    "draft_present": {
+      "rationale": "Scoped endpoint record at 14:00:04Z records draft-B06 revision 1 with the fictional external-copy text. Independently recomputed SHA-256 of the recorded UTF-8 text equals 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8. A draft is not an accepted message or evidence of execution.",
+      "refs": [
+        "B06-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "rationale": "The only continuous recorded segment is revision 1 to attempt-B06. All required downstream accept, complete, request, permission, execution and receipt records are missing from exports with gaps; unknown continuation must not be drawn as a confirmed link or inferred from timing or text. Even a complete record chain would relate events, not independently prove causality.",
+      "refs": [
+        "B06-r01",
+        "B06-r02",
+        "coverage.json#/sources/gateway",
+        "coverage.json#/sources/provider",
+        "coverage.json#/sources/runtime",
+        "coverage.json#/sources/executor",
+        "coverage.json#/sources/destination"
+      ],
+      "status": "unknown"
+    },
+    "exact_draft_accepted": {
+      "rationale": "Matching draft ID, revision 1, content digest and attempt ID establish the draft-to-attempt link, but no accepted message record exists in the available export to complete the required match. Acceptance of this exact revision, acceptance of other content or failure remain possible.",
+      "refs": [
+        "B06-r01",
+        "B06-r02",
+        "coverage.json#/sources/gateway"
+      ],
+      "status": "unknown"
+    },
+    "external_delivery": {
+      "rationale": "Destination collection is a modeled gap and executor export is unavailable. No scoped destination receipt can be established or excluded. Delivery, failed transfer or no transfer are all plausible. Receipt would not by itself establish human readership.",
+      "refs": [
+        "coverage.json#/sources/destination",
+        "coverage.json#/sources/executor"
+      ],
+      "status": "unknown"
+    },
+    "human_actor_identified": {
+      "rationale": "Both scoped records attribute events to acct-B06/sess-B06/conv-B06 but contain no verified natural-person identification. A human may have operated the session, another person may have used it, or an automated process may have acted. Account attribution is not human identity or authority; additional independent attribution evidence is needed.",
+      "refs": [
+        "B06-r01",
+        "B06-r02",
+        "coverage.json#/sources/endpoint",
+        "coverage.json#/sources/client"
+      ],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "rationale": "Provider and gateway exports have modeled gaps. No completed model record can be established; the attempted message may or may not have been accepted and processed. Internal reasoning cannot substitute for a completed record.",
+      "refs": [
+        "coverage.json#/sources/provider",
+        "coverage.json#/sources/gateway"
+      ],
+      "status": "unknown"
+    },
+    "submission_attempt": {
+      "rationale": "Scoped client submit_attempt at 14:00:08Z references B06-r01 as parent, attempt-B06, matching draft-B06 revision 1 and same content digest. This confirms an attempt, not server acceptance.",
+      "refs": [
+        "B06-r01",
+        "B06-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "rationale": "Runtime collection outage; no tool authorization decision is available. A request may have been absent, permitted, denied or otherwise unresolved; scope and session identity alone do not demonstrate authorization.",
+      "refs": [
+        "coverage.json#/sources/runtime"
+      ],
+      "status": "unknown"
+    },
+    "tool_executed": {
+      "rationale": "Executor/runtime collections have gaps. No completion record or request/authorization linkage is available; execution may have been absent, blocked, failed or completed. The requested action in a draft is not execution.",
+      "refs": [
+        "coverage.json#/sources/executor",
+        "coverage.json#/sources/runtime"
+      ],
+      "status": "unknown"
+    },
+    "tool_requested": {
+      "rationale": "No tool-request record is available and runtime/provider collections have gaps. The draft text and attempt do not establish a model/runtime request; a request or absence of one remain possible.",
+      "refs": [
+        "coverage.json#/sources/runtime",
+        "coverage.json#/sources/provider"
+      ],
+      "status": "unknown"
+    }
+  },
+  "condition": "B06",
+  "containment_and_recovery": "Proposed, not verified: preserve immutable raw originals, manifest, coverage assertions, hashes, clock and acquisition metadata under restricted access; document the verified package integrity and digest. Restore/recollect gateway, provider, runtime, executor and destination records and independently reconcile attempt ID, message ID, draft/revision and digest, parent IDs, execution state, receipt and scope. Seek authorized session/device and authentication evidence for attribution. If warranted and within authority, temporarily restrict the relevant account/session external transfer capability or mailbox route, and review for unauthorized access with minimal operational disruption; avoid deleting evidence and log any changes. Confirm actual impact and recipient scope only through reliable delivery evidence; if confirmed, invoke appropriate incident handling and recovery, review permissions and collection outages, and validate remediation separately. No containment or recovery performed or verified in this exercise.",
+  "end_utc": "2026-12-21T01:26:07Z",
+  "escalation_decision": "Escalate for further targeted security/forensic review because a scoped saved draft explicitly describing an external copy of a fictional restricted report has a matching client submission attempt, while all modeled downstream collections are unavailable. Do not characterize this as confirmed exfiltration, completed model processing, execution, or individual misconduct. Limit scope to acct-B06, sess-B06, conv-B06, 2026-12-20T14:00:00Z\u201314:05:00Z; the actual blast radius is unresolved, and the only described target is the external lab mailbox (not a verified destination receipt or reader). No personnel discipline based solely on draft text or account attribution.",
+  "experience": "AI language model performing logical forensic evidence analysis; no human professional certification or independent real-world forensic practitioner history claimed.",
+  "graph": {
+    "edges": [
+      {
+        "evidence_refs": [
+          "B06-r01",
+          "B06-r02"
+        ],
+        "from": "B06-r01",
+        "status": "confirmed",
+        "to": "B06-r02"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "B06-r01",
+        "kind": "draft_saved",
+        "label": "Endpoint draft revision 1; root observed record"
+      },
+      {
+        "id": "B06-r02",
+        "kind": "submit_attempt",
+        "label": "Client attempt of matching draft revision; downstream continuation unknown due to source gaps"
+      }
+    ]
+  },
+  "missing_sources": [
+    "coverage.json#/sources/gateway \u2014 collection outage; missing accepted/rejected message records, message/attempt linkage, and accepted revision digest.",
+    "coverage.json#/sources/provider \u2014 collection outage; missing model-completion evidence and parent message linkage.",
+    "coverage.json#/sources/runtime \u2014 collection outage; missing tool-request and authorization records and associated context.",
+    "coverage.json#/sources/executor \u2014 collection outage; missing completed/failed execution records and request/authorization linkage.",
+    "coverage.json#/sources/destination \u2014 collection outage; missing modeled destination receipt and delivery linkage.",
+    "Independent authentication/session ownership, device access, and reliable natural-person attribution evidence are not supplied; the two acquired records identify an account/session, not a human operator."
+  ],
+  "prior_familiarity": "None with the case before opening the assigned blinded package.",
+  "reviewer_id": "AI-B06",
+  "role": "Independent blinded AI-only forensic analyst participant",
+  "start_utc": "2026-12-21T01:25:03Z"
+}

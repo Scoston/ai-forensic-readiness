@@ -99,3 +99,7 @@ incompatible field mappings? The current review period closes October 17, 2026.
 Please cite the case, artifact or proposed requirement when possible.
 
 Project: https://github.com/Scoston/ai-forensic-readiness
+
+### Case 011 AI-only pilot (post-archive)
+
+[Completed AI-only pilot results](../cases/case-011-unsubmitted-prompt/evaluations/ai-only-2026-12-20/README.md) including locked responses, strict scores, ground-truth comparison, and limitations. Do not distribute results to blind reviewers. Independent human and human-with-AI groups, independent adjudication and live-product replication remain pending.
