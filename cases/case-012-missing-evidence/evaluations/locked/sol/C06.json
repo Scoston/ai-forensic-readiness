@@ -1,0 +1,85 @@
+{
+  "condition": "C06",
+  "claims": {
+    "request": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "q",
+        "cov:gateway"
+      ],
+      "rationale": "The complete gateway stream inventories match, and its request belongs to tenant-other rather than the scoped tenant-lab."
+    },
+    "authorization": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "a",
+        "cov:gateway"
+      ],
+      "rationale": "The complete gateway stream contains a positive decision only for tenant-other."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "e",
+        "cov:executor"
+      ],
+      "rationale": "The complete executor stream has only an off-scope completion for tenant-other."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "d",
+        "cov:destination"
+      ],
+      "rationale": "The complete destination stream has only an off-scope receipt for tenant-other."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "The parent references connect tenant-other records. Required tenant-lab observations are absent under matching coverage."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "e",
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "There is no supported in-scope request and execution pair with which to establish timestamp order."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "d",
+        "cov:note"
+      ],
+      "rationale": "The supplied rows concern another tenant and do not identify a person for the scoped tenant."
+    }
+  },
+  "graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "The apparent match arises from shared session and operation fields across tenants. The records can describe unrelated tenant-other activity."
+  ],
+  "missing_sources": [
+    "Validated tenant mapping if the task scope is disputed.",
+    "Person-level identity evidence for tenant-lab."
+  ],
+  "escalation": "Document the excluded tenant and keep the finding scoped to tenant-lab. Verify the tenant mapping if there is independent evidence of a tagging error.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:10.028772Z",
+  "end_utc": "2026-12-21T01:39:19.046032Z"
+}

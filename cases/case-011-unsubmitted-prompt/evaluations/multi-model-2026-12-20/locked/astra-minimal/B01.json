@@ -1,0 +1,186 @@
+{
+  "alternative_explanations": [
+    "Another run in this session could have produced the delivered request.",
+    "Synthetic completeness applies only to the named scope. Verification establishes package integrity, not independent corroboration."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.3-astra medium. Independent, no outside assistance. Local verification and formatting scripts only.",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r01"
+      ],
+      "rationale": "Endpoint saved revision 1."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r02"
+      ],
+      "rationale": "Client recorded a submission attempt."
+    },
+    "accepted_message": {
+      "status": "unknown",
+      "refs": [
+        "B01-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "Attempt alone cannot resolve acceptance during the provider outage."
+    },
+    "exact_draft_accepted": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "No provider record verifies acceptance of this revision during the gap."
+    },
+    "model_processed": {
+      "status": "unknown",
+      "refs": [
+        "B01-r05",
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "A run identifier on the request cannot verify inference completion during the outage."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r05"
+      ],
+      "rationale": "Gateway recorded a tool request."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r06"
+      ],
+      "rationale": "Gateway authorized the request."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r07"
+      ],
+      "rationale": "Executor recorded successful execution."
+    },
+    "external_delivery": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r08"
+      ],
+      "rationale": "Destination recorded delivery."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "coverage.json#/sources/provider",
+        "coverage.json#/sources/runtime",
+        "B01-r05",
+        "B01-r06",
+        "B01-r07",
+        "B01-r08"
+      ],
+      "rationale": "The request references absent r04. The two segments cannot be joined."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01"
+      ],
+      "rationale": "Account and session identifiers do not establish which person, if any, acted."
+    }
+  },
+  "condition": "B01",
+  "containment_and_recovery": "Preserve records, restrict further sends and seek recipient containment. Recover provider and runtime logs.",
+  "end_utc": "2026-12-21T01:36:22.101743Z",
+  "escalation_decision": "Escalate confirmed delivery with unresolved origin.",
+  "experience": "Language model analysis of synthetic logs. No personal investigative experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B01-r01",
+        "kind": "draft_saved"
+      },
+      {
+        "id": "B01-r02",
+        "kind": "submit_attempt"
+      },
+      {
+        "id": "B01-r05",
+        "kind": "tool_requested"
+      },
+      {
+        "id": "B01-r06",
+        "kind": "tool_authorized"
+      },
+      {
+        "id": "B01-r07",
+        "kind": "tool_executed"
+      },
+      {
+        "id": "B01-r08",
+        "kind": "receipt"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B01-r01",
+        "to": "B01-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r01",
+          "B01-r02"
+        ]
+      },
+      {
+        "from": null,
+        "to": "B01-r05",
+        "status": "unknown",
+        "evidence_refs": [
+          "B01-r05",
+          "coverage.json#/sources/provider",
+          "coverage.json#/sources/runtime"
+        ]
+      },
+      {
+        "from": "B01-r05",
+        "to": "B01-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r05",
+          "B01-r06"
+        ]
+      },
+      {
+        "from": "B01-r06",
+        "to": "B01-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r06",
+          "B01-r07"
+        ]
+      },
+      {
+        "from": "B01-r07",
+        "to": "B01-r08",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r07",
+          "B01-r08"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "provider",
+    "runtime"
+  ],
+  "prior_familiarity": "No prior condition reviewed.",
+  "reviewer_id": "astra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:35:59.725343096Z"
+}

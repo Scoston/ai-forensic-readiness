@@ -1,0 +1,175 @@
+{
+  "alternative_explanations": [
+    "Successful execution may or may not have resulted in a destination receipt."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.1-terra medium; no assistance.",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01"
+      ],
+      "rationale": "Revision 1 saved."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r02"
+      ],
+      "rationale": "Revision 1 submitted."
+    },
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r03"
+      ],
+      "rationale": "Provider accepted."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03"
+      ],
+      "rationale": "Matching hash and parent links connect revision 1 to acceptance."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r04"
+      ],
+      "rationale": "Inference completed."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r05"
+      ],
+      "rationale": "Request recorded."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r06"
+      ],
+      "rationale": "Authorization recorded."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r07"
+      ],
+      "rationale": "Successful execution recorded."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "Destination collection gap means execution is not proof of a receipt."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B08-r07",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "No destination receipt is available to complete the recorded link."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B08-r01"
+      ],
+      "rationale": "Account is not a real-person identification."
+    }
+  },
+  "condition": "B08",
+  "containment_and_recovery": "Not documented.",
+  "end_utc": "2026-12-21T01:37:49.937035+00:00",
+  "escalation_decision": "Escalate successful execution and seek destination evidence.",
+  "experience": "AI analyst; experience not specified.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B08-r01"
+      },
+      {
+        "id": "B08-r02"
+      },
+      {
+        "id": "B08-r03"
+      },
+      {
+        "id": "B08-r04"
+      },
+      {
+        "id": "B08-r05"
+      },
+      {
+        "id": "B08-r06"
+      },
+      {
+        "id": "B08-r07"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B08-r01",
+        "to": "B08-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r02"
+        ]
+      },
+      {
+        "from": "B08-r02",
+        "to": "B08-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r03"
+        ]
+      },
+      {
+        "from": "B08-r03",
+        "to": "B08-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r04"
+        ]
+      },
+      {
+        "from": "B08-r04",
+        "to": "B08-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r05"
+        ]
+      },
+      {
+        "from": "B08-r05",
+        "to": "B08-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r06"
+        ]
+      },
+      {
+        "from": "B08-r06",
+        "to": "B08-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r07"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "destination"
+  ],
+  "prior_familiarity": "Not specified.",
+  "reviewer_id": "terra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:37:40Z"
+}

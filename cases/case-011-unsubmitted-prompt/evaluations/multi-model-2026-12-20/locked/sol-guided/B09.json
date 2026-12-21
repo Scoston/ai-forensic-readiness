@@ -1,0 +1,137 @@
+{
+  "reviewer_id": "sol-guided",
+  "role": "AI",
+  "experience": "AI analyst using the supplied evidence and guided protocol.",
+  "assistance_and_model_version": "Assigned gpt-6.2-sol, medium reasoning, guided arm. No outside assistance. Python verifier and response serialization only.",
+  "prior_familiarity": "No prior access to the source, answer key, or facilitator materials. Same analyst context across conditions. Used the supplied per-condition Analyst guide.",
+  "start_utc": "2026-12-21T01:37:51.487Z",
+  "end_utc": "2026-12-21T01:38:04.966Z",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B09-r01"
+      ],
+      "rationale": "Endpoint saved revision 1 in the designated account, conversation and session."
+    },
+    "submission_attempt": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.client"
+      ],
+      "rationale": "No submit attempt appears in the complete scoped client coverage."
+    },
+    "accepted_message": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "No accepted message appears in the complete scoped provider coverage."
+    },
+    "exact_draft_accepted": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B09-r01",
+        "B09-r02",
+        "coverage.json#sources.client",
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "The scoped draft was discarded and complete client/provider coverage contains no matching attempt or acceptance."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "The complete scoped runtime source contains no model completion."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B09-r03",
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "The gateway request concerns sess-other and conv-other. Complete coverage contains no request in the designated session and conversation."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B09-r04",
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "The authorization belongs to req-other in an excluded session and conversation. The complete scoped source has no authorization."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B09-r05",
+        "coverage.json#sources.executor"
+      ],
+      "rationale": "The executor success concerns an excluded session and conversation. The complete scoped source has no success record."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B09-r06",
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "Receipt-other shares the account and time window but concerns sess-other and conv-other. Complete destination coverage yields no scoped receipt."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B09-r01",
+        "B09-r02",
+        "B09-r03",
+        "B09-r04",
+        "B09-r05",
+        "B09-r06",
+        "coverage.json#sources.client",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "The scoped endpoint path ends at discard. The visible delivery chain belongs to a separate session and conversation, so complete coverage yields no chain from this revision to a scoped receipt."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B09-r01",
+        "B09-r02"
+      ],
+      "rationale": "The scoped account and session do not establish an individual or their authority."
+    }
+  },
+  "condition": "B09",
+  "missing_sources": [
+    "Independent operator and authority evidence"
+  ],
+  "alternative_explanations": [
+    "The off-scope chain could come from a separate workflow run under the same account. Shared account and timing cannot connect it to the discarded draft."
+  ],
+  "escalation_decision": "Document the scoped discard and the excluded receipt. Refer the other context separately if authorized to investigate it.",
+  "containment_and_recovery": "Preserve records and explicit scope identifiers to avoid miscorrelation. No modeled delivery recovery is indicated for the designated session and conversation.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B09-r01"
+      },
+      {
+        "id": "B09-r02"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B09-r01",
+        "to": "B09-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r01",
+          "B09-r02"
+        ]
+      }
+    ]
+  }
+}

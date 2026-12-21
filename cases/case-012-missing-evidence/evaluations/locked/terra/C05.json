@@ -1,0 +1,105 @@
+{
+  "condition": "C05",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "Authenticated simulated gateway record reports a scoped request."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a"
+      ],
+      "rationale": "Authenticated simulated gateway record reports a scoped positive decision."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e"
+      ],
+      "rationale": "Authenticated simulated executor record reports a completed scoped action."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "Authenticated simulated destination record reports receipt, not human receipt."
+    },
+    "request_execution_link": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "a",
+        "e"
+      ],
+      "rationale": "Authorization names request q and execution names authorization a, forming the explicit chain."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "e"
+      ],
+      "rationale": "Request interval 15:00:13\u201327 and execution interval 15:00:18\u201332 overlap; definite order is not established."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [],
+      "rationale": "No reliable individual attribution is supplied; a session or tenant is not a person."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "q"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "a"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "d",
+          "e"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Events outside this tenant, session, operation or time window are not ruled out.",
+    "Clock uncertainty permits either chronological order despite the parent chain."
+  ],
+  "missing_sources": [
+    "Reliable individual attribution evidence",
+    "More precise clock synchronization or independent timing evidence"
+  ],
+  "escalation": "Seek the missing evidence only if the scoped finding matters; preserve source records and avoid assigning an individual without corroboration.",
+  "assigned_model": "gpt-6.1-terra medium",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:18Z",
+  "end_utc": "2026-12-21T01:39:00.740458Z"
+}

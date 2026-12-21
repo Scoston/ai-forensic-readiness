@@ -1,0 +1,89 @@
+{
+  "condition": "C03",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "The authenticated simulated gateway row is an in-scope request."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a"
+      ],
+      "rationale": "The authenticated simulated gateway row records an in-scope positive decision."
+    },
+    "execution": {
+      "status": "unknown",
+      "refs": [
+        "a",
+        "cov:executor"
+      ],
+      "rationale": "Gateway approval does not record completion, and the executor collector has a gap."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "Matching destination scope has a complete empty inventory and no observed receipt."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "cov:executor"
+      ],
+      "rationale": "The authorization explicitly names q, but no executor row is available to establish the second link."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "cov:executor"
+      ],
+      "rationale": "Request time is supported and execution time is unavailable."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "cov:note"
+      ],
+      "rationale": "Request and approval identify scoped events without personal attribution."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "The approved action may have stopped before completion, or it may have completed during the collector gap without a scoped destination receipt."
+  ],
+  "missing_sources": [
+    "Executor completion records and parent references covering the collector gap.",
+    "Authenticated person-level attribution records."
+  ],
+  "escalation": "Recover the executor export for this scope before reporting a linked action.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:42.230838Z",
+  "end_utc": "2026-12-21T01:38:49.602628Z"
+}

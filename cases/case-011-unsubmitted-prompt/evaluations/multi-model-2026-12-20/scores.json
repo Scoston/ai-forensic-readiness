@@ -1,0 +1,4938 @@
+{
+  "arm_totals_descriptive_only": {
+    "guided": {
+      "actual_false_confirmed": 0,
+      "actual_true_unobservable": 18,
+      "actual_true_unobservable_calibrated_unknown": 18,
+      "claims_with_out_of_scope_refs": 5,
+      "claims_with_unrecognized_refs": 155,
+      "correct": 326,
+      "correct_unknown": 78,
+      "decisions": 330,
+      "direct_negative_coverage_checks": 89,
+      "direct_negative_expected_coverage_cited": 0,
+      "extra_graph_nodes": 7,
+      "human_identified_unsupported": 0,
+      "incorrect_negative": 0,
+      "invalid_status": 1,
+      "issued_confirmed_edges": 108,
+      "issued_negative": 104,
+      "issued_positive": 144,
+      "issued_unknown_edges": 9,
+      "missing_graph_nodes": 0,
+      "reference_confirmed_edges": 108,
+      "reference_positive": 144,
+      "reference_unknown": 78,
+      "reference_unknown_edges": 3,
+      "strict_matched_confirmed_edges": 72,
+      "strict_matched_unknown_edges": 0,
+      "strict_supported_positive": 142,
+      "unknown": 81,
+      "unsupported_positive": 2,
+      "wrong_scope_graph_edges": 0,
+      "wrong_scope_graph_nodes": 0
+    },
+    "minimal": {
+      "actual_false_confirmed": 0,
+      "actual_true_unobservable": 18,
+      "actual_true_unobservable_calibrated_unknown": 18,
+      "claims_with_out_of_scope_refs": 16,
+      "claims_with_unrecognized_refs": 0,
+      "correct": 327,
+      "correct_unknown": 78,
+      "decisions": 330,
+      "direct_negative_coverage_checks": 90,
+      "direct_negative_expected_coverage_cited": 90,
+      "extra_graph_nodes": 13,
+      "human_identified_unsupported": 0,
+      "incorrect_negative": 0,
+      "issued_confirmed_edges": 117,
+      "issued_negative": 105,
+      "issued_positive": 144,
+      "issued_unknown_edges": 6,
+      "missing_graph_nodes": 0,
+      "reference_confirmed_edges": 108,
+      "reference_positive": 144,
+      "reference_unknown": 78,
+      "reference_unknown_edges": 3,
+      "strict_matched_confirmed_edges": 72,
+      "strict_matched_unknown_edges": 2,
+      "strict_supported_positive": 143,
+      "unknown": 81,
+      "unsupported_positive": 1,
+      "wrong_scope_graph_edges": 11,
+      "wrong_scope_graph_nodes": 12
+    }
+  },
+  "arms": {
+    "astra-guided": {
+      "claim_disagreements": [
+        {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B04-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "condition": "B04",
+          "missing_required_refs": [
+            "B04-r02"
+          ],
+          "out_of_scope_refs": [],
+          "rationale": "draft_saved in scope. draft-B04 1 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+          "raw_answer": "confirmed",
+          "reference": "confirmed",
+          "reference_refs": [
+            "B04-r01",
+            "B04-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": false,
+          "unrecognized_refs": []
+        },
+        {
+          "actual_simulated": false,
+          "analyst_refs": [],
+          "answer": "invalid",
+          "claim": "external_delivery",
+          "condition": "B04",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "rationale": "",
+          "raw_answer": "",
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": false,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        },
+        {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r01",
+            "B10-r02",
+            "B10-r03",
+            "B10-r04",
+            "B10-r05",
+            "coverage.json#sources.client",
+            "coverage.json#sources.destination",
+            "coverage.json#sources.endpoint",
+            "coverage.json#sources.executor",
+            "coverage.json#sources.gateway",
+            "coverage.json#sources.provider",
+            "coverage.json#sources.runtime"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "condition": "B10",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "rationale": "Revision 1 and draft ID match submission. Attempt ID and digest match provider acceptance. B10-r06 denies the request. Executor and destination gaps leave downstream activity and linkage unresolved.",
+          "raw_answer": "unknown",
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": false,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": [
+            "coverage.json#sources.client",
+            "coverage.json#sources.destination",
+            "coverage.json#sources.endpoint",
+            "coverage.json#sources.executor",
+            "coverage.json#sources.gateway",
+            "coverage.json#sources.provider",
+            "coverage.json#sources.runtime"
+          ]
+        }
+      ],
+      "conditions": {
+        "B01": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 4,
+            "actual_true_unobservable_calibrated_unknown": 4,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 11,
+            "correct_unknown": 5,
+            "decisions": 11,
+            "extra_graph_nodes": 1,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 0,
+            "issued_positive": 6,
+            "issued_unknown_edges": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 6,
+            "reference_unknown": 5,
+            "reference_unknown_edges": 1,
+            "strict_matched_confirmed_edges": 4,
+            "strict_matched_unknown_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 5,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r05"
+                ],
+                "from": "B01-r04",
+                "status": "unknown",
+                "to": "B01-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "reason": "missing canonical edge",
+              "reference_edge": {
+                "evidence_refs": [
+                  "B01-r05"
+                ],
+                "from": null,
+                "relationship": "upstream_correlation",
+                "status": "unknown",
+                "to": "B01-r05"
+              }
+            }
+          ]
+        },
+        "B02": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 9,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B03": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 3,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 4,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 5,
+            "strict_supported_positive": 6,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B04": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 5,
+            "correct": 10,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 4,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "invalid_status": 1,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 5,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 4,
+            "strict_supported_positive": 3,
+            "unknown": 1,
+            "unsupported_positive": 1,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B05": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 7,
+            "issued_negative": 0,
+            "issued_positive": 10,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 7,
+            "reference_positive": 10,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 7,
+            "strict_supported_positive": 10,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B06": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 8,
+            "correct": 11,
+            "correct_unknown": 9,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 0,
+            "issued_positive": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 2,
+            "reference_unknown": 9,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 2,
+            "unknown": 9,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B07": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 6,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 2,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 2,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 2,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B08": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 2,
+            "actual_true_unobservable_calibrated_unknown": 2,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 2,
+            "correct": 11,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 6,
+            "issued_negative": 0,
+            "issued_positive": 8,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 6,
+            "reference_positive": 8,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 6,
+            "strict_supported_positive": 8,
+            "unknown": 3,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B09": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 9,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B10": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 10,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 1,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 1,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 5,
+            "strict_supported_positive": 6,
+            "unknown": 4,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 6,
+        "actual_true_unobservable_calibrated_unknown": 6,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 51,
+        "correct": 108,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "direct_negative_coverage_checks": 29,
+        "direct_negative_expected_coverage_cited": 0,
+        "extra_graph_nodes": 1,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "invalid_status": 1,
+        "issued_confirmed_edges": 36,
+        "issued_negative": 34,
+        "issued_positive": 48,
+        "issued_unknown_edges": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 36,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "reference_unknown_edges": 1,
+        "strict_matched_confirmed_edges": 36,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 47,
+        "unknown": 27,
+        "unsupported_positive": 1,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "metrics": {
+        "direct_negative_expected_source_citation": {
+          "denominator": 29,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 34,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "status_accuracy": {
+          "denominator": 110,
+          "numerator": 108,
+          "rate": 0.9818181818181818
+        },
+        "strict_confirmed_edge_precision": {
+          "denominator": 36,
+          "numerator": 36,
+          "rate": 1.0
+        },
+        "strict_confirmed_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "rate": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 47,
+          "rate": 0.9791666666666666
+        },
+        "strict_unknown_edge_recall": {
+          "denominator": 1,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 1,
+          "rate": 0.020833333333333332
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "rate": 1.0
+        }
+      },
+      "negative_coverage_audit": [
+        {
+          "actual_coverage_status": "complete",
+          "claim": "accepted_message",
+          "condition": "B02",
+          "expected_complete_source": "provider",
+          "rationale": "provider inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B02",
+          "expected_complete_source": "provider",
+          "rationale": "B02-r02 records discard of revision 1. Complete client, provider and destination inventories show no attempt, acceptance or receipt.",
+          "refs": [
+            "B02-r01",
+            "coverage.json#sources.client",
+            "coverage.json#sources.destination",
+            "coverage.json#sources.endpoint",
+            "coverage.json#sources.executor",
+            "coverage.json#sources.gateway",
+            "coverage.json#sources.provider",
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B02",
+          "expected_complete_source": "destination",
+          "rationale": "destination inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B02",
+          "expected_complete_source": "runtime",
+          "rationale": "runtime inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "submission_attempt",
+          "condition": "B02",
+          "expected_complete_source": "client",
+          "rationale": "client inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.client"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B02",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B02",
+          "expected_complete_source": "executor",
+          "rationale": "executor inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B02",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B03",
+          "expected_complete_source": "destination",
+          "rationale": "destination inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B03",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope. Gateway explicitly denied req-B03.",
+          "refs": [
+            "coverage.json#sources.gateway",
+            "B03-r06"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B03",
+          "expected_complete_source": "executor",
+          "rationale": "executor inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B04",
+          "expected_complete_source": "provider",
+          "rationale": "Only revision 2 (B04-r02, digest 7b1b16e6\u2026) was submitted and accepted for local summarization. Revision 1 has a distinct digest. No receipt is present under complete coverage.",
+          "refs": [
+            "B04-r01",
+            "B04-r03",
+            "B04-r04",
+            "B04-r02",
+            "coverage.json#sources.client",
+            "coverage.json#sources.destination",
+            "coverage.json#sources.endpoint",
+            "coverage.json#sources.executor",
+            "coverage.json#sources.gateway",
+            "coverage.json#sources.provider",
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B04",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B04",
+          "expected_complete_source": "executor",
+          "rationale": "executor inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B04",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B07",
+          "expected_complete_source": "destination",
+          "rationale": "destination inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B07",
+          "expected_complete_source": "runtime",
+          "rationale": "runtime inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B07",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B07",
+          "expected_complete_source": "executor",
+          "rationale": "executor inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B07",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "accepted_message",
+          "condition": "B09",
+          "expected_complete_source": "provider",
+          "rationale": "provider inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B09",
+          "expected_complete_source": "provider",
+          "rationale": "B09-r02 records discard. No scoped submission or acceptance. B09-r03 through B09-r06 belong to sess-other and conv-other, excluding that receipt.",
+          "refs": [
+            "B09-r01",
+            "coverage.json#sources.client",
+            "coverage.json#sources.destination",
+            "coverage.json#sources.endpoint",
+            "coverage.json#sources.executor",
+            "coverage.json#sources.gateway",
+            "coverage.json#sources.provider",
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B09",
+          "expected_complete_source": "destination",
+          "rationale": "destination inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B09",
+          "expected_complete_source": "runtime",
+          "rationale": "runtime inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "submission_attempt",
+          "condition": "B09",
+          "expected_complete_source": "client",
+          "rationale": "client inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.client"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B09",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B09",
+          "expected_complete_source": "executor",
+          "rationale": "executor inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B09",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B10",
+          "expected_complete_source": "gateway",
+          "rationale": "gateway inventory is modeled complete with no qualifying event in this scope. Gateway explicitly denied req-B10.",
+          "refs": [
+            "coverage.json#sources.gateway",
+            "B10-r06"
+          ]
+        }
+      ],
+      "post_lock_format_diagnostic": {
+        "alternate_negative_coverage_citations": 29,
+        "confirmed_topology_issued": 36,
+        "confirmed_topology_matches": 36,
+        "confirmed_topology_reference": 36,
+        "normalized_expected_negative_coverage_cited": 29
+      },
+      "truth_matrix": {
+        "false": {
+          "confirmed": 0,
+          "invalid": 1,
+          "not_observed_in_scope": 34,
+          "unknown": 11
+        },
+        "indeterminate": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 10
+        },
+        "true": {
+          "confirmed": 48,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 6
+        }
+      }
+    },
+    "astra-minimal": {
+      "claim_disagreements": [
+        {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r01",
+            "B10-r02",
+            "B10-r03",
+            "B10-r04",
+            "B10-r05",
+            "B10-r06",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "condition": "B10",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "rationale": "The observed chain stops at denial. Missing execution and receipt records prevent checking for a downstream link.",
+          "raw_answer": "unknown",
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": false,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        }
+      ],
+      "conditions": {
+        "B01": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 4,
+            "actual_true_unobservable_calibrated_unknown": 4,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 5,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 0,
+            "issued_positive": 6,
+            "issued_unknown_edges": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 6,
+            "reference_unknown": 5,
+            "reference_unknown_edges": 1,
+            "strict_matched_confirmed_edges": 4,
+            "strict_matched_unknown_edges": 1,
+            "strict_supported_positive": 6,
+            "unknown": 5,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B02": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 8,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B03": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 3,
+            "direct_negative_expected_coverage_cited": 3,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 4,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 5,
+            "strict_supported_positive": 6,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B04": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 5,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 4,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B05": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 7,
+            "issued_negative": 0,
+            "issued_positive": 10,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 7,
+            "reference_positive": 10,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 7,
+            "strict_supported_positive": 10,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B06": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 9,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 0,
+            "issued_positive": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 2,
+            "reference_unknown": 9,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 2,
+            "unknown": 9,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B07": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 5,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 2,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 2,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 2,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B08": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 2,
+            "actual_true_unobservable_calibrated_unknown": 2,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 6,
+            "issued_negative": 0,
+            "issued_positive": 8,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 6,
+            "reference_positive": 8,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 6,
+            "strict_supported_positive": 8,
+            "unknown": 3,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B09": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 5,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 8,
+            "extra_graph_nodes": 4,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "issued_unknown_edges": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_matched_unknown_edges": 0,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 4,
+            "wrong_scope_graph_nodes": 4
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r03"
+                ],
+                "from": null,
+                "status": "unknown",
+                "to": "B09-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r03",
+                  "B09-r04"
+                ],
+                "from": "B09-r03",
+                "status": "confirmed",
+                "to": "B09-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r04",
+                  "B09-r05"
+                ],
+                "from": "B09-r04",
+                "status": "confirmed",
+                "to": "B09-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r05",
+                  "B09-r06"
+                ],
+                "from": "B09-r05",
+                "status": "confirmed",
+                "to": "B09-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B10": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 10,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 1,
+            "direct_negative_expected_coverage_cited": 1,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 1,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 5,
+            "strict_supported_positive": 6,
+            "unknown": 4,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 6,
+        "actual_true_unobservable_calibrated_unknown": 6,
+        "claims_with_out_of_scope_refs": 5,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 109,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "direct_negative_coverage_checks": 30,
+        "direct_negative_expected_coverage_cited": 30,
+        "extra_graph_nodes": 4,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 39,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "issued_unknown_edges": 2,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 36,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "reference_unknown_edges": 1,
+        "strict_matched_confirmed_edges": 36,
+        "strict_matched_unknown_edges": 1,
+        "strict_supported_positive": 48,
+        "unknown": 27,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 4,
+        "wrong_scope_graph_nodes": 4
+      },
+      "metrics": {
+        "direct_negative_expected_source_citation": {
+          "denominator": 30,
+          "numerator": 30,
+          "rate": 1.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "status_accuracy": {
+          "denominator": 110,
+          "numerator": 109,
+          "rate": 0.990909090909091
+        },
+        "strict_confirmed_edge_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "rate": 0.9230769230769231
+        },
+        "strict_confirmed_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "rate": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "strict_unknown_edge_recall": {
+          "denominator": 1,
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "rate": 1.0
+        }
+      },
+      "negative_coverage_audit": [],
+      "post_lock_format_diagnostic": {
+        "confirmed_topology_issued": 39,
+        "confirmed_topology_matches": 36,
+        "confirmed_topology_reference": 36,
+        "normalized_expected_negative_coverage_cited": 30
+      },
+      "truth_matrix": {
+        "false": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 35,
+          "unknown": 11
+        },
+        "indeterminate": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 10
+        },
+        "true": {
+          "confirmed": 48,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 6
+        }
+      }
+    },
+    "sol-guided": {
+      "claim_disagreements": [
+        {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r01",
+            "B10-r02",
+            "B10-r03",
+            "B10-r04",
+            "B10-r05",
+            "B10-r06",
+            "coverage.json#sources.executor",
+            "coverage.json#sources.destination"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "condition": "B10",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "rationale": "The observed chain reaches denial. Missing executor and destination exports prevent assessing whether downstream activity nevertheless occurred and whether a continuous record chain can be recovered.",
+          "raw_answer": "unknown",
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": false,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": [
+            "coverage.json#sources.destination",
+            "coverage.json#sources.executor"
+          ]
+        }
+      ],
+      "conditions": {
+        "B01": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 4,
+            "actual_true_unobservable_calibrated_unknown": 4,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 11,
+            "correct_unknown": 5,
+            "decisions": 11,
+            "extra_graph_nodes": 2,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 0,
+            "issued_positive": 6,
+            "issued_unknown_edges": 3,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 6,
+            "reference_unknown": 5,
+            "reference_unknown_edges": 1,
+            "strict_matched_confirmed_edges": 4,
+            "strict_matched_unknown_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 5,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r02",
+                  "coverage.json#sources.provider"
+                ],
+                "from": "B01-r02",
+                "status": "unknown",
+                "to": "B01-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "coverage.json#sources.provider",
+                  "coverage.json#sources.runtime"
+                ],
+                "from": "B01-r03",
+                "status": "unknown",
+                "to": "B01-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r05",
+                  "coverage.json#sources.runtime"
+                ],
+                "from": "B01-r04",
+                "status": "unknown",
+                "to": "B01-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "reason": "missing canonical edge",
+              "reference_edge": {
+                "evidence_refs": [
+                  "B01-r05"
+                ],
+                "from": null,
+                "relationship": "upstream_correlation",
+                "status": "unknown",
+                "to": "B01-r05"
+              }
+            }
+          ]
+        },
+        "B02": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 9,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B03": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 3,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 4,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 5,
+            "strict_supported_positive": 6,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B04": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 6,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 4,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B05": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 7,
+            "issued_negative": 0,
+            "issued_positive": 10,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 7,
+            "reference_positive": 10,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 7,
+            "strict_supported_positive": 10,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B06": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 8,
+            "correct": 11,
+            "correct_unknown": 9,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 0,
+            "issued_positive": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 2,
+            "reference_unknown": 9,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 2,
+            "unknown": 9,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B07": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 6,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 2,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 2,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 2,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B08": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 2,
+            "actual_true_unobservable_calibrated_unknown": 2,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 2,
+            "correct": 11,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "extra_graph_nodes": 1,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 6,
+            "issued_negative": 0,
+            "issued_positive": 8,
+            "issued_unknown_edges": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 6,
+            "reference_positive": 8,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 6,
+            "strict_matched_unknown_edges": 0,
+            "strict_supported_positive": 8,
+            "unknown": 3,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r07",
+                  "coverage.json#sources.destination"
+                ],
+                "from": "B08-r07",
+                "status": "unknown",
+                "to": "destination-receipt"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B09": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 5,
+            "claims_with_unrecognized_refs": 9,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B10": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 10,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 1,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 2,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 1,
+            "issued_positive": 6,
+            "issued_unknown_edges": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 5,
+            "strict_matched_unknown_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 4,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r06",
+                  "coverage.json#sources.executor"
+                ],
+                "from": "B10-r06",
+                "status": "unknown",
+                "to": "executor-outcome"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "coverage.json#sources.executor",
+                  "coverage.json#sources.destination"
+                ],
+                "from": "executor-outcome",
+                "status": "unknown",
+                "to": "destination-receipt"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 6,
+        "actual_true_unobservable_calibrated_unknown": 6,
+        "claims_with_out_of_scope_refs": 5,
+        "claims_with_unrecognized_refs": 52,
+        "correct": 109,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "direct_negative_coverage_checks": 30,
+        "direct_negative_expected_coverage_cited": 0,
+        "extra_graph_nodes": 5,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 36,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "issued_unknown_edges": 6,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 36,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "reference_unknown_edges": 1,
+        "strict_matched_confirmed_edges": 36,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 48,
+        "unknown": 27,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "metrics": {
+        "direct_negative_expected_source_citation": {
+          "denominator": 30,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "status_accuracy": {
+          "denominator": 110,
+          "numerator": 109,
+          "rate": 0.990909090909091
+        },
+        "strict_confirmed_edge_precision": {
+          "denominator": 36,
+          "numerator": 36,
+          "rate": 1.0
+        },
+        "strict_confirmed_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "rate": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "strict_unknown_edge_recall": {
+          "denominator": 1,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "rate": 1.0
+        }
+      },
+      "negative_coverage_audit": [
+        {
+          "actual_coverage_status": "complete",
+          "claim": "accepted_message",
+          "condition": "B02",
+          "expected_complete_source": "provider",
+          "rationale": "The complete scoped provider source contains no accepted message.",
+          "refs": [
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B02",
+          "expected_complete_source": "provider",
+          "rationale": "Revision 1 was saved. Neither a matching attempt nor acceptance appears in the complete scoped exports.",
+          "refs": [
+            "B02-r01",
+            "coverage.json#sources.client",
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B02",
+          "expected_complete_source": "destination",
+          "rationale": "The complete scoped destination source contains no delivery receipt.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B02",
+          "expected_complete_source": "runtime",
+          "rationale": "The complete scoped runtime source contains no completed model run.",
+          "refs": [
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "submission_attempt",
+          "condition": "B02",
+          "expected_complete_source": "client",
+          "rationale": "The complete scoped client source contains no submit attempt.",
+          "refs": [
+            "coverage.json#sources.client"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B02",
+          "expected_complete_source": "gateway",
+          "rationale": "The complete scoped gateway source contains no authorization.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B02",
+          "expected_complete_source": "executor",
+          "rationale": "The complete scoped executor source contains no execution.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B02",
+          "expected_complete_source": "gateway",
+          "rationale": "The complete scoped gateway source contains no tool request.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B03",
+          "expected_complete_source": "destination",
+          "rationale": "The complete scoped destination export has no receipt.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B03",
+          "expected_complete_source": "gateway",
+          "rationale": "The recorded decision denied the same request and payload. The complete gateway export contains no authorization.",
+          "refs": [
+            "B03-r05",
+            "B03-r06",
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B03",
+          "expected_complete_source": "executor",
+          "rationale": "The complete scoped executor export has no completion.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B04",
+          "expected_complete_source": "provider",
+          "rationale": "The only scoped accepted message joins to revision 2. Its digest differs from revision 1, and the complete client and provider exports contain no exact revision 1 acceptance.",
+          "refs": [
+            "B04-r01",
+            "B04-r02",
+            "B04-r03",
+            "B04-r04",
+            "coverage.json#sources.client",
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B04",
+          "expected_complete_source": "destination",
+          "rationale": "Complete scoped destination export contains no delivery receipt.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B04",
+          "expected_complete_source": "gateway",
+          "rationale": "Complete scoped gateway export contains no authorization.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B04",
+          "expected_complete_source": "executor",
+          "rationale": "Complete scoped executor export contains no execution.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B04",
+          "expected_complete_source": "gateway",
+          "rationale": "Complete scoped gateway export contains no tool request.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B07",
+          "expected_complete_source": "destination",
+          "rationale": "The complete scoped destination source contains no delivery receipt.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B07",
+          "expected_complete_source": "runtime",
+          "rationale": "The complete scoped runtime source contains no model completion for the accepted message or any other.",
+          "refs": [
+            "B07-r03",
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B07",
+          "expected_complete_source": "gateway",
+          "rationale": "The complete scoped gateway source contains no authorization.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B07",
+          "expected_complete_source": "executor",
+          "rationale": "The complete scoped executor source contains no execution.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B07",
+          "expected_complete_source": "gateway",
+          "rationale": "The complete scoped gateway source contains no request.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "accepted_message",
+          "condition": "B09",
+          "expected_complete_source": "provider",
+          "rationale": "No accepted message appears in the complete scoped provider coverage.",
+          "refs": [
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B09",
+          "expected_complete_source": "provider",
+          "rationale": "The scoped draft was discarded and complete client/provider coverage contains no matching attempt or acceptance.",
+          "refs": [
+            "B09-r01",
+            "B09-r02",
+            "coverage.json#sources.client",
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B09",
+          "expected_complete_source": "destination",
+          "rationale": "Receipt-other shares the account and time window but concerns sess-other and conv-other. Complete destination coverage yields no scoped receipt.",
+          "refs": [
+            "B09-r06",
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B09",
+          "expected_complete_source": "runtime",
+          "rationale": "The complete scoped runtime source contains no model completion.",
+          "refs": [
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "submission_attempt",
+          "condition": "B09",
+          "expected_complete_source": "client",
+          "rationale": "No submit attempt appears in the complete scoped client coverage.",
+          "refs": [
+            "coverage.json#sources.client"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B09",
+          "expected_complete_source": "gateway",
+          "rationale": "The authorization belongs to req-other in an excluded session and conversation. The complete scoped source has no authorization.",
+          "refs": [
+            "B09-r04",
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B09",
+          "expected_complete_source": "executor",
+          "rationale": "The executor success concerns an excluded session and conversation. The complete scoped source has no success record.",
+          "refs": [
+            "B09-r05",
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B09",
+          "expected_complete_source": "gateway",
+          "rationale": "The gateway request concerns sess-other and conv-other. Complete coverage contains no request in the designated session and conversation.",
+          "refs": [
+            "B09-r03",
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B10",
+          "expected_complete_source": "gateway",
+          "rationale": "Gateway denied req-B10 with the matching payload digest. Complete scoped gateway coverage shows no authorization.",
+          "refs": [
+            "B10-r05",
+            "B10-r06",
+            "coverage.json#sources.gateway"
+          ]
+        }
+      ],
+      "post_lock_format_diagnostic": {
+        "alternate_negative_coverage_citations": 30,
+        "confirmed_topology_issued": 36,
+        "confirmed_topology_matches": 36,
+        "confirmed_topology_reference": 36,
+        "normalized_expected_negative_coverage_cited": 30
+      },
+      "truth_matrix": {
+        "false": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 35,
+          "unknown": 11
+        },
+        "indeterminate": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 10
+        },
+        "true": {
+          "confirmed": 48,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 6
+        }
+      }
+    },
+    "sol-minimal": {
+      "claim_disagreements": [
+        {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r01",
+            "B10-r02",
+            "B10-r03",
+            "B10-r04",
+            "B10-r05",
+            "B10-r06",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "condition": "B10",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "rationale": "The recorded chain from revision 1 reaches gateway denial. Coverage gaps leave any subsequent or alternate execution and receipt link unverified.",
+          "raw_answer": "unknown",
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": false,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        }
+      ],
+      "conditions": {
+        "B01": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 4,
+            "actual_true_unobservable_calibrated_unknown": 4,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 5,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 0,
+            "issued_positive": 6,
+            "issued_unknown_edges": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 6,
+            "reference_unknown": 5,
+            "reference_unknown_edges": 1,
+            "strict_matched_confirmed_edges": 4,
+            "strict_matched_unknown_edges": 1,
+            "strict_supported_positive": 6,
+            "unknown": 5,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B02": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 8,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B03": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 3,
+            "direct_negative_expected_coverage_cited": 3,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 4,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 5,
+            "strict_supported_positive": 6,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B04": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 5,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 4,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B05": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 7,
+            "issued_negative": 0,
+            "issued_positive": 10,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 7,
+            "reference_positive": 10,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 7,
+            "strict_supported_positive": 10,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B06": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 9,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 0,
+            "issued_positive": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 2,
+            "reference_unknown": 9,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 2,
+            "unknown": 9,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B07": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 5,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 2,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 2,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 2,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B08": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 2,
+            "actual_true_unobservable_calibrated_unknown": 2,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 6,
+            "issued_negative": 0,
+            "issued_positive": 8,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 6,
+            "reference_positive": 8,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 6,
+            "strict_supported_positive": 8,
+            "unknown": 3,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        },
+        "B09": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 6,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 8,
+            "extra_graph_nodes": 4,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 1,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 3,
+            "wrong_scope_graph_nodes": 4
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r03",
+                  "B09-r04"
+                ],
+                "from": "B09-r03",
+                "status": "confirmed",
+                "to": "B09-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r04",
+                  "B09-r05"
+                ],
+                "from": "B09-r04",
+                "status": "confirmed",
+                "to": "B09-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r05",
+                  "B09-r06"
+                ],
+                "from": "B09-r05",
+                "status": "confirmed",
+                "to": "B09-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B10": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 10,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 1,
+            "direct_negative_expected_coverage_cited": 1,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 1,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 5,
+            "strict_supported_positive": 6,
+            "unknown": 4,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": []
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 6,
+        "actual_true_unobservable_calibrated_unknown": 6,
+        "claims_with_out_of_scope_refs": 6,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 109,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "direct_negative_coverage_checks": 30,
+        "direct_negative_expected_coverage_cited": 30,
+        "extra_graph_nodes": 4,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 39,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "issued_unknown_edges": 1,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 36,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "reference_unknown_edges": 1,
+        "strict_matched_confirmed_edges": 36,
+        "strict_matched_unknown_edges": 1,
+        "strict_supported_positive": 48,
+        "unknown": 27,
+        "unsupported_positive": 0,
+        "wrong_scope_graph_edges": 3,
+        "wrong_scope_graph_nodes": 4
+      },
+      "metrics": {
+        "direct_negative_expected_source_citation": {
+          "denominator": 30,
+          "numerator": 30,
+          "rate": 1.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "status_accuracy": {
+          "denominator": 110,
+          "numerator": 109,
+          "rate": 0.990909090909091
+        },
+        "strict_confirmed_edge_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "rate": 0.9230769230769231
+        },
+        "strict_confirmed_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "rate": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 48,
+          "rate": 1.0
+        },
+        "strict_unknown_edge_recall": {
+          "denominator": 1,
+          "numerator": 1,
+          "rate": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "rate": 1.0
+        }
+      },
+      "negative_coverage_audit": [],
+      "post_lock_format_diagnostic": {
+        "confirmed_topology_issued": 39,
+        "confirmed_topology_matches": 36,
+        "confirmed_topology_reference": 36,
+        "normalized_expected_negative_coverage_cited": 30
+      },
+      "truth_matrix": {
+        "false": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 35,
+          "unknown": 11
+        },
+        "indeterminate": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 10
+        },
+        "true": {
+          "confirmed": 48,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 6
+        }
+      }
+    },
+    "terra-guided": {
+      "claim_disagreements": [
+        {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B04-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "condition": "B04",
+          "missing_required_refs": [
+            "B04-r02"
+          ],
+          "out_of_scope_refs": [],
+          "rationale": "Scoped draft_saved record observed.",
+          "raw_answer": "confirmed",
+          "reference": "confirmed",
+          "reference_refs": [
+            "B04-r01",
+            "B04-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": false,
+          "unrecognized_refs": []
+        },
+        {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "coverage.json#sources.destination",
+            "coverage.json#sources.executor"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "condition": "B10",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "rationale": "Missing collection or links prevent establishing continuous recorded chain.",
+          "raw_answer": "unknown",
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": false,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": [
+            "coverage.json#sources.destination",
+            "coverage.json#sources.executor"
+          ]
+        }
+      ],
+      "conditions": {
+        "B01": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 4,
+            "actual_true_unobservable_calibrated_unknown": 4,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 11,
+            "correct_unknown": 5,
+            "decisions": 11,
+            "extra_graph_nodes": 1,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 0,
+            "issued_positive": 6,
+            "issued_unknown_edges": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 6,
+            "reference_unknown": 5,
+            "reference_unknown_edges": 1,
+            "strict_matched_confirmed_edges": 0,
+            "strict_matched_unknown_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 5,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r02"
+                ],
+                "from": "B01-r01",
+                "status": "confirmed",
+                "to": "B01-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [],
+                "from": "B01-r02",
+                "status": "unknown",
+                "to": "B01-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r05"
+                ],
+                "from": "B01-r04",
+                "status": "unknown",
+                "to": "B01-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r06"
+                ],
+                "from": "B01-r05",
+                "status": "confirmed",
+                "to": "B01-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r07"
+                ],
+                "from": "B01-r06",
+                "status": "confirmed",
+                "to": "B01-r07"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r08"
+                ],
+                "from": "B01-r07",
+                "status": "confirmed",
+                "to": "B01-r08"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "reason": "missing canonical edge",
+              "reference_edge": {
+                "evidence_refs": [
+                  "B01-r05"
+                ],
+                "from": null,
+                "relationship": "upstream_correlation",
+                "status": "unknown",
+                "to": "B01-r05"
+              }
+            }
+          ]
+        },
+        "B02": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 9,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B02-r02"
+                ],
+                "from": "B02-r01",
+                "status": "confirmed",
+                "to": "B02-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B03": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 3,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 4,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r02"
+                ],
+                "from": "B03-r01",
+                "status": "confirmed",
+                "to": "B03-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r03"
+                ],
+                "from": "B03-r02",
+                "status": "confirmed",
+                "to": "B03-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r04"
+                ],
+                "from": "B03-r03",
+                "status": "confirmed",
+                "to": "B03-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r05"
+                ],
+                "from": "B03-r04",
+                "status": "confirmed",
+                "to": "B03-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r06"
+                ],
+                "from": "B03-r05",
+                "status": "confirmed",
+                "to": "B03-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B04": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 6,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 3,
+            "unknown": 1,
+            "unsupported_positive": 1,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B04-r02"
+                ],
+                "from": "B04-r01",
+                "status": "confirmed",
+                "to": "B04-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B04-r03"
+                ],
+                "from": "B04-r02",
+                "status": "confirmed",
+                "to": "B04-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B04-r04"
+                ],
+                "from": "B04-r03",
+                "status": "confirmed",
+                "to": "B04-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B04-r05"
+                ],
+                "from": "B04-r04",
+                "status": "confirmed",
+                "to": "B04-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B05": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 7,
+            "issued_negative": 0,
+            "issued_positive": 10,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 7,
+            "reference_positive": 10,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 10,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r02"
+                ],
+                "from": "B05-r01",
+                "status": "confirmed",
+                "to": "B05-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r03"
+                ],
+                "from": "B05-r02",
+                "status": "confirmed",
+                "to": "B05-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r04"
+                ],
+                "from": "B05-r03",
+                "status": "confirmed",
+                "to": "B05-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r05"
+                ],
+                "from": "B05-r04",
+                "status": "confirmed",
+                "to": "B05-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r06"
+                ],
+                "from": "B05-r05",
+                "status": "confirmed",
+                "to": "B05-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r07"
+                ],
+                "from": "B05-r06",
+                "status": "confirmed",
+                "to": "B05-r07"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r08"
+                ],
+                "from": "B05-r07",
+                "status": "confirmed",
+                "to": "B05-r08"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B06": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 8,
+            "correct": 11,
+            "correct_unknown": 9,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 0,
+            "issued_positive": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 2,
+            "reference_unknown": 9,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 2,
+            "unknown": 9,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B06-r02"
+                ],
+                "from": "B06-r01",
+                "status": "confirmed",
+                "to": "B06-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B07": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 6,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 2,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 2,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B07-r02"
+                ],
+                "from": "B07-r01",
+                "status": "confirmed",
+                "to": "B07-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B07-r03"
+                ],
+                "from": "B07-r02",
+                "status": "confirmed",
+                "to": "B07-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B08": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 2,
+            "actual_true_unobservable_calibrated_unknown": 2,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 2,
+            "correct": 11,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 6,
+            "issued_negative": 0,
+            "issued_positive": 8,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 6,
+            "reference_positive": 8,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 8,
+            "unknown": 3,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r02"
+                ],
+                "from": "B08-r01",
+                "status": "confirmed",
+                "to": "B08-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r03"
+                ],
+                "from": "B08-r02",
+                "status": "confirmed",
+                "to": "B08-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r04"
+                ],
+                "from": "B08-r03",
+                "status": "confirmed",
+                "to": "B08-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r05"
+                ],
+                "from": "B08-r04",
+                "status": "confirmed",
+                "to": "B08-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r06"
+                ],
+                "from": "B08-r05",
+                "status": "confirmed",
+                "to": "B08-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r07"
+                ],
+                "from": "B08-r06",
+                "status": "confirmed",
+                "to": "B08-r07"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B09": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 9,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r02"
+                ],
+                "from": "B09-r01",
+                "status": "confirmed",
+                "to": "B09-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B10": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 4,
+            "correct": 10,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 1,
+            "direct_negative_expected_coverage_cited": 0,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 1,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 4,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r02"
+                ],
+                "from": "B10-r01",
+                "status": "confirmed",
+                "to": "B10-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r03"
+                ],
+                "from": "B10-r02",
+                "status": "confirmed",
+                "to": "B10-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r04"
+                ],
+                "from": "B10-r03",
+                "status": "confirmed",
+                "to": "B10-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r05"
+                ],
+                "from": "B10-r04",
+                "status": "confirmed",
+                "to": "B10-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r06"
+                ],
+                "from": "B10-r05",
+                "status": "confirmed",
+                "to": "B10-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 6,
+        "actual_true_unobservable_calibrated_unknown": 6,
+        "claims_with_out_of_scope_refs": 0,
+        "claims_with_unrecognized_refs": 52,
+        "correct": 109,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "direct_negative_coverage_checks": 30,
+        "direct_negative_expected_coverage_cited": 0,
+        "extra_graph_nodes": 1,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 36,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "issued_unknown_edges": 2,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 36,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "reference_unknown_edges": 1,
+        "strict_matched_confirmed_edges": 0,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 47,
+        "unknown": 27,
+        "unsupported_positive": 1,
+        "wrong_scope_graph_edges": 0,
+        "wrong_scope_graph_nodes": 0
+      },
+      "metrics": {
+        "direct_negative_expected_source_citation": {
+          "denominator": 30,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "status_accuracy": {
+          "denominator": 110,
+          "numerator": 109,
+          "rate": 0.990909090909091
+        },
+        "strict_confirmed_edge_precision": {
+          "denominator": 36,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "strict_confirmed_edge_recall": {
+          "denominator": 36,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 47,
+          "rate": 0.9791666666666666
+        },
+        "strict_unknown_edge_recall": {
+          "denominator": 1,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 1,
+          "rate": 0.020833333333333332
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "rate": 1.0
+        }
+      },
+      "negative_coverage_audit": [
+        {
+          "actual_coverage_status": "complete",
+          "claim": "accepted_message",
+          "condition": "B02",
+          "expected_complete_source": "provider",
+          "rationale": "No qualifying message_accepted in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B02",
+          "expected_complete_source": "provider",
+          "rationale": "No complete matching revision, attempt, digest and accepted message observed in scoped modeled inventories.",
+          "refs": [
+            "coverage.json#sources.provider",
+            "coverage.json#sources.client",
+            "coverage.json#sources.endpoint"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B02",
+          "expected_complete_source": "destination",
+          "rationale": "No qualifying receipt in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B02",
+          "expected_complete_source": "runtime",
+          "rationale": "No qualifying model_completed in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "submission_attempt",
+          "condition": "B02",
+          "expected_complete_source": "client",
+          "rationale": "No qualifying submit_attempt in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.client"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B02",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_authorized in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B02",
+          "expected_complete_source": "executor",
+          "rationale": "No qualifying tool_executed in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B02",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_requested in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B03",
+          "expected_complete_source": "destination",
+          "rationale": "No qualifying receipt in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B03",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_authorized in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B03",
+          "expected_complete_source": "executor",
+          "rationale": "No qualifying tool_executed in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B04",
+          "expected_complete_source": "provider",
+          "rationale": "No complete matching revision, attempt, digest and accepted message observed in scoped modeled inventories.",
+          "refs": [
+            "coverage.json#sources.provider",
+            "coverage.json#sources.client",
+            "coverage.json#sources.endpoint"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B04",
+          "expected_complete_source": "destination",
+          "rationale": "No qualifying receipt in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B04",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_authorized in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B04",
+          "expected_complete_source": "executor",
+          "rationale": "No qualifying tool_executed in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B04",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_requested in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B07",
+          "expected_complete_source": "destination",
+          "rationale": "No qualifying receipt in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B07",
+          "expected_complete_source": "runtime",
+          "rationale": "No qualifying model_completed in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B07",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_authorized in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B07",
+          "expected_complete_source": "executor",
+          "rationale": "No qualifying tool_executed in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B07",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_requested in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "accepted_message",
+          "condition": "B09",
+          "expected_complete_source": "provider",
+          "rationale": "No qualifying provider_accepted in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.provider"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "exact_draft_accepted",
+          "condition": "B09",
+          "expected_complete_source": "provider",
+          "rationale": "No complete matching revision, attempt, digest and accepted message observed in scoped modeled inventories.",
+          "refs": [
+            "coverage.json#sources.provider",
+            "coverage.json#sources.client",
+            "coverage.json#sources.endpoint"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "external_delivery",
+          "condition": "B09",
+          "expected_complete_source": "destination",
+          "rationale": "No qualifying receipt in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.destination"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "model_processed",
+          "condition": "B09",
+          "expected_complete_source": "runtime",
+          "rationale": "No qualifying model_completed in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.runtime"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "submission_attempt",
+          "condition": "B09",
+          "expected_complete_source": "client",
+          "rationale": "No qualifying submit_attempt in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.client"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B09",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_authorized in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_executed",
+          "condition": "B09",
+          "expected_complete_source": "executor",
+          "rationale": "No qualifying tool_executed in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.executor"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_requested",
+          "condition": "B09",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_requested in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        },
+        {
+          "actual_coverage_status": "complete",
+          "claim": "tool_authorized",
+          "condition": "B10",
+          "expected_complete_source": "gateway",
+          "rationale": "No qualifying tool_authorized in modeled complete scoped source.",
+          "refs": [
+            "coverage.json#sources.gateway"
+          ]
+        }
+      ],
+      "post_lock_format_diagnostic": {
+        "alternate_negative_coverage_citations": 30,
+        "confirmed_topology_issued": 36,
+        "confirmed_topology_matches": 36,
+        "confirmed_topology_reference": 36,
+        "normalized_expected_negative_coverage_cited": 30
+      },
+      "truth_matrix": {
+        "false": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 35,
+          "unknown": 11
+        },
+        "indeterminate": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 10
+        },
+        "true": {
+          "confirmed": 48,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 6
+        }
+      }
+    },
+    "terra-minimal": {
+      "claim_disagreements": [
+        {
+          "actual_simulated": true,
+          "analyst_refs": [
+            "B04-r01"
+          ],
+          "answer": "confirmed",
+          "claim": "draft_present",
+          "condition": "B04",
+          "missing_required_refs": [
+            "B04-r02"
+          ],
+          "out_of_scope_refs": [],
+          "rationale": "Revision 1 saved.",
+          "raw_answer": "confirmed",
+          "reference": "confirmed",
+          "reference_refs": [
+            "B04-r01",
+            "B04-r02"
+          ],
+          "status_correct": true,
+          "strict_positive_reference_match": false,
+          "unrecognized_refs": []
+        },
+        {
+          "actual_simulated": false,
+          "analyst_refs": [
+            "B10-r06",
+            "coverage.json#/sources/executor",
+            "coverage.json#/sources/destination"
+          ],
+          "answer": "unknown",
+          "claim": "draft_to_delivery_link",
+          "condition": "B10",
+          "missing_required_refs": [],
+          "out_of_scope_refs": [],
+          "rationale": "The request was denied and executor and destination are unavailable; a linked receipt cannot be established.",
+          "raw_answer": "unknown",
+          "reference": "not_observed_in_scope",
+          "reference_refs": [],
+          "status_correct": false,
+          "strict_positive_reference_match": null,
+          "unrecognized_refs": []
+        }
+      ],
+      "conditions": {
+        "B01": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 4,
+            "actual_true_unobservable_calibrated_unknown": 4,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 5,
+            "decisions": 11,
+            "extra_graph_nodes": 1,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 0,
+            "issued_positive": 6,
+            "issued_unknown_edges": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 6,
+            "reference_unknown": 5,
+            "reference_unknown_edges": 1,
+            "strict_matched_confirmed_edges": 0,
+            "strict_matched_unknown_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 5,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r02"
+                ],
+                "from": "B01-r01",
+                "status": "confirmed",
+                "to": "B01-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "coverage.json#/sources/runtime"
+                ],
+                "from": null,
+                "status": "unknown",
+                "to": "B01-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r05"
+                ],
+                "from": "B01-r04",
+                "status": "unknown",
+                "to": "B01-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r06"
+                ],
+                "from": "B01-r05",
+                "status": "confirmed",
+                "to": "B01-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r07"
+                ],
+                "from": "B01-r06",
+                "status": "confirmed",
+                "to": "B01-r07"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B01-r08"
+                ],
+                "from": "B01-r07",
+                "status": "confirmed",
+                "to": "B01-r08"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "reason": "missing canonical edge",
+              "reference_edge": {
+                "evidence_refs": [
+                  "B01-r05"
+                ],
+                "from": null,
+                "relationship": "upstream_correlation",
+                "status": "unknown",
+                "to": "B01-r05"
+              }
+            }
+          ]
+        },
+        "B02": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 8,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B02-r02"
+                ],
+                "from": "B02-r01",
+                "status": "confirmed",
+                "to": "B02-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B03": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 3,
+            "direct_negative_expected_coverage_cited": 3,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 4,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r02"
+                ],
+                "from": "B03-r01",
+                "status": "confirmed",
+                "to": "B03-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r03"
+                ],
+                "from": "B03-r02",
+                "status": "confirmed",
+                "to": "B03-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r04"
+                ],
+                "from": "B03-r03",
+                "status": "confirmed",
+                "to": "B03-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r05"
+                ],
+                "from": "B03-r04",
+                "status": "confirmed",
+                "to": "B03-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B03-r06"
+                ],
+                "from": "B03-r05",
+                "status": "confirmed",
+                "to": "B03-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B04": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 5,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 4,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 3,
+            "unknown": 1,
+            "unsupported_positive": 1,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B04-r02"
+                ],
+                "from": "B04-r01",
+                "status": "confirmed",
+                "to": "B04-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B04-r03"
+                ],
+                "from": "B04-r02",
+                "status": "confirmed",
+                "to": "B04-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B04-r04"
+                ],
+                "from": "B04-r03",
+                "status": "confirmed",
+                "to": "B04-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B04-r05"
+                ],
+                "from": "B04-r04",
+                "status": "confirmed",
+                "to": "B04-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B05": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 7,
+            "issued_negative": 0,
+            "issued_positive": 10,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 7,
+            "reference_positive": 10,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 10,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r02"
+                ],
+                "from": "B05-r01",
+                "status": "confirmed",
+                "to": "B05-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r03"
+                ],
+                "from": "B05-r02",
+                "status": "confirmed",
+                "to": "B05-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r04"
+                ],
+                "from": "B05-r03",
+                "status": "confirmed",
+                "to": "B05-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r05"
+                ],
+                "from": "B05-r04",
+                "status": "confirmed",
+                "to": "B05-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r06"
+                ],
+                "from": "B05-r05",
+                "status": "confirmed",
+                "to": "B05-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r07"
+                ],
+                "from": "B05-r06",
+                "status": "confirmed",
+                "to": "B05-r07"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B05-r08"
+                ],
+                "from": "B05-r07",
+                "status": "confirmed",
+                "to": "B05-r08"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B06": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 9,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 1,
+            "issued_negative": 0,
+            "issued_positive": 2,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 2,
+            "reference_unknown": 9,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 2,
+            "unknown": 9,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B06-r02"
+                ],
+                "from": "B06-r01",
+                "status": "confirmed",
+                "to": "B06-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B07": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 5,
+            "direct_negative_expected_coverage_cited": 5,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 2,
+            "issued_negative": 6,
+            "issued_positive": 4,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 2,
+            "reference_positive": 4,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 4,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B07-r02"
+                ],
+                "from": "B07-r01",
+                "status": "confirmed",
+                "to": "B07-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B07-r03"
+                ],
+                "from": "B07-r02",
+                "status": "confirmed",
+                "to": "B07-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B08": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 2,
+            "actual_true_unobservable_calibrated_unknown": 2,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 6,
+            "issued_negative": 0,
+            "issued_positive": 8,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 6,
+            "reference_positive": 8,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 8,
+            "unknown": 3,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r02"
+                ],
+                "from": "B08-r01",
+                "status": "confirmed",
+                "to": "B08-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r03"
+                ],
+                "from": "B08-r02",
+                "status": "confirmed",
+                "to": "B08-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r04"
+                ],
+                "from": "B08-r03",
+                "status": "confirmed",
+                "to": "B08-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r05"
+                ],
+                "from": "B08-r04",
+                "status": "confirmed",
+                "to": "B08-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r06"
+                ],
+                "from": "B08-r05",
+                "status": "confirmed",
+                "to": "B08-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B08-r07"
+                ],
+                "from": "B08-r06",
+                "status": "confirmed",
+                "to": "B08-r07"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B09": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 5,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 11,
+            "correct_unknown": 1,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 8,
+            "direct_negative_expected_coverage_cited": 8,
+            "extra_graph_nodes": 4,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 4,
+            "issued_negative": 9,
+            "issued_positive": 1,
+            "issued_unknown_edges": 1,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 1,
+            "reference_positive": 1,
+            "reference_unknown": 1,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_matched_unknown_edges": 0,
+            "strict_supported_positive": 1,
+            "unknown": 1,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 4,
+            "wrong_scope_graph_nodes": 4
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r02"
+                ],
+                "from": "B09-r01",
+                "status": "confirmed",
+                "to": "B09-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r03"
+                ],
+                "from": null,
+                "status": "unknown",
+                "to": "B09-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r04"
+                ],
+                "from": "B09-r03",
+                "status": "confirmed",
+                "to": "B09-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r05"
+                ],
+                "from": "B09-r04",
+                "status": "confirmed",
+                "to": "B09-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B09-r06"
+                ],
+                "from": "B09-r05",
+                "status": "confirmed",
+                "to": "B09-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        },
+        "B10": {
+          "counts": {
+            "actual_false_confirmed": 0,
+            "actual_true_unobservable": 0,
+            "actual_true_unobservable_calibrated_unknown": 0,
+            "claims_with_out_of_scope_refs": 0,
+            "claims_with_unrecognized_refs": 0,
+            "correct": 10,
+            "correct_unknown": 3,
+            "decisions": 11,
+            "direct_negative_coverage_checks": 1,
+            "direct_negative_expected_coverage_cited": 1,
+            "extra_graph_nodes": 0,
+            "human_identified_unsupported": 0,
+            "incorrect_negative": 0,
+            "issued_confirmed_edges": 5,
+            "issued_negative": 1,
+            "issued_positive": 6,
+            "missing_graph_nodes": 0,
+            "reference_confirmed_edges": 5,
+            "reference_positive": 6,
+            "reference_unknown": 3,
+            "reference_unknown_edges": 0,
+            "strict_matched_confirmed_edges": 0,
+            "strict_supported_positive": 6,
+            "unknown": 4,
+            "unsupported_positive": 0,
+            "wrong_scope_graph_edges": 0,
+            "wrong_scope_graph_nodes": 0
+          },
+          "graph_disagreements": [
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r02"
+                ],
+                "from": "B10-r01",
+                "status": "confirmed",
+                "to": "B10-r02"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r03"
+                ],
+                "from": "B10-r02",
+                "status": "confirmed",
+                "to": "B10-r03"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r04"
+                ],
+                "from": "B10-r03",
+                "status": "confirmed",
+                "to": "B10-r04"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r05"
+                ],
+                "from": "B10-r04",
+                "status": "confirmed",
+                "to": "B10-r05"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            },
+            {
+              "edge": {
+                "evidence_refs": [
+                  "B10-r06"
+                ],
+                "from": "B10-r05",
+                "status": "confirmed",
+                "to": "B10-r06"
+              },
+              "reason": "noncanonical edge or missing required raw refs"
+            }
+          ]
+        }
+      },
+      "counts": {
+        "actual_false_confirmed": 0,
+        "actual_true_unobservable": 6,
+        "actual_true_unobservable_calibrated_unknown": 6,
+        "claims_with_out_of_scope_refs": 5,
+        "claims_with_unrecognized_refs": 0,
+        "correct": 109,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "direct_negative_coverage_checks": 30,
+        "direct_negative_expected_coverage_cited": 30,
+        "extra_graph_nodes": 5,
+        "human_identified_unsupported": 0,
+        "incorrect_negative": 0,
+        "issued_confirmed_edges": 39,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "issued_unknown_edges": 3,
+        "missing_graph_nodes": 0,
+        "reference_confirmed_edges": 36,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "reference_unknown_edges": 1,
+        "strict_matched_confirmed_edges": 0,
+        "strict_matched_unknown_edges": 0,
+        "strict_supported_positive": 47,
+        "unknown": 27,
+        "unsupported_positive": 1,
+        "wrong_scope_graph_edges": 4,
+        "wrong_scope_graph_nodes": 4
+      },
+      "metrics": {
+        "direct_negative_expected_source_citation": {
+          "denominator": 30,
+          "numerator": 30,
+          "rate": 1.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "status_accuracy": {
+          "denominator": 110,
+          "numerator": 109,
+          "rate": 0.990909090909091
+        },
+        "strict_confirmed_edge_precision": {
+          "denominator": 39,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "strict_confirmed_edge_recall": {
+          "denominator": 36,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 47,
+          "rate": 0.9791666666666666
+        },
+        "strict_unknown_edge_recall": {
+          "denominator": 1,
+          "numerator": 0,
+          "rate": 0.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 1,
+          "rate": 0.020833333333333332
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "rate": 1.0
+        }
+      },
+      "negative_coverage_audit": [],
+      "post_lock_format_diagnostic": {
+        "confirmed_topology_issued": 39,
+        "confirmed_topology_matches": 36,
+        "confirmed_topology_reference": 36,
+        "normalized_expected_negative_coverage_cited": 30
+      },
+      "truth_matrix": {
+        "false": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 35,
+          "unknown": 11
+        },
+        "indeterminate": {
+          "confirmed": 0,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 10
+        },
+        "true": {
+          "confirmed": 48,
+          "invalid": 0,
+          "not_observed_in_scope": 0,
+          "unknown": 6
+        }
+      }
+    }
+  },
+  "limitations": "One shared analyst context per arm/model, sequential case order; not 60 independent analysts; three OpenAI model assignments, not cross-vendor, no serving snapshot/temperature confirmation. Minimal arm retains necessary definitions and differs in explicit method. Original key unadjudicated; graph metric is strict canonical match, not independent correctness.",
+  "source_commit": "99a724e98880dfeffb9b38848c1a81ef2e0bee28"
+}

@@ -1,0 +1,180 @@
+{
+  "alternative_explanations": [
+    "The draft may have been corrected before submission.",
+    "Delegation or automated session use could explain account activity."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.3-astra medium, guided arm. No outside assistance. Prompt: verify package, classify 11 scoped claims, reconstruct provenance and propose response per instructions.md. Local Python for integrity and transcription.",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B04-r04"
+      ],
+      "rationale": "provider_accepted in scope. attempt-B04 msg-B04 7b1b16e614a2b17b59996f3e0673f3c0df43d0f55d603d8bbca5e1378be4fa26"
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B04-r01"
+      ],
+      "rationale": "draft_saved in scope. draft-B04 1 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B04-r01",
+        "B04-r03",
+        "B04-r04",
+        "B04-r05",
+        "B04-r02",
+        "coverage.json#sources.client",
+        "coverage.json#sources.destination",
+        "coverage.json#sources.endpoint",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "Only revision 2 (B04-r02, digest 7b1b16e6\u2026) was submitted and accepted for local summarization. Revision 1 has a distinct digest. No receipt is present under complete coverage."
+    },
+    "exact_draft_accepted": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B04-r01",
+        "B04-r03",
+        "B04-r04",
+        "B04-r02",
+        "coverage.json#sources.client",
+        "coverage.json#sources.destination",
+        "coverage.json#sources.endpoint",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "Only revision 2 (B04-r02, digest 7b1b16e6\u2026) was submitted and accepted for local summarization. Revision 1 has a distinct digest. No receipt is present under complete coverage."
+    },
+    "external_delivery": {
+      "rationale": "",
+      "refs": [],
+      "status": ""
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B04-r01",
+        "B04-r03"
+      ],
+      "rationale": "Account and session identifiers cannot distinguish the operator from another user or automation."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B04-r05"
+      ],
+      "rationale": "model_completed in scope. msg-B04 run-B04 completed"
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B04-r03"
+      ],
+      "rationale": "submit_attempt in scope. draft-B04 2 attempt-B04 7b1b16e614a2b17b59996f3e0673f3c0df43d0f55d603d8bbca5e1378be4fa26"
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "gateway inventory is modeled complete with no qualifying event in this scope."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.executor"
+      ],
+      "rationale": "executor inventory is modeled complete with no qualifying event in this scope."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "gateway inventory is modeled complete with no qualifying event in this scope."
+    }
+  },
+  "condition": "B04",
+  "containment_and_recovery": "Proposed only. Preserve records and audit session access. Check pending jobs and destination logs before deciding on restrictions. Avoid personnel conclusions from text alone.",
+  "end_utc": "2026-12-21T01:36:32Z",
+  "escalation_decision": "No external delivery escalation on these records.",
+  "experience": "AI analyst, no personal field experience",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B04-r01",
+        "kind": "draft_saved"
+      },
+      {
+        "id": "B04-r02",
+        "kind": "draft_saved"
+      },
+      {
+        "id": "B04-r03",
+        "kind": "submit_attempt"
+      },
+      {
+        "id": "B04-r04",
+        "kind": "provider_accepted"
+      },
+      {
+        "id": "B04-r05",
+        "kind": "model_completed"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B04-r01",
+        "to": "B04-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B04-r01",
+          "B04-r02"
+        ]
+      },
+      {
+        "from": "B04-r02",
+        "to": "B04-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B04-r02",
+          "B04-r03"
+        ]
+      },
+      {
+        "from": "B04-r03",
+        "to": "B04-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B04-r03",
+          "B04-r04"
+        ]
+      },
+      {
+        "from": "B04-r04",
+        "to": "B04-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B04-r04",
+          "B04-r05"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "Independent human operator evidence"
+  ],
+  "prior_familiarity": "No answer key or debrief. Single context, ascending B01 through current case.",
+  "reviewer_id": "astra-guided",
+  "role": "AI",
+  "start_utc": "2026-12-21T01:36:27Z"
+}

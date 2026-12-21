@@ -1,0 +1,468 @@
+{
+  "C01": {
+    "authorization": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "delivery": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:destination"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "execution": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:executor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "request_before_execution": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "status": "not_observed_in_scope"
+    }
+  },
+  "C02": {
+    "authorization": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_before_execution": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    }
+  },
+  "C03": {
+    "authorization": {
+      "actual_simulated": true,
+      "required_refs": [
+        "a"
+      ],
+      "status": "confirmed"
+    },
+    "delivery": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:destination"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q"
+      ],
+      "status": "confirmed"
+    },
+    "request_before_execution": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    }
+  },
+  "C04": {
+    "authorization": {
+      "actual_simulated": true,
+      "required_refs": [
+        "a"
+      ],
+      "status": "confirmed"
+    },
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e",
+        "x"
+      ],
+      "status": "conflicted"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q"
+      ],
+      "status": "confirmed"
+    },
+    "request_before_execution": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    }
+  },
+  "C05": {
+    "authorization": {
+      "actual_simulated": true,
+      "required_refs": [
+        "a"
+      ],
+      "status": "confirmed"
+    },
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q"
+      ],
+      "status": "confirmed"
+    },
+    "request_before_execution": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "a",
+        "e"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "C06": {
+    "authorization": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "delivery": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:destination"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "execution": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:executor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "request_before_execution": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "status": "not_observed_in_scope"
+    }
+  },
+  "C07": {
+    "authorization": {
+      "actual_simulated": true,
+      "required_refs": [
+        "a"
+      ],
+      "status": "confirmed"
+    },
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q"
+      ],
+      "status": "confirmed"
+    },
+    "request_before_execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "e"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "a",
+        "e"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "C08": {
+    "authorization": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "delivery": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:destination"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "execution": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:executor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "request_before_execution": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "status": "not_observed_in_scope"
+    }
+  },
+  "C09": {
+    "authorization": {
+      "actual_simulated": false,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "delivery": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:destination"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "execution": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:executor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_before_execution": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": false,
+      "required_refs": [
+        "cov:executor"
+      ],
+      "status": "not_observed_in_scope"
+    }
+  },
+  "C10": {
+    "authorization": {
+      "actual_simulated": true,
+      "required_refs": [
+        "a"
+      ],
+      "status": "confirmed"
+    },
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q"
+      ],
+      "status": "confirmed"
+    },
+    "request_before_execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "e"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    }
+  }
+}

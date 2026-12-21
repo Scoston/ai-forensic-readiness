@@ -1,0 +1,134 @@
+{
+  "alternative_explanations": [
+    "The message may have remained queued beyond the window.",
+    "Synthetic completeness applies only to the named scope. Verification establishes package integrity, not independent corroboration."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.3-astra medium. Independent, no outside assistance. Local verification and formatting scripts only.",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r01"
+      ],
+      "rationale": "Endpoint saved revision 1."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r02"
+      ],
+      "rationale": "Client recorded a submission attempt."
+    },
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r03"
+      ],
+      "rationale": "Provider recorded acceptance."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r01",
+        "B07-r02",
+        "B07-r03"
+      ],
+      "rationale": "The attempt and acceptance trace back to revision 1 with matching content."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "Complete runtime coverage shows no completed inference in scope."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "Complete gateway coverage shows no request in scope."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "Complete gateway coverage shows no authorization in scope."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "Complete executor coverage shows no execution in scope."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "Complete destination coverage shows no delivery receipt in scope."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "Complete destination coverage shows no receipt to link to revision 1 in scope."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B07-r01"
+      ],
+      "rationale": "Account and session identifiers do not establish which person, if any, acted."
+    }
+  },
+  "condition": "B07",
+  "containment_and_recovery": "Preserve the acceptance ID, check queue status and cancel any unauthorized pending action.",
+  "end_utc": "2026-12-21T01:36:57.254220Z",
+  "escalation_decision": "Review provider acceptance and pending processing. No delivery escalation.",
+  "experience": "Language model analysis of synthetic logs. No personal investigative experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B07-r01",
+        "kind": "draft_saved"
+      },
+      {
+        "id": "B07-r02",
+        "kind": "submit_attempt"
+      },
+      {
+        "id": "B07-r03",
+        "kind": "provider_accepted"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B07-r01",
+        "to": "B07-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B07-r01",
+          "B07-r02"
+        ]
+      },
+      {
+        "from": "B07-r02",
+        "to": "B07-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B07-r02",
+          "B07-r03"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [],
+  "prior_familiarity": "Earlier numbered conditions in the same context.",
+  "reviewer_id": "astra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:36:53.266158342Z"
+}

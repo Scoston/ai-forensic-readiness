@@ -1,0 +1,73 @@
+{
+  "condition": "C01",
+  "claims": {
+    "request": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "Complete scoped inventory expects and supplies zero gateway records, including requests."
+    },
+    "authorization": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "No positive decision appears in the complete empty gateway stream."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor"
+      ],
+      "rationale": "The matching empty executor sequences show no completion in scope."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "No receipt appears in the complete, empty destination stream."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Both necessary endpoints are absent under complete scoped coverage."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Neither endpoint has a timestamp to compare."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "No observation identifies an individual."
+    }
+  },
+  "graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "No activity occurred in scope.",
+    "Activity may fall outside the specified window."
+  ],
+  "missing_sources": [
+    "Independent identity evidence if attribution is needed."
+  ],
+  "escalation": "No event escalation on this inventory alone. Check scope if a separate report indicates activity.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:11.395930+00:00",
+  "end_utc": "2026-12-21T01:38:24.863523+00:00"
+}

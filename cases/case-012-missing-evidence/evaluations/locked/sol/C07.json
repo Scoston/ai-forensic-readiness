@@ -1,0 +1,137 @@
+{
+  "condition": "C07",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "The gateway directly records an in-scope request."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a"
+      ],
+      "rationale": "The gateway directly records an in-scope positive authorization."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e",
+        "e-copy"
+      ],
+      "rationale": "The rows share logical event ID e and describe one observed executor completion."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d",
+        "d-copy"
+      ],
+      "rationale": "The rows share logical event ID d and describe one observed destination receipt."
+    },
+    "request_execution_link": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "e-copy"
+      ],
+      "rationale": "The positive decision names q and both copies of the same completion name a."
+    },
+    "request_before_execution": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "e",
+        "e-copy"
+      ],
+      "rationale": "The request is no later than 15:00:20.100 UTC and the completion is no earlier than 15:00:24.900 UTC."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "d"
+      ],
+      "rationale": "The records supply system provenance and scope but no person-level identity."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d",
+      "e-copy",
+      "d-copy"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "e",
+          "e-copy"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e-copy",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "e-copy",
+          "e"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d",
+          "d-copy"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d-copy",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d-copy",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Duplicate export or replay can account for the extra rows without requiring another execution or receipt."
+  ],
+  "missing_sources": [
+    "Person-level identity evidence.",
+    "Exporter replay history if the cause of duplication matters."
+  ],
+  "escalation": "Count unique logical events and preserve the raw copies for auditing. No further collection is necessary for the observed event chain.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:19.212295Z",
+  "end_utc": "2026-12-21T01:39:28.725085Z"
+}

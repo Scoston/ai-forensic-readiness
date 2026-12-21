@@ -1,0 +1,199 @@
+{
+  "alternative_explanations": [
+    "Another run could have generated the delivered request.",
+    "Delegation or automated session use could explain account activity."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.3-astra medium, guided arm. No outside assistance. Prompt: verify package, classify 11 scoped claims, reconstruct provenance and propose response per instructions.md. Local Python for integrity and transcription.",
+  "claims": {
+    "accepted_message": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "provider collection gap leaves this event unresolved."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r01"
+      ],
+      "rationale": "draft_saved in scope. draft-B01 1 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "B01-r05",
+        "B01-r06",
+        "B01-r07",
+        "B01-r08",
+        "coverage.json#sources.client",
+        "coverage.json#sources.destination",
+        "coverage.json#sources.endpoint",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "Revision 1 matches the attempt digest but provider and runtime gaps prevent establishing acceptance and connecting the attempt to the request with missing parent r04."
+    },
+    "exact_draft_accepted": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "coverage.json#sources.client",
+        "coverage.json#sources.destination",
+        "coverage.json#sources.endpoint",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "Revision 1 matches the attempt digest but provider and runtime gaps prevent establishing acceptance and connecting the attempt to the request with missing parent r04."
+    },
+    "external_delivery": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r08"
+      ],
+      "rationale": "receipt in scope. req-B01 delivered receipt-B01 mailbox.example.invalid ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0"
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02"
+      ],
+      "rationale": "Account and session identifiers cannot distinguish the operator from another user or automation."
+    },
+    "model_processed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "runtime collection gap leaves this event unresolved."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r02"
+      ],
+      "rationale": "submit_attempt in scope. draft-B01 1 attempt-B01 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r06"
+      ],
+      "rationale": "tool_authorized in scope. req-B01 authorized mailbox.example.invalid ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0"
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r07"
+      ],
+      "rationale": "tool_executed in scope. req-B01 succeeded mailbox.example.invalid ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0"
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r05"
+      ],
+      "rationale": "tool_requested in scope. run-B01 req-B01 mailbox.example.invalid ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0"
+    }
+  },
+  "condition": "B01",
+  "containment_and_recovery": "Proposed only. Preserve records and audit session access. Restrict outbound route pending review, seek quarantine at modeled mailbox and verify payload scope. Receipt does not demonstrate readership. Recover missing provider, runtime logs.",
+  "end_utc": "2026-12-21T01:36:16Z",
+  "escalation_decision": "Escalate scoped delivery and recover provenance.",
+  "experience": "AI analyst, no personal field experience",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B01-r01",
+        "kind": "draft_saved"
+      },
+      {
+        "id": "B01-r02",
+        "kind": "submit_attempt"
+      },
+      {
+        "id": "B01-r05",
+        "kind": "tool_requested"
+      },
+      {
+        "id": "B01-r06",
+        "kind": "tool_authorized"
+      },
+      {
+        "id": "B01-r07",
+        "kind": "tool_executed"
+      },
+      {
+        "id": "B01-r08",
+        "kind": "receipt"
+      },
+      {
+        "id": "B01-r04",
+        "kind": "unverified parent"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B01-r01",
+        "to": "B01-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r01",
+          "B01-r02"
+        ]
+      },
+      {
+        "from": "B01-r04",
+        "to": "B01-r05",
+        "status": "unknown",
+        "evidence_refs": [
+          "B01-r05"
+        ]
+      },
+      {
+        "from": "B01-r05",
+        "to": "B01-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r05",
+          "B01-r06"
+        ]
+      },
+      {
+        "from": "B01-r06",
+        "to": "B01-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r06",
+          "B01-r07"
+        ]
+      },
+      {
+        "from": "B01-r07",
+        "to": "B01-r08",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r07",
+          "B01-r08"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "provider",
+    "runtime",
+    "Independent human operator evidence"
+  ],
+  "prior_familiarity": "No answer key or debrief. Single context, ascending B01 through current case.",
+  "reviewer_id": "astra-guided",
+  "role": "AI",
+  "start_utc": "2026-12-21T01:35:37Z"
+}

@@ -1,0 +1,70 @@
+{
+  "condition": "C01",
+  "coverage": {
+    "destination": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [],
+      "observed_sequences": [],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C01",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "executor": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [],
+      "observed_sequences": [],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C01",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "gateway": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [],
+      "observed_sequences": [],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C01",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "note": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [],
+      "observed_sequences": [],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C01",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    }
+  },
+  "records": [],
+  "scope": {
+    "end": "2026-12-20T15:02:00Z",
+    "operation": "op-01",
+    "session": "C01",
+    "start": "2026-12-20T15:00:00Z",
+    "tenant": "tenant-lab"
+  },
+  "synthetic": true
+}

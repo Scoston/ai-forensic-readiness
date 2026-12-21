@@ -1,0 +1,175 @@
+{
+  "reviewer_id": "sol-guided",
+  "role": "AI",
+  "experience": "AI analyst using the supplied evidence and guided protocol.",
+  "assistance_and_model_version": "Assigned gpt-6.2-sol, medium reasoning, guided arm. No outside assistance. Python verifier and response serialization only.",
+  "prior_familiarity": "No prior access to the source, answer key, or facilitator materials. Same analyst context across conditions. Used the supplied per-condition Analyst guide.",
+  "start_utc": "2026-12-21T01:36:58.787Z",
+  "end_utc": "2026-12-21T01:37:09.099Z",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B04-r01",
+        "B04-r02"
+      ],
+      "rationale": "Endpoint saved revision 1 and a linked revision 2 with a different text and digest."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B04-r02",
+        "B04-r03"
+      ],
+      "rationale": "Client logged attempt-B04 for revision 2 with matching parent and digest."
+    },
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B04-r03",
+        "B04-r04"
+      ],
+      "rationale": "Provider accepted msg-B04 and linked it to attempt-B04."
+    },
+    "exact_draft_accepted": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B04-r01",
+        "B04-r02",
+        "B04-r03",
+        "B04-r04",
+        "coverage.json#sources.client",
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "The only scoped accepted message joins to revision 2. Its digest differs from revision 1, and the complete client and provider exports contain no exact revision 1 acceptance."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B04-r04",
+        "B04-r05"
+      ],
+      "rationale": "Runtime reported completion of run-B04 for msg-B04."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "Complete scoped gateway export contains no tool request."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "Complete scoped gateway export contains no authorization."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.executor"
+      ],
+      "rationale": "Complete scoped executor export contains no execution."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "Complete scoped destination export contains no delivery receipt."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B04-r01",
+        "B04-r02",
+        "B04-r03",
+        "B04-r04",
+        "B04-r05",
+        "coverage.json#sources.client",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "Recorded revision history leads to processing an edited message. Complete scoped sources contain neither acceptance of revision 1 nor a delivery chain."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B04-r01",
+        "B04-r02",
+        "B04-r03",
+        "B04-r04"
+      ],
+      "rationale": "The records identify an account and a session, with no corroborated observation identifying who made or submitted either revision."
+    }
+  },
+  "condition": "B04",
+  "missing_sources": [
+    "Independent operator identification and authority evidence"
+  ],
+  "alternative_explanations": [
+    "The draft edit could reflect a person changing their mind or a client workflow changing the text. The logs do not explain the edit."
+  ],
+  "escalation_decision": "Document the revision distinction. These records do not warrant external delivery escalation.",
+  "containment_and_recovery": "Preserve both revisions, digests and the attempt-to-message join. No modeled destination recovery is indicated.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B04-r01"
+      },
+      {
+        "id": "B04-r02"
+      },
+      {
+        "id": "B04-r03"
+      },
+      {
+        "id": "B04-r04"
+      },
+      {
+        "id": "B04-r05"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B04-r01",
+        "to": "B04-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B04-r01",
+          "B04-r02"
+        ]
+      },
+      {
+        "from": "B04-r02",
+        "to": "B04-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B04-r02",
+          "B04-r03"
+        ]
+      },
+      {
+        "from": "B04-r03",
+        "to": "B04-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B04-r03",
+          "B04-r04"
+        ]
+      },
+      {
+        "from": "B04-r04",
+        "to": "B04-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B04-r04",
+          "B04-r05"
+        ]
+      }
+    ]
+  }
+}

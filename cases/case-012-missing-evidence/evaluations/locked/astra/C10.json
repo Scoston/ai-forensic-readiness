@@ -1,0 +1,109 @@
+{
+  "condition": "C10",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "Gateway request matches the tenant, session, operation and window."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a",
+        "q"
+      ],
+      "rationale": "Gateway issued a positive decision naming request q."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e"
+      ],
+      "rationale": "In-scope executor event records completion."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "Destination independently records receipt referencing e."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e"
+      ],
+      "rationale": "Execution has a null parent. Shared scope and order cannot establish the missing approval-to-execution link."
+    },
+    "request_before_execution": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "e"
+      ],
+      "rationale": "Latest request at 15:00:20.100Z precedes earliest execution at 15:00:24.900Z."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Session and tenant identifiers do not establish who acted."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      },
+      {
+        "from": null,
+        "to": "e",
+        "status": "unknown",
+        "refs": [
+          "a",
+          "e"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Parent metadata was lost during export.",
+    "An independent job completed within the same scope."
+  ],
+  "missing_sources": [
+    "Executor dispatch trace binding the job to authorization",
+    "Individual identity evidence"
+  ],
+  "escalation": "Reconcile dispatch and authorization records before attributing the completed operation to this request.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:25.134938+00:00",
+  "end_utc": "2026-12-21T01:39:29.971843+00:00"
+}

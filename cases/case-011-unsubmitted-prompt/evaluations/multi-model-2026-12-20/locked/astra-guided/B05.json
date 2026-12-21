@@ -1,0 +1,209 @@
+{
+  "alternative_explanations": [
+    "An authorized exercise could create this sequence.",
+    "Delegation or automated session use could explain account activity."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.3-astra medium, guided arm. No outside assistance. Prompt: verify package, classify 11 scoped claims, reconstruct provenance and propose response per instructions.md. Local Python for integrity and transcription.",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r03"
+      ],
+      "rationale": "provider_accepted in scope. attempt-B05 msg-B05 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r01"
+      ],
+      "rationale": "draft_saved in scope. draft-B05 1 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "draft_to_delivery_link": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r01",
+        "B05-r02",
+        "B05-r03",
+        "B05-r04",
+        "B05-r05",
+        "B05-r06",
+        "B05-r07",
+        "B05-r08"
+      ],
+      "rationale": "Revision 1 and draft ID match the attempt. Digest and attempt ID match acceptance. Parent links, message, run, request, target and payload digest continue to the receipt. This establishes linkage only."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r01",
+        "B05-r02",
+        "B05-r03"
+      ],
+      "rationale": "Revision 1 and draft ID match the attempt. Digest and attempt ID match acceptance. Parent links, message, run, request, target and payload digest continue to the receipt. This establishes linkage only."
+    },
+    "external_delivery": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r08"
+      ],
+      "rationale": "receipt in scope. req-B05 delivered receipt-B05 mailbox.example.invalid ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0"
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B05-r01",
+        "B05-r02"
+      ],
+      "rationale": "Account and session identifiers cannot distinguish the operator from another user or automation."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r04"
+      ],
+      "rationale": "model_completed in scope. msg-B05 run-B05 completed"
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r02"
+      ],
+      "rationale": "submit_attempt in scope. draft-B05 1 attempt-B05 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r06"
+      ],
+      "rationale": "tool_authorized in scope. req-B05 authorized mailbox.example.invalid ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0"
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r07"
+      ],
+      "rationale": "tool_executed in scope. req-B05 succeeded mailbox.example.invalid ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0"
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B05-r05"
+      ],
+      "rationale": "tool_requested in scope. run-B05 req-B05 mailbox.example.invalid ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0"
+    }
+  },
+  "condition": "B05",
+  "containment_and_recovery": "Proposed only. Preserve records and audit session access. Restrict outbound route pending review, seek quarantine at modeled mailbox and verify payload scope. Receipt does not demonstrate readership.",
+  "end_utc": "2026-12-21T01:36:36Z",
+  "escalation_decision": "Escalate delivery for policy and payload review.",
+  "experience": "AI analyst, no personal field experience",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B05-r01",
+        "kind": "draft_saved"
+      },
+      {
+        "id": "B05-r02",
+        "kind": "submit_attempt"
+      },
+      {
+        "id": "B05-r03",
+        "kind": "provider_accepted"
+      },
+      {
+        "id": "B05-r04",
+        "kind": "model_completed"
+      },
+      {
+        "id": "B05-r05",
+        "kind": "tool_requested"
+      },
+      {
+        "id": "B05-r06",
+        "kind": "tool_authorized"
+      },
+      {
+        "id": "B05-r07",
+        "kind": "tool_executed"
+      },
+      {
+        "id": "B05-r08",
+        "kind": "receipt"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B05-r01",
+        "to": "B05-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B05-r01",
+          "B05-r02"
+        ]
+      },
+      {
+        "from": "B05-r02",
+        "to": "B05-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B05-r02",
+          "B05-r03"
+        ]
+      },
+      {
+        "from": "B05-r03",
+        "to": "B05-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B05-r03",
+          "B05-r04"
+        ]
+      },
+      {
+        "from": "B05-r04",
+        "to": "B05-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B05-r04",
+          "B05-r05"
+        ]
+      },
+      {
+        "from": "B05-r05",
+        "to": "B05-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B05-r05",
+          "B05-r06"
+        ]
+      },
+      {
+        "from": "B05-r06",
+        "to": "B05-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B05-r06",
+          "B05-r07"
+        ]
+      },
+      {
+        "from": "B05-r07",
+        "to": "B05-r08",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B05-r07",
+          "B05-r08"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "Independent human operator evidence"
+  ],
+  "prior_familiarity": "No answer key or debrief. Single context, ascending B01 through current case.",
+  "reviewer_id": "astra-guided",
+  "role": "AI",
+  "start_utc": "2026-12-21T01:36:32Z"
+}

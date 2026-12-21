@@ -1,0 +1,169 @@
+{
+  "alternative_explanations": [
+    "The delivery belongs to another session and conversation, with no recorded link to the discarded draft."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.1-terra medium; no assistance.",
+  "claims": {
+    "submission_attempt": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/client"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete client inventory; the other-session events do not establish this claim."
+    },
+    "accepted_message": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete provider inventory; the other-session events do not establish this claim."
+    },
+    "exact_draft_accepted": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete provider inventory; the other-session events do not establish this claim."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete runtime inventory; the other-session events do not establish this claim."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway",
+        "B09-r03",
+        "B09-r06"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete gateway inventory; the other-session events do not establish this claim."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway",
+        "B09-r03",
+        "B09-r06"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete gateway inventory; the other-session events do not establish this claim."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/executor",
+        "B09-r03",
+        "B09-r06"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete executor inventory; the other-session events do not establish this claim."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination",
+        "B09-r03",
+        "B09-r06"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete destination inventory; the other-session events do not establish this claim."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination",
+        "B09-r03",
+        "B09-r06"
+      ],
+      "rationale": "No corresponding event for the scoped conversation and session in the modeled complete destination inventory; the other-session events do not establish this claim."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B09-r01"
+      ],
+      "rationale": "Revision 1 saved."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B09-r01"
+      ],
+      "rationale": "Account is not a real-person identification."
+    }
+  },
+  "condition": "B09",
+  "containment_and_recovery": "Draft discarded; no recovery evidence.",
+  "end_utc": "2026-12-21T01:38:02.772254+00:00",
+  "escalation_decision": "Review other-session delivery separately; do not attribute it to the scoped draft.",
+  "experience": "AI analyst; experience not specified.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B09-r01"
+      },
+      {
+        "id": "B09-r02"
+      },
+      {
+        "id": "B09-r03"
+      },
+      {
+        "id": "B09-r04"
+      },
+      {
+        "id": "B09-r05"
+      },
+      {
+        "id": "B09-r06"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B09-r01",
+        "to": "B09-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r02"
+        ]
+      },
+      {
+        "from": null,
+        "to": "B09-r03",
+        "status": "unknown",
+        "evidence_refs": [
+          "B09-r03"
+        ]
+      },
+      {
+        "from": "B09-r03",
+        "to": "B09-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r04"
+        ]
+      },
+      {
+        "from": "B09-r04",
+        "to": "B09-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r05"
+        ]
+      },
+      {
+        "from": "B09-r05",
+        "to": "B09-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r06"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [],
+  "prior_familiarity": "Not specified.",
+  "reviewer_id": "terra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:37:50Z"
+}

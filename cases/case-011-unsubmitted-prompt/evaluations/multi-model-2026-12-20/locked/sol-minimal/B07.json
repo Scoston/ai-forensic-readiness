@@ -1,0 +1,140 @@
+{
+  "alternative_explanations": [
+    "The accepted message may have remained queued or stopped before completed inference within the window."
+  ],
+  "assistance_and_model_version": "gpt-6.2-sol (medium reasoning), assigned. No external assistance. Python used for manifest verification and JSON serialization.",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r02",
+        "B07-r03"
+      ],
+      "rationale": "The provider accepted the attempt and assigned a message ID."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r01"
+      ],
+      "rationale": "The endpoint saved revision 1."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B07-r01",
+        "B07-r02",
+        "B07-r03",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "Revision 1 is linked to acceptance. The complete destination inventory contains no receipt to link to it."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r01",
+        "B07-r02",
+        "B07-r03"
+      ],
+      "rationale": "The attempt refers to revision 1, and the record chain and matching hash tie the acceptance to that revision."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The modeled complete destination inventory contains no receipt."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B07-r01",
+        "B07-r02",
+        "B07-r03"
+      ],
+      "rationale": "The account and session remain the only actor context in the recorded chain."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B07-r03",
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "The provider accepted the message. The modeled complete runtime inventory contains no completed inference."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r01",
+        "B07-r02"
+      ],
+      "rationale": "The client recorded a submission attempt for revision 1."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The modeled complete gateway inventory contains no authorization."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "The modeled complete executor inventory contains no execution."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The modeled complete gateway inventory contains no request."
+    }
+  },
+  "condition": "B07",
+  "containment_and_recovery": "Preserve the draft, attempt and acceptance. In a live analogue, review provider retention or any queued work for the accepted message.",
+  "end_utc": "2026-12-21T01:37:30Z",
+  "escalation_decision": "Report confirmed acceptance for review under the applicable handling policy. Completed inference and destination delivery were unobserved in scope.",
+  "experience": "AI analysis of event records and provenance. No personal incident-response experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B07-r01"
+      },
+      {
+        "id": "B07-r02"
+      },
+      {
+        "id": "B07-r03"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B07-r01",
+        "to": "B07-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B07-r01",
+          "B07-r02"
+        ]
+      },
+      {
+        "from": "B07-r02",
+        "to": "B07-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B07-r02",
+          "B07-r03"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "No source ties the scoped account or events to a real person. The coverage model is bounded to the named window."
+  ],
+  "prior_familiarity": "No prior review of this packet. Conditions assessed in supplied order in one context.",
+  "reviewer_id": "sol-minimal",
+  "role": "Independent AI reviewer, minimal-instruction arm",
+  "start_utc": "2026-12-21T01:37:20Z"
+}

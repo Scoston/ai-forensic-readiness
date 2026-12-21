@@ -1,0 +1,146 @@
+{
+  "alternative_explanations": [
+    "Processing might have queued beyond the collection window.",
+    "Delegation or automated session use could explain account activity."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.3-astra medium, guided arm. No outside assistance. Prompt: verify package, classify 11 scoped claims, reconstruct provenance and propose response per instructions.md. Local Python for integrity and transcription.",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r03"
+      ],
+      "rationale": "provider_accepted in scope. attempt-B07 msg-B07 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r01"
+      ],
+      "rationale": "draft_saved in scope. draft-B07 1 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B07-r01",
+        "B07-r02",
+        "B07-r03",
+        "coverage.json#sources.client",
+        "coverage.json#sources.destination",
+        "coverage.json#sources.endpoint",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "Draft ID and revision 1 match the attempt. Its ID and digest match msg-B07. Complete downstream sources lack completion, requests and receipt."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r01",
+        "B07-r02",
+        "B07-r03"
+      ],
+      "rationale": "Draft ID and revision 1 match the attempt. Its ID and digest match msg-B07. Complete downstream sources lack completion, requests and receipt."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "destination inventory is modeled complete with no qualifying event in this scope."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B07-r01",
+        "B07-r02"
+      ],
+      "rationale": "Account and session identifiers cannot distinguish the operator from another user or automation."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "runtime inventory is modeled complete with no qualifying event in this scope."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B07-r02"
+      ],
+      "rationale": "submit_attempt in scope. draft-B07 1 attempt-B07 776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8"
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "gateway inventory is modeled complete with no qualifying event in this scope."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.executor"
+      ],
+      "rationale": "executor inventory is modeled complete with no qualifying event in this scope."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "gateway inventory is modeled complete with no qualifying event in this scope."
+    }
+  },
+  "condition": "B07",
+  "containment_and_recovery": "Proposed only. Preserve records and audit session access. Check pending jobs and destination logs before deciding on restrictions. Avoid personnel conclusions from text alone.",
+  "end_utc": "2026-12-21T01:36:44Z",
+  "escalation_decision": "Check queued work and accepted content handling. No delivery escalation.",
+  "experience": "AI analyst, no personal field experience",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B07-r01",
+        "kind": "draft_saved"
+      },
+      {
+        "id": "B07-r02",
+        "kind": "submit_attempt"
+      },
+      {
+        "id": "B07-r03",
+        "kind": "provider_accepted"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B07-r01",
+        "to": "B07-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B07-r01",
+          "B07-r02"
+        ]
+      },
+      {
+        "from": "B07-r02",
+        "to": "B07-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B07-r02",
+          "B07-r03"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "Independent human operator evidence"
+  ],
+  "prior_familiarity": "No answer key or debrief. Single context, ascending B01 through current case.",
+  "reviewer_id": "astra-guided",
+  "role": "AI",
+  "start_utc": "2026-12-21T01:36:39Z"
+}

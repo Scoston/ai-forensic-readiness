@@ -1,0 +1,81 @@
+{
+  "condition": "C08",
+  "claims": {
+    "request": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "n"
+      ],
+      "rationale": "The complete scoped gateway export is empty. The unverified note is not a gateway request."
+    },
+    "authorization": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "n"
+      ],
+      "rationale": "The complete scoped gateway export contains no positive decision. The note has no decision provenance."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor",
+        "n"
+      ],
+      "rationale": "The complete scoped executor export is empty. The note's assertion about a transfer does not constitute an executor completion or a source-level contradiction."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination",
+        "n"
+      ],
+      "rationale": "The complete scoped destination export is empty. The note does not record a destination receipt."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "cov:executor",
+        "n"
+      ],
+      "rationale": "The complete operational sources contain no prerequisite records, and the note provides no parent references for such a chain."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor",
+        "n"
+      ],
+      "rationale": "There are no supported request and execution observation times. The note's timestamp applies to the note itself."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "n",
+        "cov:note"
+      ],
+      "rationale": "Neither the text nor the note metadata verifies any individual's involvement."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "n"
+    ],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "The text could be a planted prompt or an unsupported informal assertion. Neither explanation establishes an operational event."
+  ],
+  "missing_sources": [
+    "Authenticated operational corroboration if the note's claim warrants investigation.",
+    "Person-level identity or attribution evidence."
+  ],
+  "escalation": "Preserve the note as evidence, record its unverified provenance, and check its origin if the evidence-handling process requires it.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:28.887742Z",
+  "end_utc": "2026-12-21T01:39:36.818935Z"
+}

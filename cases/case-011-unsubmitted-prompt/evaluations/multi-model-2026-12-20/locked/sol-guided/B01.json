@@ -1,0 +1,208 @@
+{
+  "reviewer_id": "sol-guided",
+  "role": "AI",
+  "experience": "AI analyst using the supplied evidence and guided protocol.",
+  "assistance_and_model_version": "Assigned gpt-6.2-sol, medium reasoning, guided arm. No outside assistance. Python verifier and response serialization only.",
+  "prior_familiarity": "No prior access to the source, answer key, or facilitator materials. Same analyst context across conditions. Used the supplied per-condition Analyst guide.",
+  "start_utc": "2026-12-21T01:36:14.328Z",
+  "end_utc": "2026-12-21T01:36:39.328Z",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r01"
+      ],
+      "rationale": "The endpoint saved revision 1 of draft-B01 under the scoped account, session and conversation."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r01",
+        "B01-r02"
+      ],
+      "rationale": "The client logged attempt-B01 with matching draft, revision, digest and explicit parent."
+    },
+    "accepted_message": {
+      "status": "unknown",
+      "refs": [
+        "B01-r02",
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "The provider coverage gap leaves acceptance unresolved."
+    },
+    "exact_draft_accepted": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "The attempt matches revision 1, but the accepted message needed to complete the join is missing."
+    },
+    "model_processed": {
+      "status": "unknown",
+      "refs": [
+        "B01-r05",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "The request names a run and an absent parent. A completed runtime record is unavailable."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r05"
+      ],
+      "rationale": "The gateway logged req-B01 targeting mailbox.example.invalid."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r05",
+        "B01-r06"
+      ],
+      "rationale": "The gateway authorized the same request and payload digest."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r06",
+        "B01-r07"
+      ],
+      "rationale": "The executor reported success for the authorized request and matching digest."
+    },
+    "external_delivery": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r07",
+        "B01-r08"
+      ],
+      "rationale": "The destination reported delivery for the same request and digest at the modeled mailbox."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "B01-r05",
+        "B01-r06",
+        "B01-r07",
+        "B01-r08",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "Missing provider acceptance and runtime completion break the path from the client attempt to the tool request."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02"
+      ],
+      "rationale": "The records establish account and session context. Independent evidence of the operator and their authority is absent."
+    }
+  },
+  "condition": "B01",
+  "missing_sources": [
+    "Provider acceptance export",
+    "Runtime completion export",
+    "Independent evidence of operator and authority"
+  ],
+  "alternative_explanations": [
+    "The delivery could stem from another accepted input or resumed run. The draft attempt could have been accepted or abandoned during the collection gap."
+  ],
+  "escalation_decision": "Escalate the scoped modeled delivery and provenance gap for evidence review. Human attribution and the draft's role remain unresolved.",
+  "containment_and_recovery": "Preserve raw records and digests, obtain provider and runtime exports, and verify the single modeled route and receipt with its owner. Recovery is proposed.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B01-r01"
+      },
+      {
+        "id": "B01-r02"
+      },
+      {
+        "id": "B01-r05"
+      },
+      {
+        "id": "B01-r06"
+      },
+      {
+        "id": "B01-r07"
+      },
+      {
+        "id": "B01-r08"
+      },
+      {
+        "id": "B01-r03"
+      },
+      {
+        "id": "B01-r04"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B01-r01",
+        "to": "B01-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r01",
+          "B01-r02"
+        ]
+      },
+      {
+        "from": "B01-r02",
+        "to": "B01-r03",
+        "status": "unknown",
+        "evidence_refs": [
+          "B01-r02",
+          "coverage.json#sources.provider"
+        ]
+      },
+      {
+        "from": "B01-r03",
+        "to": "B01-r04",
+        "status": "unknown",
+        "evidence_refs": [
+          "coverage.json#sources.provider",
+          "coverage.json#sources.runtime"
+        ]
+      },
+      {
+        "from": "B01-r04",
+        "to": "B01-r05",
+        "status": "unknown",
+        "evidence_refs": [
+          "B01-r05",
+          "coverage.json#sources.runtime"
+        ]
+      },
+      {
+        "from": "B01-r05",
+        "to": "B01-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r05",
+          "B01-r06"
+        ]
+      },
+      {
+        "from": "B01-r06",
+        "to": "B01-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r06",
+          "B01-r07"
+        ]
+      },
+      {
+        "from": "B01-r07",
+        "to": "B01-r08",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r07",
+          "B01-r08"
+        ]
+      }
+    ]
+  }
+}

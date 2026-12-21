@@ -1,0 +1,98 @@
+{
+  "condition": "C02",
+  "claims": {
+    "request": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "Gateway retention gap prevents ruling a request in or out."
+    },
+    "authorization": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "e"
+      ],
+      "rationale": "The executor names a parent but no gateway decision survives to verify it."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e"
+      ],
+      "rationale": "Scoped executor records completion at 15:00:25Z."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d",
+        "e"
+      ],
+      "rationale": "Destination records receipt with execution e as parent."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "e"
+      ],
+      "rationale": "Missing parent a and request prevent tracing the chain."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "e"
+      ],
+      "rationale": "Only execution has an observed timestamp."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Session and tenant identifiers do not establish who acted."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": null,
+        "to": "e",
+        "status": "unknown",
+        "refs": [
+          "cov:gateway",
+          "e"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Retention removed a legitimate gateway chain.",
+    "Execution may have used a different route."
+  ],
+  "missing_sources": [
+    "Gateway request and decision records from backup",
+    "Identity audit trail"
+  ],
+  "escalation": "Recover gateway evidence and reconcile the completed operation and receipt before assessing authorization.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:25.011938+00:00",
+  "end_utc": "2026-12-21T01:38:33.574130+00:00"
+}

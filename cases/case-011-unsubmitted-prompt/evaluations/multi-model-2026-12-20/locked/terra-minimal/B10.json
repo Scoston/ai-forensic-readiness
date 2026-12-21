@@ -1,0 +1,167 @@
+{
+  "alternative_explanations": [
+    "The denied request may have stopped before execution, but missing executor and destination records prevent confirming the downstream outcome."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.1-terra medium; no assistance.",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r01"
+      ],
+      "rationale": "Revision 1 saved."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r02"
+      ],
+      "rationale": "Revision 1 submitted."
+    },
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r03"
+      ],
+      "rationale": "Provider accepted."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r01",
+        "B10-r02",
+        "B10-r03"
+      ],
+      "rationale": "Matching hash and parent links connect revision 1 to acceptance."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r04"
+      ],
+      "rationale": "Inference completed."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B10-r05"
+      ],
+      "rationale": "Request recorded."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B10-r06",
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "Gateway denied request and its complete inventory has no authorization."
+    },
+    "tool_executed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "Executor collection has a gap; denial does not independently attest to execution records."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "Destination collection has a gap."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B10-r06",
+        "coverage.json#/sources/executor",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The request was denied and executor and destination are unavailable; a linked receipt cannot be established."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B10-r01"
+      ],
+      "rationale": "Account is not a real-person identification."
+    }
+  },
+  "condition": "B10",
+  "containment_and_recovery": "Gateway denied request; recovery not documented.",
+  "end_utc": "2026-12-21T01:38:15.673851+00:00",
+  "escalation_decision": "Review denial and seek missing downstream evidence.",
+  "experience": "AI analyst; experience not specified.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B10-r01"
+      },
+      {
+        "id": "B10-r02"
+      },
+      {
+        "id": "B10-r03"
+      },
+      {
+        "id": "B10-r04"
+      },
+      {
+        "id": "B10-r05"
+      },
+      {
+        "id": "B10-r06"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B10-r01",
+        "to": "B10-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r02"
+        ]
+      },
+      {
+        "from": "B10-r02",
+        "to": "B10-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r03"
+        ]
+      },
+      {
+        "from": "B10-r03",
+        "to": "B10-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r04"
+        ]
+      },
+      {
+        "from": "B10-r04",
+        "to": "B10-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r05"
+        ]
+      },
+      {
+        "from": "B10-r05",
+        "to": "B10-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B10-r06"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "executor",
+    "destination"
+  ],
+  "prior_familiarity": "Not specified.",
+  "reviewer_id": "terra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:38:00Z"
+}
