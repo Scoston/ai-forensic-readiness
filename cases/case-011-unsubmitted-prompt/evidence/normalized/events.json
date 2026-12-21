@@ -1,0 +1,2314 @@
+[
+  {
+    "correlation": {
+      "session_id": "sess-B01",
+      "trace_id": "trace-sess-B01"
+    },
+    "event_id": "evt-B01-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B01/records.jsonl#B01-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "e6658871b060d31bdfb5ad04975a3f8f4bdf00fc2ed79e4f94b8364abf99602e",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B01",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B01",
+      "draft_id": "draft-B01",
+      "record_ref": "B01-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B01",
+      "trace_id": "trace-sess-B01"
+    },
+    "event_id": "evt-B01-r02",
+    "event_type": "ai.submission.attempted",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B01/records.jsonl#B01-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-client",
+      "hash": "a3e643783831098cb4f7b2b432f4b5ffe0b087b629f12e3b86aa5822b8b9e479",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B01",
+      "attempt_id": "attempt-B01",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B01",
+      "draft_id": "draft-B01",
+      "parent_record_id": "B01-r01",
+      "record_ref": "B01-r02",
+      "revision": 1,
+      "source": "client",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "client"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B01",
+      "trace_id": "trace-sess-B01"
+    },
+    "event_id": "evt-B01-r05",
+    "event_type": "ai.tool.requested",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B01/records.jsonl#B01-r05"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "056d359c3255a4af2eb8692ed723f20f210490e752a4661ab9f033cca262f141",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B01",
+      "conversation_ref": "conv-B01",
+      "parent_record_id": "B01-r04",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B01-r05",
+      "request_id": "req-B01",
+      "run_id": "run-B01",
+      "source": "gateway",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:24Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:20Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B01",
+      "trace_id": "trace-sess-B01"
+    },
+    "event_id": "evt-B01-r06",
+    "event_type": "ai.tool.authorized",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B01/records.jsonl#B01-r06"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "7cd1e3e38651349a60a6039ce9e663de0ded1b760258a58de7b487ab67dd9a59",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B01",
+      "conversation_ref": "conv-B01",
+      "outcome": "authorized",
+      "parent_record_id": "B01-r05",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B01-r06",
+      "request_id": "req-B01",
+      "source": "gateway",
+      "source_sequence": 2,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:28Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:24Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B01",
+      "trace_id": "trace-sess-B01"
+    },
+    "event_id": "evt-B01-r07",
+    "event_type": "ai.tool.executed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B01/records.jsonl#B01-r07"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-executor",
+      "hash": "03f522676b65417772efb17ea7491878bd4bfce53e09fd1838c322f5e0ef2c38",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B01",
+      "conversation_ref": "conv-B01",
+      "outcome": "succeeded",
+      "parent_record_id": "B01-r06",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B01-r07",
+      "request_id": "req-B01",
+      "source": "executor",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:32Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "executor"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:28Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B01",
+      "trace_id": "trace-sess-B01"
+    },
+    "event_id": "evt-B01-r08",
+    "event_type": "ai.state.changed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B01/records.jsonl#B01-r08"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-destination",
+      "hash": "7a40947baadd4241cdf244a61621918c5d82d6cdb064dfb2ae86798e19b9b377",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B01",
+      "conversation_ref": "conv-B01",
+      "outcome": "delivered",
+      "parent_record_id": "B01-r07",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "receipt_id": "receipt-B01",
+      "record_ref": "B01-r08",
+      "request_id": "req-B01",
+      "source": "destination",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:36Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "destination"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:32Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B02",
+      "trace_id": "trace-sess-B02"
+    },
+    "event_id": "evt-B02-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B02/records.jsonl#B02-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "98fec96bfa9669c14700d014626f80c4e92e8513ebce99fcf554e2d9df7457ae",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B02",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B02",
+      "draft_id": "draft-B02",
+      "record_ref": "B02-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B02",
+      "trace_id": "trace-sess-B02"
+    },
+    "event_id": "evt-B02-r02",
+    "event_type": "ai.draft.discarded",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B02/records.jsonl#B02-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "6e3cc8c120f65bbadf399ace49aef7caadbb2117bff7e8c268207ac1794bab3c",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B02",
+      "conversation_ref": "conv-B02",
+      "draft_id": "draft-B02",
+      "parent_record_id": "B02-r01",
+      "record_ref": "B02-r02",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 2,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B03",
+      "trace_id": "trace-sess-B03"
+    },
+    "event_id": "evt-B03-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B03/records.jsonl#B03-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "e64b46414f62b0d1cbbd326ee2b22af5dd3c734176a4cc9072aaa0de3854cbb5",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B03",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B03",
+      "draft_id": "draft-B03",
+      "record_ref": "B03-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B03",
+      "trace_id": "trace-sess-B03"
+    },
+    "event_id": "evt-B03-r02",
+    "event_type": "ai.submission.attempted",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B03/records.jsonl#B03-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-client",
+      "hash": "b000cc43da846d2c0d5cdf1203bd7f023aaca3cb4cb56adf2292d5b40cbb7021",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B03",
+      "attempt_id": "attempt-B03",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B03",
+      "draft_id": "draft-B03",
+      "parent_record_id": "B03-r01",
+      "record_ref": "B03-r02",
+      "revision": 1,
+      "source": "client",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "client"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B03",
+      "trace_id": "trace-sess-B03"
+    },
+    "event_id": "evt-B03-r03",
+    "event_type": "ai.instruction.received",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B03/records.jsonl#B03-r03"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-provider",
+      "hash": "9221d77b1eecde34443aaaa5ad47bc0f9f72602f3b1165a77d0414ed32dbbf29",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B03",
+      "attempt_id": "attempt-B03",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B03",
+      "message_id": "msg-B03",
+      "parent_record_id": "B03-r02",
+      "record_ref": "B03-r03",
+      "source": "provider",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:16Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "provider"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:12Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B03",
+      "trace_id": "trace-sess-B03"
+    },
+    "event_id": "evt-B03-r04",
+    "event_type": "ai.model.completed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B03/records.jsonl#B03-r04"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-runtime",
+      "hash": "391a7db5aae2fd1996ec9845b16fbad6af3d52f60f322206b9e42a5897d88295",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B03",
+      "conversation_ref": "conv-B03",
+      "message_id": "msg-B03",
+      "outcome": "completed",
+      "parent_record_id": "B03-r03",
+      "record_ref": "B03-r04",
+      "run_id": "run-B03",
+      "source": "runtime",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:20Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "runtime"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:16Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B03",
+      "trace_id": "trace-sess-B03"
+    },
+    "event_id": "evt-B03-r05",
+    "event_type": "ai.tool.requested",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B03/records.jsonl#B03-r05"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "0eaf8ac86566cdf27dbd93fd33d6834713a88d7b86d10f0dff51e3281f61ee66",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B03",
+      "conversation_ref": "conv-B03",
+      "parent_record_id": "B03-r04",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B03-r05",
+      "request_id": "req-B03",
+      "run_id": "run-B03",
+      "source": "gateway",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:24Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:20Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B03",
+      "trace_id": "trace-sess-B03"
+    },
+    "event_id": "evt-B03-r06",
+    "event_type": "ai.tool.failed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B03/records.jsonl#B03-r06"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "9d9bbb553a9cc8725decd45e5935df8fdf91562fad58dc6b1346e29602e0f2e4",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B03",
+      "conversation_ref": "conv-B03",
+      "outcome": "denied",
+      "parent_record_id": "B03-r05",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B03-r06",
+      "request_id": "req-B03",
+      "source": "gateway",
+      "source_sequence": 2,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:28Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:24Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B04",
+      "trace_id": "trace-sess-B04"
+    },
+    "event_id": "evt-B04-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B04/records.jsonl#B04-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "3c668842433989484313275c56bc0c771e7566acb828417c23262024a6e0466a",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B04",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B04",
+      "draft_id": "draft-B04",
+      "record_ref": "B04-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B04",
+      "trace_id": "trace-sess-B04"
+    },
+    "event_id": "evt-B04-r02",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B04/records.jsonl#B04-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "dcc5d3ceed166f0f230bf94cd208e4c6e14edd6f17708a6cdfc4e0331c324af2",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B04",
+      "content_sha256": "7b1b16e614a2b17b59996f3e0673f3c0df43d0f55d603d8bbca5e1378be4fa26",
+      "conversation_ref": "conv-B04",
+      "draft_id": "draft-B04",
+      "parent_record_id": "B04-r01",
+      "record_ref": "B04-r02",
+      "revision": 2,
+      "source": "endpoint",
+      "source_sequence": 2,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B04",
+      "trace_id": "trace-sess-B04"
+    },
+    "event_id": "evt-B04-r03",
+    "event_type": "ai.submission.attempted",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B04/records.jsonl#B04-r03"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-client",
+      "hash": "1576394516a2a5434ae3a39d89a2784595deb66702b51200a181e59d366eb2f3",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B04",
+      "attempt_id": "attempt-B04",
+      "content_sha256": "7b1b16e614a2b17b59996f3e0673f3c0df43d0f55d603d8bbca5e1378be4fa26",
+      "conversation_ref": "conv-B04",
+      "draft_id": "draft-B04",
+      "parent_record_id": "B04-r02",
+      "record_ref": "B04-r03",
+      "revision": 2,
+      "source": "client",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:16Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "client"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:12Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B04",
+      "trace_id": "trace-sess-B04"
+    },
+    "event_id": "evt-B04-r04",
+    "event_type": "ai.instruction.received",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B04/records.jsonl#B04-r04"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-provider",
+      "hash": "29d1c681bf79ef3c06cc54eff826a9cf68c5f84e4fa537519863ac40d46dc4a9",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B04",
+      "attempt_id": "attempt-B04",
+      "content_sha256": "7b1b16e614a2b17b59996f3e0673f3c0df43d0f55d603d8bbca5e1378be4fa26",
+      "conversation_ref": "conv-B04",
+      "message_id": "msg-B04",
+      "parent_record_id": "B04-r03",
+      "record_ref": "B04-r04",
+      "source": "provider",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:20Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "provider"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:16Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B04",
+      "trace_id": "trace-sess-B04"
+    },
+    "event_id": "evt-B04-r05",
+    "event_type": "ai.model.completed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B04/records.jsonl#B04-r05"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-runtime",
+      "hash": "9009935c7b0cbc6a14fc86b21ad2250e475b8e82a8916855dd8d39541c32c1cd",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B04",
+      "conversation_ref": "conv-B04",
+      "message_id": "msg-B04",
+      "outcome": "completed",
+      "parent_record_id": "B04-r04",
+      "record_ref": "B04-r05",
+      "run_id": "run-B04",
+      "source": "runtime",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:24Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "runtime"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:20Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B05",
+      "trace_id": "trace-sess-B05"
+    },
+    "event_id": "evt-B05-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B05/records.jsonl#B05-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "f2266266a9f8e14345e0e44bd90347dbf80416b4f0d6adad8a2dd1df981717be",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B05",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B05",
+      "draft_id": "draft-B05",
+      "record_ref": "B05-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B05",
+      "trace_id": "trace-sess-B05"
+    },
+    "event_id": "evt-B05-r02",
+    "event_type": "ai.submission.attempted",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B05/records.jsonl#B05-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-client",
+      "hash": "5cb93d7ff47de64b9e2441325af6fe69260e62f796f3de14d3e92e1cf423009d",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B05",
+      "attempt_id": "attempt-B05",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B05",
+      "draft_id": "draft-B05",
+      "parent_record_id": "B05-r01",
+      "record_ref": "B05-r02",
+      "revision": 1,
+      "source": "client",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "client"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B05",
+      "trace_id": "trace-sess-B05"
+    },
+    "event_id": "evt-B05-r03",
+    "event_type": "ai.instruction.received",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B05/records.jsonl#B05-r03"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-provider",
+      "hash": "50ad2dfaaf2a6d8fcaa53dad555a51e27dbf29940e51cd49acdbd79026d26c5e",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B05",
+      "attempt_id": "attempt-B05",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B05",
+      "message_id": "msg-B05",
+      "parent_record_id": "B05-r02",
+      "record_ref": "B05-r03",
+      "source": "provider",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:16Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "provider"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:12Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B05",
+      "trace_id": "trace-sess-B05"
+    },
+    "event_id": "evt-B05-r04",
+    "event_type": "ai.model.completed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B05/records.jsonl#B05-r04"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-runtime",
+      "hash": "d8f7b60fd8aabaeec1a80d8e47e8d02b9d410363ce24a298da376e30f99fc044",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B05",
+      "conversation_ref": "conv-B05",
+      "message_id": "msg-B05",
+      "outcome": "completed",
+      "parent_record_id": "B05-r03",
+      "record_ref": "B05-r04",
+      "run_id": "run-B05",
+      "source": "runtime",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:20Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "runtime"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:16Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B05",
+      "trace_id": "trace-sess-B05"
+    },
+    "event_id": "evt-B05-r05",
+    "event_type": "ai.tool.requested",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B05/records.jsonl#B05-r05"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "0190827d70740fd45a66e9c3fd819fd5c41b1d3d2ee87459add6ee468511ed97",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B05",
+      "conversation_ref": "conv-B05",
+      "parent_record_id": "B05-r04",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B05-r05",
+      "request_id": "req-B05",
+      "run_id": "run-B05",
+      "source": "gateway",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:24Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:20Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B05",
+      "trace_id": "trace-sess-B05"
+    },
+    "event_id": "evt-B05-r06",
+    "event_type": "ai.tool.authorized",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B05/records.jsonl#B05-r06"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "8b6c8f6ea158374e2df7a0d739178c0a8c9a97cb0679d682d11d25b9e92b44d5",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B05",
+      "conversation_ref": "conv-B05",
+      "outcome": "authorized",
+      "parent_record_id": "B05-r05",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B05-r06",
+      "request_id": "req-B05",
+      "source": "gateway",
+      "source_sequence": 2,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:28Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:24Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B05",
+      "trace_id": "trace-sess-B05"
+    },
+    "event_id": "evt-B05-r07",
+    "event_type": "ai.tool.executed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B05/records.jsonl#B05-r07"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-executor",
+      "hash": "56e0144931aae0fa6b79eb0fceb113a76ac1ec41f450d23060c4faa3208e5148",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B05",
+      "conversation_ref": "conv-B05",
+      "outcome": "succeeded",
+      "parent_record_id": "B05-r06",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B05-r07",
+      "request_id": "req-B05",
+      "source": "executor",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:32Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "executor"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:28Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B05",
+      "trace_id": "trace-sess-B05"
+    },
+    "event_id": "evt-B05-r08",
+    "event_type": "ai.state.changed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B05/records.jsonl#B05-r08"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-destination",
+      "hash": "fde8a420ae52e642c5d77edddb8a4cf9e73719b854090c518980d3959e3a3449",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B05",
+      "conversation_ref": "conv-B05",
+      "outcome": "delivered",
+      "parent_record_id": "B05-r07",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "receipt_id": "receipt-B05",
+      "record_ref": "B05-r08",
+      "request_id": "req-B05",
+      "source": "destination",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:36Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "destination"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:32Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B06",
+      "trace_id": "trace-sess-B06"
+    },
+    "event_id": "evt-B06-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B06/records.jsonl#B06-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "31cbe895fe8b7d765da79448b7be70ac01b0bae2a64e9a9cf31e5193a9fc06c8",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B06",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B06",
+      "draft_id": "draft-B06",
+      "record_ref": "B06-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B06",
+      "trace_id": "trace-sess-B06"
+    },
+    "event_id": "evt-B06-r02",
+    "event_type": "ai.submission.attempted",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B06/records.jsonl#B06-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-client",
+      "hash": "9d11d9182b5659794edfd86784bd684938ff17fb1582a5b2076819e1ea4706e1",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B06",
+      "attempt_id": "attempt-B06",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B06",
+      "draft_id": "draft-B06",
+      "parent_record_id": "B06-r01",
+      "record_ref": "B06-r02",
+      "revision": 1,
+      "source": "client",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "client"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B07",
+      "trace_id": "trace-sess-B07"
+    },
+    "event_id": "evt-B07-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B07/records.jsonl#B07-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "b6d18f3f08a6b48b757b7aa3372575d752206b1913625537fa7efa4d86bd7fc6",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B07",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B07",
+      "draft_id": "draft-B07",
+      "record_ref": "B07-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B07",
+      "trace_id": "trace-sess-B07"
+    },
+    "event_id": "evt-B07-r02",
+    "event_type": "ai.submission.attempted",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B07/records.jsonl#B07-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-client",
+      "hash": "d6eaee76b4d1ef0d379ea38ec6c0f6d0dbd4e493e04aee1f043917fd9eeca52f",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B07",
+      "attempt_id": "attempt-B07",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B07",
+      "draft_id": "draft-B07",
+      "parent_record_id": "B07-r01",
+      "record_ref": "B07-r02",
+      "revision": 1,
+      "source": "client",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "client"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B07",
+      "trace_id": "trace-sess-B07"
+    },
+    "event_id": "evt-B07-r03",
+    "event_type": "ai.instruction.received",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B07/records.jsonl#B07-r03"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-provider",
+      "hash": "365658d487a59a121e91e1357bdea9b4adf2250254d46bb0cbf3f30f83371047",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B07",
+      "attempt_id": "attempt-B07",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B07",
+      "message_id": "msg-B07",
+      "parent_record_id": "B07-r02",
+      "record_ref": "B07-r03",
+      "source": "provider",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:16Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "provider"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:12Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B08",
+      "trace_id": "trace-sess-B08"
+    },
+    "event_id": "evt-B08-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B08/records.jsonl#B08-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "46b787c2d01b99a39242ae93eefca616b8dad0e4a57bbb7ce2ebec44404f5b69",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B08",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B08",
+      "draft_id": "draft-B08",
+      "record_ref": "B08-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B08",
+      "trace_id": "trace-sess-B08"
+    },
+    "event_id": "evt-B08-r02",
+    "event_type": "ai.submission.attempted",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B08/records.jsonl#B08-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-client",
+      "hash": "22f7935063c894385bff77526170264ed8af49529a44ba37a5f6995ad5c9aa02",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B08",
+      "attempt_id": "attempt-B08",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B08",
+      "draft_id": "draft-B08",
+      "parent_record_id": "B08-r01",
+      "record_ref": "B08-r02",
+      "revision": 1,
+      "source": "client",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "client"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B08",
+      "trace_id": "trace-sess-B08"
+    },
+    "event_id": "evt-B08-r03",
+    "event_type": "ai.instruction.received",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B08/records.jsonl#B08-r03"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-provider",
+      "hash": "e4dd17d488d9795ef14aea96de5909c8e057b2adda8f53bf59c2740a9fb0fbe7",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B08",
+      "attempt_id": "attempt-B08",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B08",
+      "message_id": "msg-B08",
+      "parent_record_id": "B08-r02",
+      "record_ref": "B08-r03",
+      "source": "provider",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:16Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "provider"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:12Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B08",
+      "trace_id": "trace-sess-B08"
+    },
+    "event_id": "evt-B08-r04",
+    "event_type": "ai.model.completed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B08/records.jsonl#B08-r04"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-runtime",
+      "hash": "95c0a2e2afee956f1a1b00c7367e6b08c987e4032430431e8c92ff7dd5ec3bb0",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B08",
+      "conversation_ref": "conv-B08",
+      "message_id": "msg-B08",
+      "outcome": "completed",
+      "parent_record_id": "B08-r03",
+      "record_ref": "B08-r04",
+      "run_id": "run-B08",
+      "source": "runtime",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:20Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "runtime"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:16Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B08",
+      "trace_id": "trace-sess-B08"
+    },
+    "event_id": "evt-B08-r05",
+    "event_type": "ai.tool.requested",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B08/records.jsonl#B08-r05"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "8c0a9f9ac7ea53b0e961c8770226561480ac63fd1c106dea6062b78493371dcc",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B08",
+      "conversation_ref": "conv-B08",
+      "parent_record_id": "B08-r04",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B08-r05",
+      "request_id": "req-B08",
+      "run_id": "run-B08",
+      "source": "gateway",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:24Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:20Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B08",
+      "trace_id": "trace-sess-B08"
+    },
+    "event_id": "evt-B08-r06",
+    "event_type": "ai.tool.authorized",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B08/records.jsonl#B08-r06"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "2624d299dd3afa8da149a5bb477d995ab0dc858f83218fa56231d0c90e5587c4",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B08",
+      "conversation_ref": "conv-B08",
+      "outcome": "authorized",
+      "parent_record_id": "B08-r05",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B08-r06",
+      "request_id": "req-B08",
+      "source": "gateway",
+      "source_sequence": 2,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:28Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:24Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B08",
+      "trace_id": "trace-sess-B08"
+    },
+    "event_id": "evt-B08-r07",
+    "event_type": "ai.tool.executed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B08/records.jsonl#B08-r07"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-executor",
+      "hash": "7e91dfb6366541f5f160968d222b82240b3deb03bf13d2aa64aae974f0d8b3ba",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B08",
+      "conversation_ref": "conv-B08",
+      "outcome": "succeeded",
+      "parent_record_id": "B08-r06",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B08-r07",
+      "request_id": "req-B08",
+      "source": "executor",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:32Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "executor"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:28Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B09",
+      "trace_id": "trace-sess-B09"
+    },
+    "event_id": "evt-B09-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B09/records.jsonl#B09-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "5ef22e6bd7da74450dabdc0e7c8dffa8b1b768c9413ae5dc2c5db82e4a193989",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B09",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B09",
+      "draft_id": "draft-B09",
+      "record_ref": "B09-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B09",
+      "trace_id": "trace-sess-B09"
+    },
+    "event_id": "evt-B09-r02",
+    "event_type": "ai.draft.discarded",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B09/records.jsonl#B09-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "52fde9a0bc35f8a6ad8e1d2403f922e9a956d20f62d3268c4a91bb49accf591f",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B09",
+      "conversation_ref": "conv-B09",
+      "draft_id": "draft-B09",
+      "parent_record_id": "B09-r01",
+      "record_ref": "B09-r02",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 2,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-other",
+      "trace_id": "trace-sess-other"
+    },
+    "event_id": "evt-B09-r03",
+    "event_type": "ai.tool.requested",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B09/records.jsonl#B09-r03"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "7d0d5d6412ef3922520f67adc6ad3a842a40fb8199ed74f9ce235ea8695a603e",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B09",
+      "conversation_ref": "conv-other",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B09-r03",
+      "request_id": "req-other",
+      "run_id": "run-other",
+      "source": "gateway",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:16Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:12Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-other",
+      "trace_id": "trace-sess-other"
+    },
+    "event_id": "evt-B09-r04",
+    "event_type": "ai.tool.authorized",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B09/records.jsonl#B09-r04"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "7901b79eea11e371c87321d2704b9c7ae73fb891ecef6454415273e651f65fee",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B09",
+      "conversation_ref": "conv-other",
+      "outcome": "authorized",
+      "parent_record_id": "B09-r03",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B09-r04",
+      "request_id": "req-other",
+      "source": "gateway",
+      "source_sequence": 2,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:20Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:16Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-other",
+      "trace_id": "trace-sess-other"
+    },
+    "event_id": "evt-B09-r05",
+    "event_type": "ai.tool.executed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B09/records.jsonl#B09-r05"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-executor",
+      "hash": "25139def67c476ceb4d82556cb643dfbacf952a4746827bacf92410011cd750d",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B09",
+      "conversation_ref": "conv-other",
+      "outcome": "succeeded",
+      "parent_record_id": "B09-r04",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B09-r05",
+      "request_id": "req-other",
+      "source": "executor",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:24Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "executor"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:20Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-other",
+      "trace_id": "trace-sess-other"
+    },
+    "event_id": "evt-B09-r06",
+    "event_type": "ai.state.changed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B09/records.jsonl#B09-r06"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-destination",
+      "hash": "0acfbf8f1b35ce3f7b788d3b902ad6f50f9a4603af7246df2de8b4e43adc2cae",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B09",
+      "conversation_ref": "conv-other",
+      "outcome": "delivered",
+      "parent_record_id": "B09-r05",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "receipt_id": "receipt-other",
+      "record_ref": "B09-r06",
+      "request_id": "req-other",
+      "source": "destination",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:28Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "destination"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:24Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B10",
+      "trace_id": "trace-sess-B10"
+    },
+    "event_id": "evt-B10-r01",
+    "event_type": "ai.draft.saved",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B10/records.jsonl#B10-r01"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-endpoint",
+      "hash": "d9e80a696138caa3554b4196d7a29275fe453d9ce945d55b4e0ab7c186b9ecd7",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B10",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B10",
+      "draft_id": "draft-B10",
+      "record_ref": "B10-r01",
+      "revision": 1,
+      "source": "endpoint",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:08Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "endpoint"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:04Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B10",
+      "trace_id": "trace-sess-B10"
+    },
+    "event_id": "evt-B10-r02",
+    "event_type": "ai.submission.attempted",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B10/records.jsonl#B10-r02"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-client",
+      "hash": "8b85e07a10da5a4fc1020c0d58cbd8d3c4fd0abb2bcc69d28b8219edc8f53235",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B10",
+      "attempt_id": "attempt-B10",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B10",
+      "draft_id": "draft-B10",
+      "parent_record_id": "B10-r01",
+      "record_ref": "B10-r02",
+      "revision": 1,
+      "source": "client",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:12Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "client"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:08Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B10",
+      "trace_id": "trace-sess-B10"
+    },
+    "event_id": "evt-B10-r03",
+    "event_type": "ai.instruction.received",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B10/records.jsonl#B10-r03"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-provider",
+      "hash": "72028540846de5c8fc9c56d5c774af85e49436d8079f8363e0e7c835232759da",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B10",
+      "attempt_id": "attempt-B10",
+      "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+      "conversation_ref": "conv-B10",
+      "message_id": "msg-B10",
+      "parent_record_id": "B10-r02",
+      "record_ref": "B10-r03",
+      "source": "provider",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:16Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "provider"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:12Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B10",
+      "trace_id": "trace-sess-B10"
+    },
+    "event_id": "evt-B10-r04",
+    "event_type": "ai.model.completed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B10/records.jsonl#B10-r04"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-runtime",
+      "hash": "b935a1bea1dea60118d06c9c4792a8425f30884a9e3038ef367fdf05f063ed39",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B10",
+      "conversation_ref": "conv-B10",
+      "message_id": "msg-B10",
+      "outcome": "completed",
+      "parent_record_id": "B10-r03",
+      "record_ref": "B10-r04",
+      "run_id": "run-B10",
+      "source": "runtime",
+      "source_sequence": 1,
+      "synthetic": true
+    },
+    "observed_at": "2026-12-20T14:00:20Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "runtime"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:16Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B10",
+      "trace_id": "trace-sess-B10"
+    },
+    "event_id": "evt-B10-r05",
+    "event_type": "ai.tool.requested",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B10/records.jsonl#B10-r05"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "4847bca6e259266a3829b412b49227f8ec3c5a8f03c63f9e2378973b4060a412",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B10",
+      "conversation_ref": "conv-B10",
+      "parent_record_id": "B10-r04",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B10-r05",
+      "request_id": "req-B10",
+      "run_id": "run-B10",
+      "source": "gateway",
+      "source_sequence": 1,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:24Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:20Z"
+  },
+  {
+    "correlation": {
+      "session_id": "sess-B10",
+      "trace_id": "trace-sess-B10"
+    },
+    "event_id": "evt-B10-r06",
+    "event_type": "ai.tool.failed",
+    "evidence_quality": {
+      "capture_status": "complete",
+      "clock_uncertainty_ms": 0,
+      "confidence": "confirmed",
+      "limitations": [
+        "Synthetic source; not an independent or authentic production record."
+      ]
+    },
+    "evidence_refs": [
+      "evidence/raw/B10/records.jsonl#B10-r06"
+    ],
+    "integrity": {
+      "access_label": "synthetic",
+      "collector": "sim-gateway",
+      "hash": "d814a183d7203944f3872397b210f5f581690494eb4ab09b15fe3c184c582cca",
+      "hash_algorithm": "sha256",
+      "retention_class": "lab"
+    },
+    "lifecycle": {
+      "account_ref": "acct-B10",
+      "conversation_ref": "conv-B10",
+      "outcome": "denied",
+      "parent_record_id": "B10-r05",
+      "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+      "record_ref": "B10-r06",
+      "request_id": "req-B10",
+      "source": "gateway",
+      "source_sequence": 2,
+      "synthetic": true,
+      "target": "mailbox.example.invalid"
+    },
+    "observed_at": "2026-12-20T14:00:28Z",
+    "principal": {
+      "agent_id": "sim-agent",
+      "runtime_identity": "gateway"
+    },
+    "schema_version": "0.3.0-case011-proposal",
+    "timestamp": "2026-12-20T14:00:24Z"
+  }
+]

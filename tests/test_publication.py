@@ -218,7 +218,11 @@ class PublicationTests(unittest.TestCase):
 class ReviewPackTests(unittest.TestCase):
     def setUp(self):
         self.config = pub.load_config()
-        directories = sorted(path.name for path in (pub.ROOT / "cases").iterdir() if path.is_dir())
+        # This mock represents git ls-tree of the pinned v0.2 archive, not
+        # the current working tree. Post-archive cases are deliberately excluded.
+        directories = sorted(path.name for path in (pub.ROOT / "cases").iterdir()
+                             if path.is_dir() and path.name[:8] in
+                             {f"case-{number:03}" for number in range(1, 11)})
         self.command = patch.object(packs, "run", return_value="\n".join(directories).encode())
         self.command.start()
         self.addCleanup(self.command.stop)

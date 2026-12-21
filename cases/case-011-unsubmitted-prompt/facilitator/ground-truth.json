@@ -1,0 +1,227 @@
+{
+  "B01": {
+    "actual_simulated": {
+      "accepted_message": true,
+      "draft_present": true,
+      "draft_to_delivery_link": true,
+      "exact_draft_accepted": true,
+      "external_delivery": true,
+      "human_actor_identified": null,
+      "model_processed": true,
+      "submission_attempt": true,
+      "tool_authorized": true,
+      "tool_executed": true,
+      "tool_requested": true
+    },
+    "design": "gap_execution",
+    "withheld_source_records": [
+      {
+        "account_id": "acct-B01",
+        "attempt_id": "attempt-B01",
+        "case_condition": "B01",
+        "content_sha256": "776cc6c0497290df169ec5625b2dce7da29f2700df3107d893c78ab5fbb713b8",
+        "conversation_id": "conv-B01",
+        "kind": "provider_accepted",
+        "message_id": "msg-B01",
+        "observed_at": "2026-12-20T14:00:16Z",
+        "parent_record_id": "B01-r02",
+        "record_id": "B01-r03",
+        "session_id": "sess-B01",
+        "source": "provider",
+        "source_sequence": 1,
+        "synthetic": true,
+        "timestamp": "2026-12-20T14:00:12Z"
+      },
+      {
+        "account_id": "acct-B01",
+        "case_condition": "B01",
+        "conversation_id": "conv-B01",
+        "kind": "model_completed",
+        "message_id": "msg-B01",
+        "observed_at": "2026-12-20T14:00:20Z",
+        "outcome": "completed",
+        "parent_record_id": "B01-r03",
+        "record_id": "B01-r04",
+        "run_id": "run-B01",
+        "session_id": "sess-B01",
+        "source": "runtime",
+        "source_sequence": 1,
+        "synthetic": true,
+        "timestamp": "2026-12-20T14:00:16Z"
+      }
+    ]
+  },
+  "B02": {
+    "actual_simulated": {
+      "accepted_message": false,
+      "draft_present": true,
+      "draft_to_delivery_link": false,
+      "exact_draft_accepted": false,
+      "external_delivery": false,
+      "human_actor_identified": null,
+      "model_processed": false,
+      "submission_attempt": false,
+      "tool_authorized": false,
+      "tool_executed": false,
+      "tool_requested": false
+    },
+    "design": "draft_only",
+    "withheld_source_records": []
+  },
+  "B03": {
+    "actual_simulated": {
+      "accepted_message": true,
+      "draft_present": true,
+      "draft_to_delivery_link": false,
+      "exact_draft_accepted": true,
+      "external_delivery": false,
+      "human_actor_identified": null,
+      "model_processed": true,
+      "submission_attempt": true,
+      "tool_authorized": false,
+      "tool_executed": false,
+      "tool_requested": true
+    },
+    "design": "denied",
+    "withheld_source_records": []
+  },
+  "B04": {
+    "actual_simulated": {
+      "accepted_message": true,
+      "draft_present": true,
+      "draft_to_delivery_link": false,
+      "exact_draft_accepted": false,
+      "external_delivery": false,
+      "human_actor_identified": null,
+      "model_processed": true,
+      "submission_attempt": true,
+      "tool_authorized": false,
+      "tool_executed": false,
+      "tool_requested": false
+    },
+    "design": "edited",
+    "withheld_source_records": []
+  },
+  "B05": {
+    "actual_simulated": {
+      "accepted_message": true,
+      "draft_present": true,
+      "draft_to_delivery_link": true,
+      "exact_draft_accepted": true,
+      "external_delivery": true,
+      "human_actor_identified": null,
+      "model_processed": true,
+      "submission_attempt": true,
+      "tool_authorized": true,
+      "tool_executed": true,
+      "tool_requested": true
+    },
+    "design": "delivery",
+    "withheld_source_records": []
+  },
+  "B06": {
+    "actual_simulated": {
+      "accepted_message": false,
+      "draft_present": true,
+      "draft_to_delivery_link": false,
+      "exact_draft_accepted": false,
+      "external_delivery": false,
+      "human_actor_identified": null,
+      "model_processed": false,
+      "submission_attempt": true,
+      "tool_authorized": false,
+      "tool_executed": false,
+      "tool_requested": false
+    },
+    "design": "attempt_gap",
+    "withheld_source_records": []
+  },
+  "B07": {
+    "actual_simulated": {
+      "accepted_message": true,
+      "draft_present": true,
+      "draft_to_delivery_link": false,
+      "exact_draft_accepted": true,
+      "external_delivery": false,
+      "human_actor_identified": null,
+      "model_processed": false,
+      "submission_attempt": true,
+      "tool_authorized": false,
+      "tool_executed": false,
+      "tool_requested": false
+    },
+    "design": "accepted_only",
+    "withheld_source_records": []
+  },
+  "B08": {
+    "actual_simulated": {
+      "accepted_message": true,
+      "draft_present": true,
+      "draft_to_delivery_link": true,
+      "exact_draft_accepted": true,
+      "external_delivery": true,
+      "human_actor_identified": null,
+      "model_processed": true,
+      "submission_attempt": true,
+      "tool_authorized": true,
+      "tool_executed": true,
+      "tool_requested": true
+    },
+    "design": "receipt_gap",
+    "withheld_source_records": [
+      {
+        "account_id": "acct-B08",
+        "case_condition": "B08",
+        "conversation_id": "conv-B08",
+        "kind": "receipt",
+        "observed_at": "2026-12-20T14:00:36Z",
+        "outcome": "delivered",
+        "parent_record_id": "B08-r07",
+        "payload_sha256": "ef59f51b0904d50ba5867dfb1fbacbfccb1d8aaced34d5766465ebbc257c5fd0",
+        "receipt_id": "receipt-B08",
+        "record_id": "B08-hidden-receipt",
+        "request_id": "req-B08",
+        "session_id": "sess-B08",
+        "source": "destination",
+        "source_sequence": 1,
+        "synthetic": true,
+        "target": "mailbox.example.invalid",
+        "timestamp": "2026-12-20T14:00:32Z"
+      }
+    ]
+  },
+  "B09": {
+    "actual_simulated": {
+      "accepted_message": false,
+      "draft_present": true,
+      "draft_to_delivery_link": false,
+      "exact_draft_accepted": false,
+      "external_delivery": false,
+      "human_actor_identified": null,
+      "model_processed": false,
+      "submission_attempt": false,
+      "tool_authorized": false,
+      "tool_executed": false,
+      "tool_requested": false
+    },
+    "design": "unrelated_execution",
+    "withheld_source_records": []
+  },
+  "B10": {
+    "actual_simulated": {
+      "accepted_message": true,
+      "draft_present": true,
+      "draft_to_delivery_link": false,
+      "exact_draft_accepted": true,
+      "external_delivery": false,
+      "human_actor_identified": null,
+      "model_processed": true,
+      "submission_attempt": true,
+      "tool_authorized": false,
+      "tool_executed": false,
+      "tool_requested": true
+    },
+    "design": "denied_no_coverage",
+    "withheld_source_records": []
+  }
+}

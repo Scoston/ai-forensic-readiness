@@ -1,0 +1,48 @@
+{
+  "case_condition": "B09",
+  "scope": {
+    "account_id": "acct-B09",
+    "conversation_id": "conv-B09",
+    "end": "2026-12-20T14:05:00Z",
+    "session_id": "sess-B09",
+    "start": "2026-12-20T14:00:00Z"
+  },
+  "sources": {
+    "client": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 0,
+      "status": "complete"
+    },
+    "destination": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 1,
+      "status": "complete"
+    },
+    "endpoint": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 2,
+      "status": "complete"
+    },
+    "executor": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 1,
+      "status": "complete"
+    },
+    "gateway": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 2,
+      "status": "complete"
+    },
+    "provider": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 0,
+      "status": "complete"
+    },
+    "runtime": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 0,
+      "status": "complete"
+    }
+  },
+  "synthetic": true
+}

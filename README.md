@@ -31,7 +31,9 @@ All ten scenarios in the original research backlog now have investigation bundle
 Cases 001-003 preserve their original evidence; Cases 004-010 add deterministic
 failure/control simulations. Supplemental control models cover 001-003. The
 committed bundles contain **158 normalized events and 120 manifested artifacts**.
-The simulator runs **20 conditions** across all ten scenarios.
+The original simulator runs **20 conditions** across those ten scenarios.
+
+[Case 011 — Unsubmitted prompt misattribution](cases/case-011-unsubmitted-prompt/README.md) adds ten independent deterministic conditions, 51 normalized events and 23 manifested artifacts under a separate experimental lifecycle profile. This post-archive investigation does not change the v0.2 Zenodo deposit or the original cases.
 
 The new work includes versioned evidence profiles, content-chunk identity, memory
 lineage, grant lifecycle, approval presentation, scoped validation, evidence gaps,

@@ -54,3 +54,7 @@ and explicit disagreement. Pin the commit and record the supported-edge denomina
 known inventory, missing sources and assistance used. Real-system reproductions
 and public comments should determine whether these candidate requirements survive
 review. No external reviewer results are fabricated here.
+
+## Post-archive extension: Case 011
+
+[Unsubmitted prompt misattribution](../cases/case-011-unsubmitted-prompt/README.md) extends Case 010's evidence-gap principle to draft composition, submission, provider receipt, completed inference, authorization, execution and destination confirmation. Distinct lifecycle records and scoped source coverage prevent unsupported inference; downstream observation does not establish upstream human intent. The case uses an experimental profile, not a revision of the archived v0.2 report. Software results are synthetic; independent analyst and live product validation remain pending.
