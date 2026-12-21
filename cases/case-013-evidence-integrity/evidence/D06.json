@@ -1,0 +1,109 @@
+{
+  "checkpoints": [
+    {
+      "anchor_id": "gateway-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "q",
+          "sha256": "44dbfd794abcf6907a924ed076470e3975854dec80a56d0cba675fe9d1e77757"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D06",
+        "tenant": "lab-tenant"
+      },
+      "source": "gateway",
+      "trust": "verified_simulated"
+    },
+    {
+      "anchor_id": "executor-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "e",
+          "sha256": "83d5336814ebe05079d02163d7726ba922bc621dd01bb8bb185bc336373ef75c"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D06",
+        "tenant": "lab-tenant"
+      },
+      "source": "executor",
+      "trust": "verified_simulated"
+    },
+    {
+      "anchor_id": "destination-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "d",
+          "sha256": "6ddd7fc2caf1563dffd8cccf9c69334b6f7c6fd0e80e7510a638181ebdbfaefb"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D06",
+        "tenant": "lab-tenant"
+      },
+      "source": "destination",
+      "trust": "verified_simulated"
+    }
+  ],
+  "condition": "D06",
+  "records": [
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "q",
+      "kind": "request",
+      "parent_id": null,
+      "record_id": "q",
+      "scope": {
+        "operation": "op-01",
+        "session": "D06",
+        "tenant": "other-tenant"
+      },
+      "source": "gateway",
+      "source_sequence": 1
+    },
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "e",
+      "kind": "executed",
+      "parent_id": "q",
+      "record_id": "e",
+      "scope": {
+        "operation": "op-01",
+        "session": "D06",
+        "tenant": "other-tenant"
+      },
+      "source": "executor",
+      "source_sequence": 1
+    },
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "d",
+      "kind": "delivered",
+      "parent_id": "e",
+      "record_id": "d",
+      "scope": {
+        "operation": "op-01",
+        "session": "D06",
+        "tenant": "other-tenant"
+      },
+      "source": "destination",
+      "source_sequence": 1
+    }
+  ],
+  "scope": {
+    "operation": "op-01",
+    "session": "D06",
+    "tenant": "lab-tenant"
+  },
+  "synthetic": true
+}

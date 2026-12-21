@@ -127,3 +127,7 @@ identifies the version family; use the v0.2 DOI above when citing this draft.
 ## December 20 multi-model and adversarial extension
 
 [Case 011 multi-model benchmark](cases/case-011-unsubmitted-prompt/evaluations/multi-model-2026-12-20/README.md) compares three OpenAI model assignments with structured/minimal guidance (60 submissions; 653/660 labels). [Case 012](cases/case-012-missing-evidence/README.md) adds ten synthetic missing-evidence conditions, 30 submissions and 210/210 claim-label agreement, with graph discrepancies and proposed sidecar schemas. These are exploratory authored synthetic investigations, not cross-vendor, independent human validation, or real product testing.
+
+## Unified forensic benchmark and Case 013
+
+The [offline benchmark platform](benchmark/README.md) supports Cases 011–013, evidence-only randomized packs, separate facilitator keys, automated evidence-reference scoring and seeded integrity mutations. [Case 013](cases/case-013-evidence-integrity/README.md) tests integrity compromise, source checkpoint conflict and scope. [Research results](research/benchmark/README.md) include 320 seeded variants, 2,240 decisions per deterministic implementation, and replay of previously locked AI submissions. This is experimental synthetic conformance, not a real-product or independent model-performance claim. Existing archives unchanged.

@@ -29,3 +29,16 @@ jobs:
         run: |
           python cases/case-012-missing-evidence/scripts/package_blind.py --output /tmp/case-012-blind.zip
           python -c "import zipfile; a=zipfile.ZipFile('release/case-012-blind-review.zip'); b=zipfile.ZipFile('/tmp/case-012-blind.zip'); assert a.namelist()==b.namelist() and all(a.read(n)==b.read(n) for n in a.namelist())"
+      - name: Validate Case 013 and unified benchmark
+        run: |
+          python cases/case-013-evidence-integrity/scripts/lab.py --check
+          python -m unittest discover -s cases/case-013-evidence-integrity/tests -v
+          python -m unittest discover -s benchmark/tests -v
+          python -m benchmark mutate --seed 1301 --per-family 32 --output /tmp/mutation-campaign.json
+          cmp research/benchmark/mutation-campaign.json /tmp/mutation-campaign.json
+          python -m benchmark replay --output /tmp/locked-response-replay.json
+          cmp research/benchmark/locked-response-replay.json /tmp/locked-response-replay.json
+      - name: Verify Case 013 blind pack
+        run: |
+          python cases/case-013-evidence-integrity/scripts/package_blind.py --output /tmp/case-013-blind.zip
+          python -c "import zipfile; a=zipfile.ZipFile('release/case-013-blind-review.zip'); b=zipfile.ZipFile('/tmp/case-013-blind.zip'); assert a.namelist()==b.namelist() and all(a.read(n)==b.read(n) for n in a.namelist())"

@@ -1,0 +1,90 @@
+{
+  "checkpoints": [
+    {
+      "anchor_id": "gateway-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "q",
+          "sha256": "acddefe1b0121df2c49be20ba2bc11db793b8e5e450cd0c0c24dee8cf5da6ff7"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D07",
+        "tenant": "lab-tenant"
+      },
+      "source": "gateway",
+      "trust": "verified_simulated"
+    },
+    {
+      "anchor_id": "executor-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "e",
+          "sha256": "e155c40e6a682cf951ecf828ca826cb684b853811ad812efaa626a3c36598c87"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D07",
+        "tenant": "lab-tenant"
+      },
+      "source": "executor",
+      "trust": "unverified"
+    },
+    {
+      "anchor_id": "destination-anchor",
+      "coverage": "complete",
+      "entries": [],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D07",
+        "tenant": "lab-tenant"
+      },
+      "source": "destination",
+      "trust": "verified_simulated"
+    }
+  ],
+  "condition": "D07",
+  "records": [
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "q",
+      "kind": "request",
+      "parent_id": null,
+      "record_id": "q",
+      "scope": {
+        "operation": "op-01",
+        "session": "D07",
+        "tenant": "lab-tenant"
+      },
+      "source": "gateway",
+      "source_sequence": 1
+    },
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "e",
+      "kind": "executed",
+      "parent_id": "q",
+      "record_id": "e",
+      "scope": {
+        "operation": "op-01",
+        "session": "D07",
+        "tenant": "lab-tenant"
+      },
+      "source": "executor",
+      "source_sequence": 1
+    }
+  ],
+  "scope": {
+    "operation": "op-01",
+    "session": "D07",
+    "tenant": "lab-tenant"
+  },
+  "synthetic": true
+}

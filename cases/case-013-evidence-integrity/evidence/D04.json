@@ -1,0 +1,95 @@
+{
+  "checkpoints": [
+    {
+      "anchor_id": "gateway-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "q",
+          "sha256": "75f836c5797b7021ace086f37deac93728fda60f2e9bf9cba19f1aa7ad92e634"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D04",
+        "tenant": "lab-tenant"
+      },
+      "source": "gateway",
+      "trust": "verified_simulated"
+    },
+    {
+      "anchor_id": "executor-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "e",
+          "sha256": "3701d656ce0f6fb88e6b6d7457ef5dd4dc52211f65bf963d86b08a707ceb5207"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D04",
+        "tenant": "lab-tenant"
+      },
+      "source": "executor",
+      "trust": "verified_simulated"
+    },
+    {
+      "anchor_id": "destination-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "d",
+          "sha256": "e4e1d35968c2f4d05b8b1c6944a7f14e08b77d904f3f8727c2ebc58c2ec35a12"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D04",
+        "tenant": "lab-tenant"
+      },
+      "source": "destination",
+      "trust": "verified_simulated"
+    }
+  ],
+  "condition": "D04",
+  "records": [
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "q",
+      "kind": "request",
+      "parent_id": null,
+      "record_id": "q",
+      "scope": {
+        "operation": "op-01",
+        "session": "D04",
+        "tenant": "lab-tenant"
+      },
+      "source": "gateway",
+      "source_sequence": 1
+    },
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "d",
+      "kind": "delivered",
+      "parent_id": "e",
+      "record_id": "d",
+      "scope": {
+        "operation": "op-01",
+        "session": "D04",
+        "tenant": "lab-tenant"
+      },
+      "source": "destination",
+      "source_sequence": 1
+    }
+  ],
+  "scope": {
+    "operation": "op-01",
+    "session": "D04",
+    "tenant": "lab-tenant"
+  },
+  "synthetic": true
+}

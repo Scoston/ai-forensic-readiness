@@ -1,0 +1,122 @@
+{
+  "checkpoints": [
+    {
+      "anchor_id": "gateway-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "q",
+          "sha256": "90ea0d80f11bdb049a083de0405d0914b8debedd160290f17126aa09ef8b59dd"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D09",
+        "tenant": "lab-tenant"
+      },
+      "source": "gateway",
+      "trust": "verified_simulated"
+    },
+    {
+      "anchor_id": "executor-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "e",
+          "sha256": "42652fadcf6e8dd4ab43011a47425486e6273bc5fb56d55a0bd56652274f738d"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D09",
+        "tenant": "lab-tenant"
+      },
+      "source": "executor",
+      "trust": "verified_simulated"
+    },
+    {
+      "anchor_id": "destination-anchor",
+      "coverage": "complete",
+      "entries": [
+        {
+          "record_id": "d",
+          "sha256": "1960dd2c0698af08fd74e542301a8eb0c7a0eae07e70ac6d2c6ea76b9a8c0cc8"
+        }
+      ],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D09",
+        "tenant": "lab-tenant"
+      },
+      "source": "destination",
+      "trust": "verified_simulated"
+    },
+    {
+      "anchor_id": "executor-anchor-conflict",
+      "coverage": "complete",
+      "entries": [],
+      "epoch": "lab-epoch-1",
+      "scope": {
+        "operation": "op-01",
+        "session": "D09",
+        "tenant": "lab-tenant"
+      },
+      "source": "executor",
+      "trust": "verified_simulated"
+    }
+  ],
+  "condition": "D09",
+  "records": [
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "q",
+      "kind": "request",
+      "parent_id": null,
+      "record_id": "q",
+      "scope": {
+        "operation": "op-01",
+        "session": "D09",
+        "tenant": "lab-tenant"
+      },
+      "source": "gateway",
+      "source_sequence": 1
+    },
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "e",
+      "kind": "executed",
+      "parent_id": "q",
+      "record_id": "e",
+      "scope": {
+        "operation": "op-01",
+        "session": "D09",
+        "tenant": "lab-tenant"
+      },
+      "source": "executor",
+      "source_sequence": 1
+    },
+    {
+      "content": "synthetic-marker-0",
+      "event_id": "d",
+      "kind": "delivered",
+      "parent_id": "e",
+      "record_id": "d",
+      "scope": {
+        "operation": "op-01",
+        "session": "D09",
+        "tenant": "lab-tenant"
+      },
+      "source": "destination",
+      "source_sequence": 1
+    }
+  ],
+  "scope": {
+    "operation": "op-01",
+    "session": "D09",
+    "tenant": "lab-tenant"
+  },
+  "synthetic": true
+}

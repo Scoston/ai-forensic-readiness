@@ -71,6 +71,13 @@ def validate_all():
             subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", str(folder / "tests"), "-v"], check=True)
             print("Case 012 experimental profile: OK (separate from archived ten-case totals)")
             continue
+        if number == 13:
+            # Explicit experimental integrity checkpoint profile, outside archived totals.
+            import subprocess, sys
+            subprocess.run([sys.executable, str(folder / "scripts/lab.py"), "--check"], check=True)
+            subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", str(folder / "tests"), "-v"], check=True)
+            print("Case 013 experimental profile: OK (separate from archived ten-case totals)")
+            continue
         total_artifacts += validate_manifest(folder)
         failure_events = read_json(folder / "evidence/normalized/events.json")
         validate_trajectory(failure_events)
