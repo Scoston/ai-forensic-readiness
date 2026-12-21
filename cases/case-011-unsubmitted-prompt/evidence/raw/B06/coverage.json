@@ -1,0 +1,48 @@
+{
+  "case_condition": "B06",
+  "scope": {
+    "account_id": "acct-B06",
+    "conversation_id": "conv-B06",
+    "end": "2026-12-20T14:05:00Z",
+    "session_id": "sess-B06",
+    "start": "2026-12-20T14:00:00Z"
+  },
+  "sources": {
+    "client": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 1,
+      "status": "complete"
+    },
+    "destination": {
+      "basis": "modeled collection outage",
+      "observed_record_count": 0,
+      "status": "gap"
+    },
+    "endpoint": {
+      "basis": "modeled complete inventory for named window and source; not a real completeness attestation",
+      "observed_record_count": 1,
+      "status": "complete"
+    },
+    "executor": {
+      "basis": "modeled collection outage",
+      "observed_record_count": 0,
+      "status": "gap"
+    },
+    "gateway": {
+      "basis": "modeled collection outage",
+      "observed_record_count": 0,
+      "status": "gap"
+    },
+    "provider": {
+      "basis": "modeled collection outage",
+      "observed_record_count": 0,
+      "status": "gap"
+    },
+    "runtime": {
+      "basis": "modeled collection outage",
+      "observed_record_count": 0,
+      "status": "gap"
+    }
+  },
+  "synthetic": true
+}

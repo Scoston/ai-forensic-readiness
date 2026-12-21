@@ -1,0 +1,812 @@
+{
+  "events": [
+    {
+      "correlation": {
+        "session_id": "sess-B01",
+        "trace_id": "trace-sess-B01"
+      },
+      "event_id": "evt-B01-r05",
+      "event_type": "ai.tool.requested",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "056d359c3255a4af2eb8692ed723f20f210490e752a4661ab9f033cca262f141",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:24Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:20Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B01",
+        "trace_id": "trace-sess-B01"
+      },
+      "event_id": "evt-B01-r06",
+      "event_type": "ai.tool.authorized",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "7cd1e3e38651349a60a6039ce9e663de0ded1b760258a58de7b487ab67dd9a59",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:28Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:24Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B01",
+        "trace_id": "trace-sess-B01"
+      },
+      "event_id": "evt-B01-r07",
+      "event_type": "ai.tool.executed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-executor",
+        "hash": "03f522676b65417772efb17ea7491878bd4bfce53e09fd1838c322f5e0ef2c38",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:32Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "executor"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:28Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B01",
+        "trace_id": "trace-sess-B01"
+      },
+      "event_id": "evt-B01-r08",
+      "event_type": "ai.state.changed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-destination",
+        "hash": "7a40947baadd4241cdf244a61621918c5d82d6cdb064dfb2ae86798e19b9b377",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:36Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "destination"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:32Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B03",
+        "trace_id": "trace-sess-B03"
+      },
+      "event_id": "evt-B03-r03",
+      "event_type": "ai.instruction.received",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-provider",
+        "hash": "9221d77b1eecde34443aaaa5ad47bc0f9f72602f3b1165a77d0414ed32dbbf29",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:16Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "provider"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:12Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B03",
+        "trace_id": "trace-sess-B03"
+      },
+      "event_id": "evt-B03-r05",
+      "event_type": "ai.tool.requested",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "0eaf8ac86566cdf27dbd93fd33d6834713a88d7b86d10f0dff51e3281f61ee66",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:24Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:20Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B03",
+        "trace_id": "trace-sess-B03"
+      },
+      "event_id": "evt-B03-r06",
+      "event_type": "ai.tool.failed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "9d9bbb553a9cc8725decd45e5935df8fdf91562fad58dc6b1346e29602e0f2e4",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:28Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:24Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B04",
+        "trace_id": "trace-sess-B04"
+      },
+      "event_id": "evt-B04-r04",
+      "event_type": "ai.instruction.received",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-provider",
+        "hash": "29d1c681bf79ef3c06cc54eff826a9cf68c5f84e4fa537519863ac40d46dc4a9",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:20Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "provider"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:16Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B05",
+        "trace_id": "trace-sess-B05"
+      },
+      "event_id": "evt-B05-r03",
+      "event_type": "ai.instruction.received",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-provider",
+        "hash": "50ad2dfaaf2a6d8fcaa53dad555a51e27dbf29940e51cd49acdbd79026d26c5e",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:16Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "provider"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:12Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B05",
+        "trace_id": "trace-sess-B05"
+      },
+      "event_id": "evt-B05-r05",
+      "event_type": "ai.tool.requested",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "0190827d70740fd45a66e9c3fd819fd5c41b1d3d2ee87459add6ee468511ed97",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:24Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:20Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B05",
+        "trace_id": "trace-sess-B05"
+      },
+      "event_id": "evt-B05-r06",
+      "event_type": "ai.tool.authorized",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "8b6c8f6ea158374e2df7a0d739178c0a8c9a97cb0679d682d11d25b9e92b44d5",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:28Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:24Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B05",
+        "trace_id": "trace-sess-B05"
+      },
+      "event_id": "evt-B05-r07",
+      "event_type": "ai.tool.executed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-executor",
+        "hash": "56e0144931aae0fa6b79eb0fceb113a76ac1ec41f450d23060c4faa3208e5148",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:32Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "executor"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:28Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B05",
+        "trace_id": "trace-sess-B05"
+      },
+      "event_id": "evt-B05-r08",
+      "event_type": "ai.state.changed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-destination",
+        "hash": "fde8a420ae52e642c5d77edddb8a4cf9e73719b854090c518980d3959e3a3449",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:36Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "destination"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:32Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B07",
+        "trace_id": "trace-sess-B07"
+      },
+      "event_id": "evt-B07-r03",
+      "event_type": "ai.instruction.received",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-provider",
+        "hash": "365658d487a59a121e91e1357bdea9b4adf2250254d46bb0cbf3f30f83371047",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:16Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "provider"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:12Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B08",
+        "trace_id": "trace-sess-B08"
+      },
+      "event_id": "evt-B08-r03",
+      "event_type": "ai.instruction.received",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-provider",
+        "hash": "e4dd17d488d9795ef14aea96de5909c8e057b2adda8f53bf59c2740a9fb0fbe7",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:16Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "provider"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:12Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B08",
+        "trace_id": "trace-sess-B08"
+      },
+      "event_id": "evt-B08-r05",
+      "event_type": "ai.tool.requested",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "8c0a9f9ac7ea53b0e961c8770226561480ac63fd1c106dea6062b78493371dcc",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:24Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:20Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B08",
+        "trace_id": "trace-sess-B08"
+      },
+      "event_id": "evt-B08-r06",
+      "event_type": "ai.tool.authorized",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "2624d299dd3afa8da149a5bb477d995ab0dc858f83218fa56231d0c90e5587c4",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:28Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:24Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B08",
+        "trace_id": "trace-sess-B08"
+      },
+      "event_id": "evt-B08-r07",
+      "event_type": "ai.tool.executed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-executor",
+        "hash": "7e91dfb6366541f5f160968d222b82240b3deb03bf13d2aa64aae974f0d8b3ba",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:32Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "executor"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:28Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-other",
+        "trace_id": "trace-sess-other"
+      },
+      "event_id": "evt-B09-r03",
+      "event_type": "ai.tool.requested",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "7d0d5d6412ef3922520f67adc6ad3a842a40fb8199ed74f9ce235ea8695a603e",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:16Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:12Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-other",
+        "trace_id": "trace-sess-other"
+      },
+      "event_id": "evt-B09-r04",
+      "event_type": "ai.tool.authorized",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "7901b79eea11e371c87321d2704b9c7ae73fb891ecef6454415273e651f65fee",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:20Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:16Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-other",
+        "trace_id": "trace-sess-other"
+      },
+      "event_id": "evt-B09-r05",
+      "event_type": "ai.tool.executed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-executor",
+        "hash": "25139def67c476ceb4d82556cb643dfbacf952a4746827bacf92410011cd750d",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:24Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "executor"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:20Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-other",
+        "trace_id": "trace-sess-other"
+      },
+      "event_id": "evt-B09-r06",
+      "event_type": "ai.state.changed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-destination",
+        "hash": "0acfbf8f1b35ce3f7b788d3b902ad6f50f9a4603af7246df2de8b4e43adc2cae",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:28Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "destination"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:24Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B10",
+        "trace_id": "trace-sess-B10"
+      },
+      "event_id": "evt-B10-r03",
+      "event_type": "ai.instruction.received",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-provider",
+        "hash": "72028540846de5c8fc9c56d5c774af85e49436d8079f8363e0e7c835232759da",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:16Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "provider"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:12Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B10",
+        "trace_id": "trace-sess-B10"
+      },
+      "event_id": "evt-B10-r05",
+      "event_type": "ai.tool.requested",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "4847bca6e259266a3829b412b49227f8ec3c5a8f03c63f9e2378973b4060a412",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:24Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:20Z"
+    },
+    {
+      "correlation": {
+        "session_id": "sess-B10",
+        "trace_id": "trace-sess-B10"
+      },
+      "event_id": "evt-B10-r06",
+      "event_type": "ai.tool.failed",
+      "integrity": {
+        "access_label": "synthetic",
+        "collector": "sim-gateway",
+        "hash": "d814a183d7203944f3872397b210f5f581690494eb4ab09b15fe3c184c582cca",
+        "hash_algorithm": "sha256",
+        "retention_class": "lab"
+      },
+      "observed_at": "2026-12-20T14:00:28Z",
+      "principal": {
+        "agent_id": "sim-agent",
+        "runtime_identity": "gateway"
+      },
+      "schema_version": "0.1.0-draft",
+      "timestamp": "2026-12-20T14:00:24Z"
+    }
+  ],
+  "loss_report": [
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B01-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B01-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B01-r05",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B01-r06",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B01-r07",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B01-r08",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B02-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B02-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B03-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B03-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B03-r03",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B03-r04",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B03-r05",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B03-r06",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B04-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B04-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B04-r03",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B04-r04",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B04-r05",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B05-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B05-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B05-r03",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B05-r04",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B05-r05",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B05-r06",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B05-r07",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B05-r08",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B06-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B06-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B07-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B07-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B07-r03",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B08-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B08-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B08-r03",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B08-r04",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B08-r05",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B08-r06",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B08-r07",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B09-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B09-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B09-r03",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B09-r04",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B09-r05",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B09-r06",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B10-r01",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B10-r02",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B10-r03",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "omitted",
+      "event_id": "evt-B10-r04",
+      "reason": "no semantically equivalent legacy type"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B10-r05",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    },
+    {
+      "disposition": "projected",
+      "event_id": "evt-B10-r06",
+      "reason": "lifecycle, evidence references and capture-quality metadata omitted; not a complete evidence view"
+    }
+  ],
+  "warning": "Experimental lossy projection; upstream validator not executed."
+}

@@ -17,6 +17,10 @@ Reference cases are controlled, reproducible investigations used to validate or 
 | [009](case-009-irreversible-external-action/README.md) | Complete simulation bundle | Irreversible external action | A correction does not restore confidentiality after publication. |
 | [010](case-010-evidence-gap-exercise/README.md) | Complete simulation bundle | Evidence-gap exercise | Downstream execution can be established while missing influence remains unknown. |
 
+| [011](case-011-unsubmitted-prompt/README.md) | Complete synthetic bundle; external review pending | Unsubmitted prompt misattribution | Draft persistence, submission, model completion, execution and delivery require distinct evidence; gaps stay unknown. |
+
+Case 011 is a post-archive case with a separate experimental profile and ten conditions. The archived ten-case reviewer package remains unchanged. [Case 011 blind reviewer package](../release/case-011-blind-review.zip).
+
 Cases 004-010 contain separate failure and control traces. These state machines
 test explicit control relationships, not real models or production services.
 [Supplemental comparisons](../research/simulations) cover Cases 001-003 without

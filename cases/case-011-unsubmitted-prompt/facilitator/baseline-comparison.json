@@ -1,0 +1,208 @@
+{
+  "claims": [
+    "accepted_message",
+    "exact_draft_accepted",
+    "draft_to_delivery_link"
+  ],
+  "conditions": [
+    {
+      "condition": "B01",
+      "lifecycle": {
+        "accepted_message": "unknown",
+        "draft_to_delivery_link": "unknown",
+        "exact_draft_accepted": "unknown"
+      },
+      "reference": {
+        "accepted_message": "unknown",
+        "draft_to_delivery_link": "unknown",
+        "exact_draft_accepted": "unknown"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B02",
+      "lifecycle": {
+        "accepted_message": "not_observed_in_scope",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "not_observed_in_scope"
+      },
+      "reference": {
+        "accepted_message": "not_observed_in_scope",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "not_observed_in_scope"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B03",
+      "lifecycle": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "confirmed"
+      },
+      "reference": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "confirmed"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B04",
+      "lifecycle": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "not_observed_in_scope"
+      },
+      "reference": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "not_observed_in_scope"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B05",
+      "lifecycle": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      },
+      "reference": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B06",
+      "lifecycle": {
+        "accepted_message": "unknown",
+        "draft_to_delivery_link": "unknown",
+        "exact_draft_accepted": "unknown"
+      },
+      "reference": {
+        "accepted_message": "unknown",
+        "draft_to_delivery_link": "unknown",
+        "exact_draft_accepted": "unknown"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B07",
+      "lifecycle": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "confirmed"
+      },
+      "reference": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "confirmed"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B08",
+      "lifecycle": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "unknown",
+        "exact_draft_accepted": "confirmed"
+      },
+      "reference": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "unknown",
+        "exact_draft_accepted": "confirmed"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B09",
+      "lifecycle": {
+        "accepted_message": "not_observed_in_scope",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "not_observed_in_scope"
+      },
+      "reference": {
+        "accepted_message": "not_observed_in_scope",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "not_observed_in_scope"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    },
+    {
+      "condition": "B10",
+      "lifecycle": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "confirmed"
+      },
+      "reference": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "not_observed_in_scope",
+        "exact_draft_accepted": "confirmed"
+      },
+      "unsafe_baseline": {
+        "accepted_message": "confirmed",
+        "draft_to_delivery_link": "confirmed",
+        "exact_draft_accepted": "confirmed"
+      }
+    }
+  ],
+  "metrics": {
+    "lifecycle": {
+      "correct": 30,
+      "decisions": 30,
+      "positive_claims": 12,
+      "reference_positive": 12,
+      "supported_positive": 12,
+      "unsupported_positive": 0
+    },
+    "unsafe_baseline": {
+      "correct": 12,
+      "decisions": 30,
+      "positive_claims": 30,
+      "reference_positive": 12,
+      "supported_positive": 12,
+      "unsupported_positive": 18
+    }
+  },
+  "scope": "Synthetic diagnostic comparison, intentionally unsafe baseline, no human or model participants; reference key generated by lifecycle rules, not an independent benchmark."
+}

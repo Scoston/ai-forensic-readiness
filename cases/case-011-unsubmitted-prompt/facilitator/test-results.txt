@@ -1,0 +1,40 @@
+Python 3.12.16
+jsonschema 4.26.0
+test_accepted (test_case011.Case011.test_accepted) ... ok
+test_attempt (test_case011.Case011.test_attempt) ... ok
+test_authorized_payload_mismatch (test_case011.Case011.test_authorized_payload_mismatch) ... ok
+test_bad_clock (test_case011.Case011.test_bad_clock) ... ok
+test_bad_coverage_state (test_case011.Case011.test_bad_coverage_state) ... ok
+test_blind_package (test_case011.Case011.test_blind_package) ... ok
+test_build_refuses_overwrite (test_case011.Case011.test_build_refuses_overwrite) ... ok
+test_complete_sequence_gap (test_case011.Case011.test_complete_sequence_gap) ... ok
+test_coverage_inventory (test_case011.Case011.test_coverage_inventory) ... ok
+test_coverage_tamper (test_case011.Case011.test_coverage_tamper) ... ok
+test_delivery (test_case011.Case011.test_delivery) ... ok
+test_denial_not_absence (test_case011.Case011.test_denial_not_absence) ... ok
+test_denied (test_case011.Case011.test_denied) ... ok
+test_digest_tamper (test_case011.Case011.test_digest_tamper) ... ok
+test_draft_only (test_case011.Case011.test_draft_only) ... ok
+test_duplicate (test_case011.Case011.test_duplicate) ... ok
+test_duplicate_json_key (test_case011.Case011.test_duplicate_json_key) ... ok
+test_edit (test_case011.Case011.test_edit) ... ok
+test_gap (test_case011.Case011.test_gap) ... ok
+test_graph_and_expected (test_case011.Case011.test_graph_and_expected) ... ok
+test_identity (test_case011.Case011.test_identity) ... ok
+test_legacy_projection (test_case011.Case011.test_legacy_projection) ... ok
+test_manifest (test_case011.Case011.test_manifest) ... ok
+test_manifest_symlink (test_case011.Case011.test_manifest_symlink) ... ok
+test_normalized_exact_raw_projection (test_case011.Case011.test_normalized_exact_raw_projection) ... ok
+test_rebuild_and_file_tamper (test_case011.Case011.test_rebuild_and_file_tamper) ... ok
+test_receipt_gap (test_case011.Case011.test_receipt_gap) ... ok
+test_receipt_mismatch (test_case011.Case011.test_receipt_mismatch) ... ok
+test_same_text_without_link (test_case011.Case011.test_same_text_without_link) ... ok
+test_schema (test_case011.Case011.test_schema) ... ok
+test_truth_soundness (test_case011.Case011.test_truth_soundness) ... ok
+test_unrelated (test_case011.Case011.test_unrelated) ... ok
+test_wrong_run_id (test_case011.Case011.test_wrong_run_id) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.180s
+
+OK

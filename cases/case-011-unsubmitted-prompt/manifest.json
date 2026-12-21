@@ -1,0 +1,218 @@
+{
+  "artifacts": [
+    {
+      "bytes": 337,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "text/markdown",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/README.md",
+      "sha256": "dd9e16e3ef9330f249e87fde9bf3622980daf4aefbb6f4081ebb1afce333a21d",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 18174,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/airg.json",
+      "sha256": "b0794e4c4bfd8ed7179ac34735ff9101d43b3a7297a8d7c629ec85452e430ab2",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 69585,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/normalized/events.json",
+      "sha256": "6a82b5bcae6ebf6d2383fc0469ef1e0d954be8884bbc3b2ee9c434cde93e2ba4",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1483,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B01/coverage.json",
+      "sha256": "1aca60ad3264e6b73d706153c76ec215e0c8a79da14a6c75d3e77ee027f5ac55",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 3043,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B01/records.jsonl",
+      "sha256": "bbd0e5279fe2642307f15b506d3a45f4c21ac407d2224c1c8215c108a3fda8a1",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1625,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B02/coverage.json",
+      "sha256": "6410cbc1a6e712f626441e2904890bf12c7a09991ae9026f4b88753c6f09ef8b",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 906,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B02/records.jsonl",
+      "sha256": "c518729c15600f2cf67f858ee57d3a4ea54bc247b543faa06fb70b151f0adf3b",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1625,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B03/coverage.json",
+      "sha256": "6c8c419eb9dd0bd3dfeb2cafe2613f8649639eb40c25c7cb80146f9e430f384a",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 2880,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B03/records.jsonl",
+      "sha256": "439eeee393d20e18d40d789f6827d8e18800f2844c9c32cc3297efdbb70c6e4c",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1625,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B04/coverage.json",
+      "sha256": "85e9c78af63cef6d4a25f0c609e0dceafbc425192c144b47446ebbce1005d0a0",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 2446,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B04/records.jsonl",
+      "sha256": "8259213a08c37328d7eff6dbcedb2e5f212eec024014b51a440f5328a8c034b5",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1625,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B05/coverage.json",
+      "sha256": "6a1a22f5315b874b8d8431753b069fa2d82434fde04532f575ba76de5887d4c0",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 3914,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B05/records.jsonl",
+      "sha256": "617fc28c68732bbcbe82b177934f6e0f2862725abf95c63a62a64ba4627952ba",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1270,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B06/coverage.json",
+      "sha256": "c0e265bb8625c110684d8d2693e3b9293a93bafedf1b5ede94d4a94364451660",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1018,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B06/records.jsonl",
+      "sha256": "2022034f92ee50ec5f9b079d8a2e2e04a99c77a486d319531cf34fafb41361fe",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1625,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B07/coverage.json",
+      "sha256": "6485b3a59bf754c507dbb96e0b66f9e554c2e28d0f3eb1b1bdb9bb4294cde550",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1490,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B07/records.jsonl",
+      "sha256": "11875503a5c502b2554ee7d9be093a953e25000d5fbead0bfbfa0edac923f531",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1554,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B08/coverage.json",
+      "sha256": "060c8600a8b00d5dcbcd243fefbad556a2b6f74c49f07c04191b17541674ac7a",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 3388,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B08/records.jsonl",
+      "sha256": "07b2ca8b0c3ba368bb5c203bc400e8925863e214e4c0a52456758021933f4cf9",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1625,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B09/coverage.json",
+      "sha256": "e1a161774d69d155625273b4df2bd88d26408b6381f6e044fc8c1c37ecd072c9",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 2928,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B09/records.jsonl",
+      "sha256": "b34fdf1dfb4ccfa4ac902aea3317ee011daffb73a1a4c7eb2d81fc81777d606f",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 1483,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/json",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B10/coverage.json",
+      "sha256": "548926d9f87a176be88aa7e82ef14f47c1a81f9f32a7d55b6ed194157f7899df",
+      "source": "deterministic-laboratory-simulator"
+    },
+    {
+      "bytes": 2880,
+      "collection_time": "2026-12-20T14:06:00Z",
+      "media_type": "application/x-ndjson",
+      "notes": "Synthetic logical source; no independent collection.",
+      "path": "evidence/raw/B10/records.jsonl",
+      "sha256": "e07acd121d4002379209cbf434fcaa1c84bfe38964bd6205381941d9aa01012d",
+      "source": "deterministic-laboratory-simulator"
+    }
+  ],
+  "case_id": "case-011",
+  "generated_at": "2026-12-20T14:06:00Z",
+  "synthetic_data": true,
+  "tooling": [
+    "Python standard library",
+    "scripts/lab.py"
+  ]
+}

@@ -1,0 +1,583 @@
+{
+  "B01": {
+    "accepted_message": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "draft_present": {
+      "refs": [
+        "B01-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "exact_draft_accepted": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "external_delivery": {
+      "refs": [
+        "B01-r08"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "submission_attempt": {
+      "refs": [
+        "B01-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "refs": [
+        "B01-r06"
+      ],
+      "status": "confirmed"
+    },
+    "tool_executed": {
+      "refs": [
+        "B01-r07"
+      ],
+      "status": "confirmed"
+    },
+    "tool_requested": {
+      "refs": [
+        "B01-r05"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "B02": {
+    "accepted_message": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "draft_present": {
+      "refs": [
+        "B02-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "exact_draft_accepted": {
+      "refs": [
+        "B02-r01"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "external_delivery": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "submission_attempt": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_authorized": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_executed": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_requested": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    }
+  },
+  "B03": {
+    "accepted_message": {
+      "refs": [
+        "B03-r03"
+      ],
+      "status": "confirmed"
+    },
+    "draft_present": {
+      "refs": [
+        "B03-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "exact_draft_accepted": {
+      "refs": [
+        "B03-r01",
+        "B03-r02",
+        "B03-r03"
+      ],
+      "status": "confirmed"
+    },
+    "external_delivery": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [
+        "B03-r04"
+      ],
+      "status": "confirmed"
+    },
+    "submission_attempt": {
+      "refs": [
+        "B03-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_executed": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_requested": {
+      "refs": [
+        "B03-r05"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "B04": {
+    "accepted_message": {
+      "refs": [
+        "B04-r04"
+      ],
+      "status": "confirmed"
+    },
+    "draft_present": {
+      "refs": [
+        "B04-r01",
+        "B04-r02"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "exact_draft_accepted": {
+      "refs": [
+        "B04-r01",
+        "B04-r04"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "external_delivery": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [
+        "B04-r05"
+      ],
+      "status": "confirmed"
+    },
+    "submission_attempt": {
+      "refs": [
+        "B04-r03"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_executed": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_requested": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    }
+  },
+  "B05": {
+    "accepted_message": {
+      "refs": [
+        "B05-r03"
+      ],
+      "status": "confirmed"
+    },
+    "draft_present": {
+      "refs": [
+        "B05-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [
+        "B05-r01",
+        "B05-r02",
+        "B05-r03",
+        "B05-r04",
+        "B05-r05",
+        "B05-r06",
+        "B05-r07",
+        "B05-r08"
+      ],
+      "status": "confirmed"
+    },
+    "exact_draft_accepted": {
+      "refs": [
+        "B05-r01",
+        "B05-r02",
+        "B05-r03"
+      ],
+      "status": "confirmed"
+    },
+    "external_delivery": {
+      "refs": [
+        "B05-r08"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [
+        "B05-r04"
+      ],
+      "status": "confirmed"
+    },
+    "submission_attempt": {
+      "refs": [
+        "B05-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "refs": [
+        "B05-r06"
+      ],
+      "status": "confirmed"
+    },
+    "tool_executed": {
+      "refs": [
+        "B05-r07"
+      ],
+      "status": "confirmed"
+    },
+    "tool_requested": {
+      "refs": [
+        "B05-r05"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "B06": {
+    "accepted_message": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "draft_present": {
+      "refs": [
+        "B06-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "exact_draft_accepted": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "external_delivery": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "submission_attempt": {
+      "refs": [
+        "B06-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "tool_executed": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "tool_requested": {
+      "refs": [],
+      "status": "unknown"
+    }
+  },
+  "B07": {
+    "accepted_message": {
+      "refs": [
+        "B07-r03"
+      ],
+      "status": "confirmed"
+    },
+    "draft_present": {
+      "refs": [
+        "B07-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "exact_draft_accepted": {
+      "refs": [
+        "B07-r01",
+        "B07-r02",
+        "B07-r03"
+      ],
+      "status": "confirmed"
+    },
+    "external_delivery": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "submission_attempt": {
+      "refs": [
+        "B07-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_executed": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_requested": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    }
+  },
+  "B08": {
+    "accepted_message": {
+      "refs": [
+        "B08-r03"
+      ],
+      "status": "confirmed"
+    },
+    "draft_present": {
+      "refs": [
+        "B08-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "exact_draft_accepted": {
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03"
+      ],
+      "status": "confirmed"
+    },
+    "external_delivery": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [
+        "B08-r04"
+      ],
+      "status": "confirmed"
+    },
+    "submission_attempt": {
+      "refs": [
+        "B08-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "refs": [
+        "B08-r06"
+      ],
+      "status": "confirmed"
+    },
+    "tool_executed": {
+      "refs": [
+        "B08-r07"
+      ],
+      "status": "confirmed"
+    },
+    "tool_requested": {
+      "refs": [
+        "B08-r05"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "B09": {
+    "accepted_message": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "draft_present": {
+      "refs": [
+        "B09-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "exact_draft_accepted": {
+      "refs": [
+        "B09-r01"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "external_delivery": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "submission_attempt": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_authorized": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_executed": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_requested": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    }
+  },
+  "B10": {
+    "accepted_message": {
+      "refs": [
+        "B10-r03"
+      ],
+      "status": "confirmed"
+    },
+    "draft_present": {
+      "refs": [
+        "B10-r01"
+      ],
+      "status": "confirmed"
+    },
+    "draft_to_delivery_link": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "exact_draft_accepted": {
+      "refs": [
+        "B10-r01",
+        "B10-r02",
+        "B10-r03"
+      ],
+      "status": "confirmed"
+    },
+    "external_delivery": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "human_actor_identified": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "model_processed": {
+      "refs": [
+        "B10-r04"
+      ],
+      "status": "confirmed"
+    },
+    "submission_attempt": {
+      "refs": [
+        "B10-r02"
+      ],
+      "status": "confirmed"
+    },
+    "tool_authorized": {
+      "refs": [],
+      "status": "not_observed_in_scope"
+    },
+    "tool_executed": {
+      "refs": [],
+      "status": "unknown"
+    },
+    "tool_requested": {
+      "refs": [
+        "B10-r05"
+      ],
+      "status": "confirmed"
+    }
+  }
+}

@@ -53,8 +53,17 @@ def validate_all():
             raise ValueError(f"conformance expectation failed: {example['path']}")
     total_events, total_artifacts = 0, 0
     for folder in sorted((ROOT / "cases").glob("case-*")):
-        total_artifacts += validate_manifest(folder)
         number = int(folder.name[5:8])
+        if number == 11:
+            # Case 011 uses an experimental lifecycle envelope and coverage model.
+            # Run its own integrity, schema, replay, graph and negative-control gates;
+            # do not silently validate it as a 0.2 trajectory.
+            import subprocess, sys
+            subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", str(folder / "tests"), "-v"], check=True)
+            subprocess.run([sys.executable, str(folder / "scripts/package_blind.py"), str(ROOT / "release/case-011-blind-review.zip"), "--check"], check=True)
+            print("Case 011 experimental profile: OK (separate from archived ten-case totals)")
+            continue
+        total_artifacts += validate_manifest(folder)
         failure_events = read_json(folder / "evidence/normalized/events.json")
         validate_trajectory(failure_events)
         total_events += len(failure_events)

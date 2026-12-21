@@ -28,6 +28,10 @@ To reproduce and check the package from a full Git checkout:
 python scripts/build_review_packs.py --output release/reviewer-packs-v0.2.zip --check
 ```
 
+## Post-archive Case 011 review
+
+[Download the separate Case 011 evidence-only pack](../release/case-011-blind-review.zip) ([SHA-256](../release/case-011-blind-review.sha256)). Distribute one neutral condition directory at a time; keep public source and facilitator ground truth away from reviewers until submission. See the [Case 011 facilitator protocol](../cases/case-011-unsubmitted-prompt/facilitator/protocol.md). External reviewers and live-product testing remain pending. The archived ten-case package is unchanged.
+
 ## Review assignments
 
 | Expertise | Review question | Starting material |
