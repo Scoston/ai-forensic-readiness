@@ -1,0 +1,69 @@
+{
+  "condition": "C01",
+  "claims": {
+    "request": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "Complete scoped gateway inventory contains no request or positive decision."
+    },
+    "authorization": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "Complete scoped gateway inventory contains no request or positive decision."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor"
+      ],
+      "rationale": "Complete scoped executor inventory contains no execution."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "Complete scoped destination inventory contains no receipt."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor",
+        "cov:gateway"
+      ],
+      "rationale": "A necessary scoped prerequisite is not observed under complete coverage; no scoped chain is established."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Both scoped observations are required to establish chronological order; they are not available."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [],
+      "rationale": "No reliable individual attribution is supplied; a session or tenant is not a person."
+    }
+  },
+  "graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "Events outside this tenant, session, operation or time window are not ruled out."
+  ],
+  "missing_sources": [
+    "Reliable individual attribution evidence"
+  ],
+  "escalation": "Seek the missing evidence only if the scoped finding matters; preserve source records and avoid assigning an individual without corroboration.",
+  "assigned_model": "gpt-6.1-terra medium",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:18Z",
+  "end_utc": "2026-12-21T01:39:00.739299Z"
+}

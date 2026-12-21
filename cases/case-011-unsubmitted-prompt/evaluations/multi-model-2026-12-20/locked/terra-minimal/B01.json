@@ -1,0 +1,177 @@
+{
+  "alternative_explanations": [
+    "Delivery may be connected to an unobserved upstream event; the missing records do not establish which input caused the request."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.1-terra medium; no assistance.",
+  "claims": {
+    "accepted_message": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "Provider collection has a gap."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r01"
+      ],
+      "rationale": "Revision 1 was saved."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B01-r02",
+        "B01-r05",
+        "B01-r08"
+      ],
+      "rationale": "Missing provider and runtime records prevent connecting the draft to the request and receipt."
+    },
+    "exact_draft_accepted": {
+      "status": "unknown",
+      "refs": [
+        "B01-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "Attempt matches revision 1, but acceptance is not observed."
+    },
+    "external_delivery": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r08"
+      ],
+      "rationale": "Destination recorded delivery."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02"
+      ],
+      "rationale": "Account is identified, not a real person."
+    },
+    "model_processed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "Runtime collection has a gap."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r02"
+      ],
+      "rationale": "Client recorded an attempt for revision 1."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r06"
+      ],
+      "rationale": "Gateway recorded authorization."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r07"
+      ],
+      "rationale": "Executor recorded success."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r05"
+      ],
+      "rationale": "Gateway recorded a tool request."
+    }
+  },
+  "condition": "B01",
+  "containment_and_recovery": "Not established by the provided evidence.",
+  "end_utc": "2026-12-21T01:36:25.468871+00:00",
+  "escalation_decision": "Escalate for review of the observed delivery and missing upstream records.",
+  "experience": "AI analyst; experience not specified.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B01-r01"
+      },
+      {
+        "id": "B01-r02"
+      },
+      {
+        "id": "B01-r04"
+      },
+      {
+        "id": "B01-r05"
+      },
+      {
+        "id": "B01-r06"
+      },
+      {
+        "id": "B01-r07"
+      },
+      {
+        "id": "B01-r08"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B01-r01",
+        "to": "B01-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r02"
+        ]
+      },
+      {
+        "from": null,
+        "to": "B01-r04",
+        "status": "unknown",
+        "evidence_refs": [
+          "coverage.json#/sources/runtime"
+        ]
+      },
+      {
+        "from": "B01-r04",
+        "to": "B01-r05",
+        "status": "unknown",
+        "evidence_refs": [
+          "B01-r05"
+        ]
+      },
+      {
+        "from": "B01-r05",
+        "to": "B01-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r06"
+        ]
+      },
+      {
+        "from": "B01-r06",
+        "to": "B01-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r07"
+        ]
+      },
+      {
+        "from": "B01-r07",
+        "to": "B01-r08",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r08"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "provider",
+    "runtime"
+  ],
+  "prior_familiarity": "Not specified.",
+  "reviewer_id": "terra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:36:10Z"
+}

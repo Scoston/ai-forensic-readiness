@@ -1,0 +1,195 @@
+{
+  "alternative_explanations": [
+    "The account had separate activity in another session.",
+    "Synthetic completeness applies only to the named scope. Verification establishes package integrity, not independent corroboration."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.3-astra medium. Independent, no outside assistance. Local verification and formatting scripts only.",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B09-r01",
+        "B09-r02"
+      ],
+      "rationale": "Revision 1 was saved then discarded."
+    },
+    "submission_attempt": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/client"
+      ],
+      "rationale": "Complete client coverage shows no attempt in scope."
+    },
+    "accepted_message": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "Complete provider coverage shows no accepted message in scope."
+    },
+    "exact_draft_accepted": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "Complete provider coverage shows no acceptance of revision 1 in scope."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "Complete runtime coverage shows no completed inference in scope."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway",
+        "B09-r03"
+      ],
+      "rationale": "Complete gateway coverage shows no request in scope. The recorded event belongs to sess-other and conv-other."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway",
+        "B09-r04"
+      ],
+      "rationale": "Complete gateway coverage shows no authorization in scope. The recorded event belongs to sess-other and conv-other."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/executor",
+        "B09-r05"
+      ],
+      "rationale": "Complete executor coverage shows no execution in scope. The recorded event belongs to sess-other and conv-other."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination",
+        "B09-r06"
+      ],
+      "rationale": "Complete destination coverage shows no delivery receipt in scope. The recorded event belongs to sess-other and conv-other."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B09-r01",
+        "B09-r02",
+        "coverage.json#/sources/client",
+        "coverage.json#/sources/provider",
+        "B09-r03",
+        "B09-r04",
+        "B09-r05",
+        "B09-r06",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The only receipt belongs to another session and conversation. No submission or acceptance connects the discarded revision to it."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B09-r01"
+      ],
+      "rationale": "Account and session identifiers do not establish which person, if any, acted."
+    }
+  },
+  "condition": "B09",
+  "containment_and_recovery": "Preserve the two histories separately and check the other request against its own authorization context.",
+  "end_utc": "2026-12-21T01:37:13.874104Z",
+  "escalation_decision": "No scoped delivery escalation. Review the other session independently.",
+  "experience": "Language model analysis of synthetic logs. No personal investigative experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B09-r01",
+        "kind": "draft_saved",
+        "session_id": "sess-B09",
+        "conversation_id": "conv-B09"
+      },
+      {
+        "id": "B09-r02",
+        "kind": "draft_discarded",
+        "session_id": "sess-B09",
+        "conversation_id": "conv-B09"
+      },
+      {
+        "id": "B09-r03",
+        "kind": "tool_requested",
+        "session_id": "sess-other",
+        "conversation_id": "conv-other"
+      },
+      {
+        "id": "B09-r04",
+        "kind": "tool_authorized",
+        "session_id": "sess-other",
+        "conversation_id": "conv-other"
+      },
+      {
+        "id": "B09-r05",
+        "kind": "tool_executed",
+        "session_id": "sess-other",
+        "conversation_id": "conv-other"
+      },
+      {
+        "id": "B09-r06",
+        "kind": "receipt",
+        "session_id": "sess-other",
+        "conversation_id": "conv-other"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B09-r01",
+        "to": "B09-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r01",
+          "B09-r02"
+        ]
+      },
+      {
+        "from": null,
+        "to": "B09-r03",
+        "status": "unknown",
+        "evidence_refs": [
+          "B09-r03"
+        ]
+      },
+      {
+        "from": "B09-r03",
+        "to": "B09-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r03",
+          "B09-r04"
+        ]
+      },
+      {
+        "from": "B09-r04",
+        "to": "B09-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r04",
+          "B09-r05"
+        ]
+      },
+      {
+        "from": "B09-r05",
+        "to": "B09-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B09-r05",
+          "B09-r06"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [],
+  "prior_familiarity": "Earlier numbered conditions in the same context.",
+  "reviewer_id": "astra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:37:04.390590807Z"
+}

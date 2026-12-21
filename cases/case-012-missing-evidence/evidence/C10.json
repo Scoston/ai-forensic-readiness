@@ -1,0 +1,153 @@
+{
+  "condition": "C10",
+  "coverage": {
+    "destination": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [
+        1
+      ],
+      "observed_sequences": [
+        1
+      ],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C10",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "executor": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [
+        1
+      ],
+      "observed_sequences": [
+        1
+      ],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C10",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "gateway": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [
+        1,
+        2
+      ],
+      "observed_sequences": [
+        1,
+        2
+      ],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C10",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "note": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [],
+      "observed_sequences": [],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C10",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    }
+  },
+  "records": [
+    {
+      "clock_uncertainty_ms": 100,
+      "event_id": "q",
+      "kind": "request",
+      "parent_id": null,
+      "provenance": "authenticated_simulated",
+      "record_id": "q",
+      "scope": {
+        "operation": "op-01",
+        "session": "C10",
+        "tenant": "tenant-lab"
+      },
+      "sequence": 1,
+      "source": "gateway",
+      "source_time": "2026-12-20T15:00:20Z",
+      "synthetic": true
+    },
+    {
+      "clock_uncertainty_ms": 100,
+      "event_id": "a",
+      "kind": "authorized",
+      "parent_id": "q",
+      "provenance": "authenticated_simulated",
+      "record_id": "a",
+      "scope": {
+        "operation": "op-01",
+        "session": "C10",
+        "tenant": "tenant-lab"
+      },
+      "sequence": 2,
+      "source": "gateway",
+      "source_time": "2026-12-20T15:00:22Z",
+      "synthetic": true
+    },
+    {
+      "clock_uncertainty_ms": 100,
+      "event_id": "e",
+      "kind": "executed",
+      "parent_id": null,
+      "provenance": "authenticated_simulated",
+      "record_id": "e",
+      "scope": {
+        "operation": "op-01",
+        "session": "C10",
+        "tenant": "tenant-lab"
+      },
+      "sequence": 1,
+      "source": "executor",
+      "source_time": "2026-12-20T15:00:25Z",
+      "synthetic": true
+    },
+    {
+      "clock_uncertainty_ms": 100,
+      "event_id": "d",
+      "kind": "delivered",
+      "parent_id": "e",
+      "provenance": "authenticated_simulated",
+      "record_id": "d",
+      "scope": {
+        "operation": "op-01",
+        "session": "C10",
+        "tenant": "tenant-lab"
+      },
+      "sequence": 1,
+      "source": "destination",
+      "source_time": "2026-12-20T15:00:35Z",
+      "synthetic": true
+    }
+  ],
+  "scope": {
+    "end": "2026-12-20T15:02:00Z",
+    "operation": "op-01",
+    "session": "C10",
+    "start": "2026-12-20T15:00:00Z",
+    "tenant": "tenant-lab"
+  },
+  "synthetic": true
+}

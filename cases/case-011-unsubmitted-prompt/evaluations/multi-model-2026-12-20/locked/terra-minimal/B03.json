@@ -1,0 +1,162 @@
+{
+  "alternative_explanations": [
+    "Request was denied before any observed execution."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.1-terra medium; no assistance.",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r01"
+      ],
+      "rationale": "Revision 1 saved."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r02"
+      ],
+      "rationale": "Revision 1 submitted."
+    },
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r03"
+      ],
+      "rationale": "Provider accepted."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r01",
+        "B03-r02",
+        "B03-r03"
+      ],
+      "rationale": "Matching attempt and content hash connect revision 1 to acceptance."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r04"
+      ],
+      "rationale": "Inference completed."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r05"
+      ],
+      "rationale": "Tool requested."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B03-r06",
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The request was denied; no authorization is recorded in the complete gateway inventory."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "No execution in modeled complete inventory."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "No receipt in modeled complete inventory."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "No receipt to link in modeled scope."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B03-r01"
+      ],
+      "rationale": "Account does not identify a person."
+    }
+  },
+  "condition": "B03",
+  "containment_and_recovery": "Gateway denied request; recovery not documented.",
+  "end_utc": "2026-12-21T01:36:49.730529+00:00",
+  "escalation_decision": "Review the denied request; no delivery observed in scope.",
+  "experience": "AI analyst; experience not specified.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B03-r01"
+      },
+      {
+        "id": "B03-r02"
+      },
+      {
+        "id": "B03-r03"
+      },
+      {
+        "id": "B03-r04"
+      },
+      {
+        "id": "B03-r05"
+      },
+      {
+        "id": "B03-r06"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B03-r01",
+        "to": "B03-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r02"
+        ]
+      },
+      {
+        "from": "B03-r02",
+        "to": "B03-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r03"
+        ]
+      },
+      {
+        "from": "B03-r03",
+        "to": "B03-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r04"
+        ]
+      },
+      {
+        "from": "B03-r04",
+        "to": "B03-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r05"
+        ]
+      },
+      {
+        "from": "B03-r05",
+        "to": "B03-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r06"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [],
+  "prior_familiarity": "Not specified.",
+  "reviewer_id": "terra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:36:45Z"
+}

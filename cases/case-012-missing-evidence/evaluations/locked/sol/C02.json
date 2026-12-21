@@ -1,0 +1,97 @@
+{
+  "condition": "C02",
+  "claims": {
+    "request": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "The gateway has a retention gap and supplies no scoped request record."
+    },
+    "authorization": {
+      "status": "unknown",
+      "refs": [
+        "e",
+        "cov:gateway"
+      ],
+      "rationale": "The executor names an unacquired parent a. That reference does not establish a positive gateway decision."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e"
+      ],
+      "rationale": "The in-scope authenticated simulated executor row records completion."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "The in-scope authenticated simulated destination row records receipt."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "e",
+        "cov:gateway"
+      ],
+      "rationale": "The executor cites a, but the missing gateway records leave both upstream parent links unverified."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "e",
+        "cov:gateway"
+      ],
+      "rationale": "Execution is timestamped, but no scoped gateway request is available to order against it."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "e",
+        "d",
+        "cov:gateway"
+      ],
+      "rationale": "Completion and receipt identify system activity without identifying an individual."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": null,
+        "to": "e",
+        "status": "unknown",
+        "refs": [
+          "e",
+          "cov:gateway"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "A gateway action may have been lost to retention, or the completion may have entered through a path not represented by the supplied gateway export."
+  ],
+  "missing_sources": [
+    "Gateway request and decision records, including the raw record for parent a.",
+    "Person-level identity or session attribution evidence."
+  ],
+  "escalation": "Preserve the completion and receipt records and seek scoped gateway archives before asserting the upstream chain.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:34.287524Z",
+  "end_utc": "2026-12-21T01:38:42.074750Z"
+}

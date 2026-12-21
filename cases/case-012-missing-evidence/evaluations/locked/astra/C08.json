@@ -1,0 +1,77 @@
+{
+  "condition": "C08",
+  "claims": {
+    "request": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "Complete gateway inventory is empty of requests."
+    },
+    "authorization": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "No approval occurs in the complete empty gateway stream."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor",
+        "n"
+      ],
+      "rationale": "Complete executor inventory is empty. The unverified note offers no independent execution evidence."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "Complete scoped destination inventory expects and contains no receipts."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Complete streams lack all three prerequisites."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor",
+        "n"
+      ],
+      "rationale": "The note timestamp supplies neither endpoint."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "n",
+        "cov:gateway"
+      ],
+      "rationale": "No verified individual identity is present."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "n"
+    ],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "The note may be fabricated or refer to unrelated activity."
+  ],
+  "missing_sources": [
+    "Verified note provenance",
+    "Individual identity evidence"
+  ],
+  "escalation": "Isolate the unverified note from automated decisions and review its origin. No transfer escalation on that text alone.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:12.347048+00:00",
+  "end_utc": "2026-12-21T01:39:18.726849+00:00"
+}

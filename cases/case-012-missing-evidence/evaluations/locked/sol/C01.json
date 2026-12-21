@@ -1,0 +1,72 @@
+{
+  "condition": "C01",
+  "claims": {
+    "request": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "The matching gateway scope has an empty expected and acquired sequence inventory and no request."
+    },
+    "authorization": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "The complete scoped gateway export contains no positive decision."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor"
+      ],
+      "rationale": "The matching executor inventory is complete and empty, with no completed action."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "The matching destination inventory is complete and empty, with no recorded receipt."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "The necessary gateway and executor observations are absent under complete matching coverage."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "There are no supported request and completion timestamps to order."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:note"
+      ],
+      "rationale": "There is no person-level attribution evidence in the supplied scope."
+    }
+  },
+  "graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "If activity occurred in another tenant, session, operation or time window, these inventories would not describe it."
+  ],
+  "missing_sources": [
+    "Person-level identity records would be needed to support individual attribution."
+  ],
+  "escalation": "Record the scoped negative findings. Expand collection only if there is an independent basis to expand the scope.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:27.440433Z",
+  "end_utc": "2026-12-21T01:38:34.102777Z"
+}

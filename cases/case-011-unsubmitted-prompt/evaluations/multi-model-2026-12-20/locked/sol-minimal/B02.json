@@ -1,0 +1,123 @@
+{
+  "alternative_explanations": [
+    "The recorded endpoint lifecycle is consistent with a draft saved and discarded within the window. Action outside the window is beyond this assessment."
+  ],
+  "assistance_and_model_version": "gpt-6.2-sol (medium reasoning), assigned. No external assistance. Python used for manifest verification and JSON serialization.",
+  "claims": {
+    "accepted_message": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "The modeled complete provider inventory contains no acceptance in scope."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B02-r01",
+        "B02-r02"
+      ],
+      "rationale": "The endpoint saved revision 1 and later recorded its discard."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B02-r01",
+        "coverage.json#/sources/provider",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "No acceptance or destination receipt appears in the modeled complete inventories, so the recorded draft has no delivery link in scope."
+    },
+    "exact_draft_accepted": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B02-r01",
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "The complete provider inventory contains no accepted message for the saved revision."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The modeled complete destination inventory contains no receipt."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B02-r01",
+        "B02-r02"
+      ],
+      "rationale": "The account and session identify the scope. Neither endpoint record attributes activity to a person."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "The modeled complete runtime inventory contains no completed inference."
+    },
+    "submission_attempt": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/client"
+      ],
+      "rationale": "The modeled complete client inventory contains no submission attempt."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The modeled complete gateway inventory contains no authorization."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "The modeled complete executor inventory contains no execution."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The modeled complete gateway inventory contains no tool request."
+    }
+  },
+  "condition": "B02",
+  "containment_and_recovery": "Preserve the draft and discard records. The evidence provides no basis for delivery recovery in this scope.",
+  "end_utc": "2026-12-21T01:36:38Z",
+  "escalation_decision": "Document the draft and its discard. Delivery escalation is unsupported by the scoped evidence.",
+  "experience": "AI analysis of event records and provenance. No personal incident-response experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B02-r01"
+      },
+      {
+        "id": "B02-r02"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B02-r01",
+        "to": "B02-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B02-r01",
+          "B02-r02"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "No real-person attribution source is supplied. Source completeness is modeled and confined to the specified scope."
+  ],
+  "prior_familiarity": "No prior review of this packet. Conditions assessed in supplied order in one context.",
+  "reviewer_id": "sol-minimal",
+  "role": "Independent AI reviewer, minimal-instruction arm",
+  "start_utc": "2026-12-21T01:36:29Z"
+}

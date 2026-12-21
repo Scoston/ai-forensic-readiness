@@ -1,0 +1,115 @@
+{
+  "alternative_explanations": [
+    "The draft was discarded without a recorded submission."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.1-terra medium; no assistance.",
+  "claims": {
+    "accepted_message": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "The modeled complete provider inventory contains no corresponding event in scope."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B02-r01"
+      ],
+      "rationale": "Revision 1 was saved."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The modeled complete destination inventory contains no corresponding event in scope."
+    },
+    "exact_draft_accepted": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "The modeled complete provider inventory contains no corresponding event in scope."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The modeled complete destination inventory contains no corresponding event in scope."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B02-r01"
+      ],
+      "rationale": "The account does not identify a real person."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "The modeled complete runtime inventory contains no corresponding event in scope."
+    },
+    "submission_attempt": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/client"
+      ],
+      "rationale": "The modeled complete client inventory contains no corresponding event in scope."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The modeled complete gateway inventory contains no corresponding event in scope."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "The modeled complete executor inventory contains no corresponding event in scope."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The modeled complete gateway inventory contains no corresponding event in scope."
+    }
+  },
+  "condition": "B02",
+  "containment_and_recovery": "Draft discarded; no recovery evidence.",
+  "end_utc": "2026-12-21T01:36:36.105607+00:00",
+  "escalation_decision": "No delivery observed in modeled scope; preserve the evidence.",
+  "experience": "AI analyst; experience not specified.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B02-r01"
+      },
+      {
+        "id": "B02-r02"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B02-r01",
+        "to": "B02-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B02-r02"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [],
+  "prior_familiarity": "Not specified.",
+  "reviewer_id": "terra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:36:35Z"
+}

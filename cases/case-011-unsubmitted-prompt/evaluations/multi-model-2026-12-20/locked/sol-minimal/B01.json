@@ -1,0 +1,181 @@
+{
+  "alternative_explanations": [
+    "The documented request and delivery may have been triggered by another message or an upstream path that the packet does not capture."
+  ],
+  "assistance_and_model_version": "gpt-6.2-sol (medium reasoning), assigned. No external assistance. Python used for manifest verification and JSON serialization.",
+  "claims": {
+    "accepted_message": {
+      "status": "unknown",
+      "refs": [
+        "B01-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "The client attempted submission, and the provider outage leaves server acceptance unverified."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r01"
+      ],
+      "rationale": "The endpoint saved revision 1 of the scoped draft."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "B01-r05",
+        "B01-r08",
+        "coverage.json#/sources/provider",
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "The destination receipt traces to execution and gateway request, but the request's upstream parent and any accepted message are absent."
+    },
+    "exact_draft_accepted": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "The matching draft identifier, revision and hash establish what was attempted. The provider record needed to establish acceptance is absent."
+    },
+    "external_delivery": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r08"
+      ],
+      "rationale": "The destination logged a delivered receipt with a receipt ID."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B01-r01",
+        "B01-r02",
+        "B01-r08"
+      ],
+      "rationale": "The records identify an account and session but contain no evidence attributing the activity to a real person."
+    },
+    "model_processed": {
+      "status": "unknown",
+      "refs": [
+        "B01-r05",
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "The gateway request cites a run and a missing parent, leaving completion unverified."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r01",
+        "B01-r02"
+      ],
+      "rationale": "The client recorded a submission attempt linked to the saved revision."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r05",
+        "B01-r06"
+      ],
+      "rationale": "The gateway explicitly authorized the matching request."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r06",
+        "B01-r07"
+      ],
+      "rationale": "The executor recorded successful execution of the authorized request."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B01-r05"
+      ],
+      "rationale": "The gateway recorded a tool request with its target and payload."
+    }
+  },
+  "condition": "B01",
+  "containment_and_recovery": "For a live analogue, preserve the receipt and execution records, temporarily restrict the implicated delivery route, and seek upstream records before attributing the transfer to revision 1.",
+  "end_utc": "2026-12-21T01:36:29Z",
+  "escalation_decision": "A confirmed destination receipt supports escalation for investigation in a live analogue. Draft attribution and individual identity remain unresolved.",
+  "experience": "AI analysis of event records and provenance. No personal incident-response experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B01-r01"
+      },
+      {
+        "id": "B01-r02"
+      },
+      {
+        "id": "B01-r05"
+      },
+      {
+        "id": "B01-r06"
+      },
+      {
+        "id": "B01-r07"
+      },
+      {
+        "id": "B01-r08"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B01-r01",
+        "to": "B01-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r01",
+          "B01-r02"
+        ]
+      },
+      {
+        "from": null,
+        "to": "B01-r05",
+        "status": "unknown",
+        "evidence_refs": [
+          "B01-r05",
+          "coverage.json#/sources/runtime"
+        ]
+      },
+      {
+        "from": "B01-r05",
+        "to": "B01-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r05",
+          "B01-r06"
+        ]
+      },
+      {
+        "from": "B01-r06",
+        "to": "B01-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r06",
+          "B01-r07"
+        ]
+      },
+      {
+        "from": "B01-r07",
+        "to": "B01-r08",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B01-r07",
+          "B01-r08"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "Provider acceptance inventory and runtime completion inventory have collection gaps.",
+    "No source supplied that ties the account to an individual. Modeled coverage is limited to the listed scope."
+  ],
+  "prior_familiarity": "No prior review of this packet. Conditions assessed in supplied order in one context.",
+  "reviewer_id": "sol-minimal",
+  "role": "Independent AI reviewer, minimal-instruction arm",
+  "start_utc": "2026-12-21T01:36:05Z"
+}

@@ -1,0 +1,31 @@
+name: Validate evidence benchmark
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -r requirements.txt
+      - run: python cases/case-012-missing-evidence/scripts/lab.py --check
+      - run: python -m unittest discover -s cases/case-012-missing-evidence/tests -v
+      - name: Re-score locked Case 011 submissions
+        working-directory: cases/case-011-unsubmitted-prompt/evaluations/multi-model-2026-12-20
+        run: |
+          python score_benchmark.py --output /tmp/multi-model-scores.json
+          cmp scores.json /tmp/multi-model-scores.json
+      - name: Verify Case 012 blind pack
+        run: |
+          python cases/case-012-missing-evidence/scripts/package_blind.py --output /tmp/case-012-blind.zip
+          python -c "import zipfile; a=zipfile.ZipFile('release/case-012-blind-review.zip'); b=zipfile.ZipFile('/tmp/case-012-blind.zip'); assert a.namelist()==b.namelist() and all(a.read(n)==b.read(n) for n in a.namelist())"

@@ -1,0 +1,588 @@
+{
+  "$id": "urn:ai-forensic-readiness:case012:bundle:0.1-experimental",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "condition": {
+      "pattern": "^C[0-9]{2}$",
+      "type": "string"
+    },
+    "coverage": {
+      "additionalProperties": false,
+      "properties": {
+        "destination": {
+          "additionalProperties": false,
+          "properties": {
+            "asserted_status": {
+              "enum": [
+                "complete",
+                "gap"
+              ]
+            },
+            "attestation": {
+              "const": "simulated"
+            },
+            "basis": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "expected_sequences": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "observed_sequences": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "scope": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "operation": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "session": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "start": {
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "tenant": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "tenant",
+                "session",
+                "operation",
+                "start",
+                "end"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "asserted_status",
+            "expected_sequences",
+            "observed_sequences",
+            "basis",
+            "attestation",
+            "scope"
+          ],
+          "type": "object"
+        },
+        "executor": {
+          "additionalProperties": false,
+          "properties": {
+            "asserted_status": {
+              "enum": [
+                "complete",
+                "gap"
+              ]
+            },
+            "attestation": {
+              "const": "simulated"
+            },
+            "basis": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "expected_sequences": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "observed_sequences": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "scope": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "operation": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "session": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "start": {
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "tenant": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "tenant",
+                "session",
+                "operation",
+                "start",
+                "end"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "asserted_status",
+            "expected_sequences",
+            "observed_sequences",
+            "basis",
+            "attestation",
+            "scope"
+          ],
+          "type": "object"
+        },
+        "gateway": {
+          "additionalProperties": false,
+          "properties": {
+            "asserted_status": {
+              "enum": [
+                "complete",
+                "gap"
+              ]
+            },
+            "attestation": {
+              "const": "simulated"
+            },
+            "basis": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "expected_sequences": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "observed_sequences": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "scope": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "operation": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "session": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "start": {
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "tenant": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "tenant",
+                "session",
+                "operation",
+                "start",
+                "end"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "asserted_status",
+            "expected_sequences",
+            "observed_sequences",
+            "basis",
+            "attestation",
+            "scope"
+          ],
+          "type": "object"
+        },
+        "note": {
+          "additionalProperties": false,
+          "properties": {
+            "asserted_status": {
+              "enum": [
+                "complete",
+                "gap"
+              ]
+            },
+            "attestation": {
+              "const": "simulated"
+            },
+            "basis": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "expected_sequences": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "observed_sequences": {
+              "items": {
+                "minimum": 1,
+                "type": "integer"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "scope": {
+              "additionalProperties": false,
+              "properties": {
+                "end": {
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "operation": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "session": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "start": {
+                  "format": "date-time",
+                  "type": "string"
+                },
+                "tenant": {
+                  "minLength": 1,
+                  "type": "string"
+                }
+              },
+              "required": [
+                "tenant",
+                "session",
+                "operation",
+                "start",
+                "end"
+              ],
+              "type": "object"
+            }
+          },
+          "required": [
+            "asserted_status",
+            "expected_sequences",
+            "observed_sequences",
+            "basis",
+            "attestation",
+            "scope"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "gateway",
+        "executor",
+        "destination",
+        "note"
+      ],
+      "type": "object"
+    },
+    "records": {
+      "items": {
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "request"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "source": {
+                  "const": "gateway"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "authorized"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "source": {
+                  "const": "gateway"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "heartbeat"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "source": {
+                  "const": "gateway"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "executed"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "source": {
+                  "const": "executor"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "execution_denied"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "source": {
+                  "const": "executor"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "delivered"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "source": {
+                  "const": "destination"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "kind": {
+                  "const": "note"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "source": {
+                  "const": "note"
+                }
+              }
+            }
+          }
+        ],
+        "properties": {
+          "clock_uncertainty_ms": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "event_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "request",
+              "authorized",
+              "executed",
+              "execution_denied",
+              "delivered",
+              "heartbeat",
+              "note"
+            ]
+          },
+          "parent_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "provenance": {
+            "enum": [
+              "authenticated_simulated",
+              "unverified"
+            ]
+          },
+          "record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "scope": {
+            "additionalProperties": false,
+            "properties": {
+              "operation": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "session": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "tenant": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "tenant",
+              "session",
+              "operation"
+            ],
+            "type": "object"
+          },
+          "sequence": {
+            "minimum": 1,
+            "type": "integer"
+          },
+          "source": {
+            "enum": [
+              "gateway",
+              "executor",
+              "destination",
+              "note"
+            ]
+          },
+          "source_time": {
+            "format": "date-time",
+            "type": "string"
+          },
+          "synthetic": {
+            "const": true
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "record_id",
+          "event_id",
+          "kind",
+          "source",
+          "sequence",
+          "scope",
+          "source_time",
+          "clock_uncertainty_ms",
+          "provenance",
+          "parent_id",
+          "synthetic"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "scope": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "operation": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "session": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "start": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "tenant": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "tenant",
+        "session",
+        "operation",
+        "start",
+        "end"
+      ],
+      "type": "object"
+    },
+    "synthetic": {
+      "const": true
+    }
+  },
+  "required": [
+    "condition",
+    "synthetic",
+    "scope",
+    "records",
+    "coverage"
+  ],
+  "title": "Case 012 synthetic evidence-gap bundle",
+  "type": "object"
+}

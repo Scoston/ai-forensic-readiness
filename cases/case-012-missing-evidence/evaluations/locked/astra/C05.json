@@ -1,0 +1,109 @@
+{
+  "condition": "C05",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "Gateway request matches the tenant, session, operation and window."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a",
+        "q"
+      ],
+      "rationale": "Gateway issued a positive decision naming request q."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e"
+      ],
+      "rationale": "In-scope executor event records completion."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "Destination independently records receipt referencing e."
+    },
+    "request_execution_link": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "a",
+        "e"
+      ],
+      "rationale": "Authorization names q and the completed action names a, establishing both parent links."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "e"
+      ],
+      "rationale": "The request spans seconds 13\u201327 and execution 18\u201332 of 15:00 UTC. Their overlap precludes definite order."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Session and tenant identifiers do not establish who acted."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "e"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "The nominal order may hold.",
+    "Clock offsets could reverse the measured order within bounds."
+  ],
+  "missing_sources": [
+    "Clock calibration or independent fine-grained timing",
+    "Individual identity evidence"
+  ],
+  "escalation": "Seek tighter clock bounds if chronology matters. The parent references already document linkage.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:50.241775+00:00",
+  "end_utc": "2026-12-21T01:38:58.347875+00:00"
+}

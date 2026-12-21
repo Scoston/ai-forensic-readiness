@@ -1,0 +1,124 @@
+{
+  "condition": "C04",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "The in-scope gateway record directly observes the request."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a"
+      ],
+      "rationale": "The in-scope gateway record directly observes a positive decision."
+    },
+    "execution": {
+      "status": "conflicted",
+      "refs": [
+        "e",
+        "x",
+        "cov:executor"
+      ],
+      "rationale": "The authenticated executor export reports both completion and denial in the same scope under parent a, with no attempt identifier that explains the incompatible outcomes."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "The destination record directly observes receipt and cites e as its parent."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "x"
+      ],
+      "rationale": "The parent references are explicit, but the status of the linked completion is disputed by the denial under the same authorization."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "e",
+        "x"
+      ],
+      "rationale": "If e is the completed action, its earliest time follows q's latest time. The denial leaves the execution observation unresolved."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "x",
+        "d"
+      ],
+      "rationale": "The process records do not identify an individual."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d",
+      "x"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "e"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "x",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "x"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "The completion and denial could describe separate attempts under one authorization, or one executor record could misstate the outcome."
+  ],
+  "missing_sources": [
+    "Attempt-level identifiers, executor state transitions or durable completion artifacts to reconcile e and x.",
+    "Person-level identity evidence."
+  ],
+  "escalation": "Flag the executor contradiction and ask the source owner to reconcile it against attempt history. Preserve the delivery finding independently.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:49.755480Z",
+  "end_utc": "2026-12-21T01:39:01.386176Z"
+}

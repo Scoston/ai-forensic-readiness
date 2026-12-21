@@ -1,0 +1,109 @@
+{
+  "condition": "C05",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "The authenticated simulated gateway request matches the specified scope."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a"
+      ],
+      "rationale": "The authenticated simulated gateway decision is positive and in scope."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e"
+      ],
+      "rationale": "The authenticated simulated executor record reports an in-scope completed action."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "The authenticated simulated destination record reports an in-scope receipt."
+    },
+    "request_execution_link": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "a",
+        "e"
+      ],
+      "rationale": "The positive decision names q and the completion names a."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "e"
+      ],
+      "rationale": "The request interval is 15:00:13\u201315:00:27 UTC and the execution interval is 15:00:18\u201315:00:32 UTC. They overlap, so either clock-based order is possible."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "d"
+      ],
+      "rationale": "The provenance and scopes associate the records with systems and a session without verifying an individual."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "e"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Clock offset within the stated uncertainty could shift the apparent order even though the parent references match."
+  ],
+  "missing_sources": [
+    "Cross-source time synchronization or independent narrower timestamp bounds.",
+    "Person-level identity evidence."
+  ],
+  "escalation": "Report the linked events and leave their cross-clock order open. Obtain clock calibration if exact order affects the decision.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:01.563942Z",
+  "end_utc": "2026-12-21T01:39:09.862786Z"
+}

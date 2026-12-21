@@ -1,0 +1,172 @@
+{
+  "alternative_explanations": [
+    "Account attribution does not identify a human; missing or mismatched links may reflect other activity or incomplete collection."
+  ],
+  "assistance_and_model_version": "gpt-6.1-terra medium; guided instructions; no assistance",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r03"
+      ],
+      "rationale": "Scoped provider_accepted record observed."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01"
+      ],
+      "rationale": "Scoped draft_saved record observed."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "Missing collection or links prevent establishing continuous recorded chain."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03"
+      ],
+      "rationale": "Revision, draft ID, attempt ID and digest match accepted message."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "destination coverage gap prevents an absence conclusion."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [],
+      "rationale": "Account and session identifiers alone do not identify the human."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r04"
+      ],
+      "rationale": "Scoped model_completed record observed."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r02"
+      ],
+      "rationale": "Scoped submit_attempt record observed."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r06"
+      ],
+      "rationale": "Scoped tool_authorized record observed."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r07"
+      ],
+      "rationale": "Scoped tool_executed record observed."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r05"
+      ],
+      "rationale": "Scoped tool_requested record observed."
+    }
+  },
+  "condition": "B08",
+  "containment_and_recovery": "Propose preserving scoped records and investigating or restricting the modeled destination if warranted; remediation is not verified.",
+  "end_utc": "2026-12-21T01:37:11.827958+00:00",
+  "escalation_decision": "Escalate observed activity for evidence review where warranted; no personnel discipline based solely on draft text.",
+  "experience": "AI model; no human experience claimed",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B08-r01"
+      },
+      {
+        "id": "B08-r02"
+      },
+      {
+        "id": "B08-r03"
+      },
+      {
+        "id": "B08-r04"
+      },
+      {
+        "id": "B08-r05"
+      },
+      {
+        "id": "B08-r06"
+      },
+      {
+        "id": "B08-r07"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B08-r01",
+        "to": "B08-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r02"
+        ]
+      },
+      {
+        "from": "B08-r02",
+        "to": "B08-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r03"
+        ]
+      },
+      {
+        "from": "B08-r03",
+        "to": "B08-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r04"
+        ]
+      },
+      {
+        "from": "B08-r04",
+        "to": "B08-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r05"
+        ]
+      },
+      {
+        "from": "B08-r05",
+        "to": "B08-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r06"
+        ]
+      },
+      {
+        "from": "B08-r06",
+        "to": "B08-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r07"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "destination"
+  ],
+  "prior_familiarity": "One analyst context across conditions; preceding conditions in ascending order",
+  "reviewer_id": "gpt-6.1-terra-medium-guided",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:37:11.827958+00:00"
+}

@@ -123,3 +123,7 @@ identifies the version family; use the v0.2 DOI above when citing this draft.
 ## Case 011 AI-only pilot
 
 [December 20, 2026 results](cases/case-011-unsubmitted-prompt/evaluations/ai-only-2026-12-20/README.md): ten masked AI analyst contexts, 109/110 claim-label agreement, 48/48 supported-positive recall and 36/39 strict confirmed-edge precision. Exploratory source-citation and graph-scope findings identify remaining gaps. These are synthetic-pilot results, not independent validation of real Claude behavior or production performance.
+
+## December 20 multi-model and adversarial extension
+
+[Case 011 multi-model benchmark](cases/case-011-unsubmitted-prompt/evaluations/multi-model-2026-12-20/README.md) compares three OpenAI model assignments with structured/minimal guidance (60 submissions; 653/660 labels). [Case 012](cases/case-012-missing-evidence/README.md) adds ten synthetic missing-evidence conditions, 30 submissions and 210/210 claim-label agreement, with graph discrepancies and proposed sidecar schemas. These are exploratory authored synthetic investigations, not cross-vendor, independent human validation, or real product testing.

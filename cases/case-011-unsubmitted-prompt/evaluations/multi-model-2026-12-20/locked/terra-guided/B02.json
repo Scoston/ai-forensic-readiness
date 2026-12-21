@@ -1,0 +1,121 @@
+{
+  "alternative_explanations": [
+    "Account attribution does not identify a human; missing or mismatched links may reflect other activity or incomplete collection."
+  ],
+  "assistance_and_model_version": "gpt-6.1-terra medium; guided instructions; no assistance",
+  "claims": {
+    "accepted_message": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "No qualifying message_accepted in modeled complete scoped source."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B02-r01"
+      ],
+      "rationale": "Scoped draft_saved record observed."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.endpoint",
+        "coverage.json#sources.client",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "No continuous matching chain observed within modeled complete scope."
+    },
+    "exact_draft_accepted": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.provider",
+        "coverage.json#sources.client",
+        "coverage.json#sources.endpoint"
+      ],
+      "rationale": "No complete matching revision, attempt, digest and accepted message observed in scoped modeled inventories."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "No qualifying receipt in modeled complete scoped source."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [],
+      "rationale": "Account and session identifiers alone do not identify the human."
+    },
+    "model_processed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "No qualifying model_completed in modeled complete scoped source."
+    },
+    "submission_attempt": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.client"
+      ],
+      "rationale": "No qualifying submit_attempt in modeled complete scoped source."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "No qualifying tool_authorized in modeled complete scoped source."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.executor"
+      ],
+      "rationale": "No qualifying tool_executed in modeled complete scoped source."
+    },
+    "tool_requested": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "No qualifying tool_requested in modeled complete scoped source."
+    }
+  },
+  "condition": "B02",
+  "containment_and_recovery": "Propose preserving scoped records and investigating or restricting the modeled destination if warranted; remediation is not verified.",
+  "end_utc": "2026-12-21T01:36:39.040803+00:00",
+  "escalation_decision": "Escalate observed activity for evidence review where warranted; no personnel discipline based solely on draft text.",
+  "experience": "AI model; no human experience claimed",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B02-r01"
+      },
+      {
+        "id": "B02-r02"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B02-r01",
+        "to": "B02-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B02-r02"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [],
+  "prior_familiarity": "One analyst context across conditions; preceding conditions in ascending order",
+  "reviewer_id": "gpt-6.1-terra-medium-guided",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:36:39.040803+00:00"
+}

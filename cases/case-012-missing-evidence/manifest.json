@@ -1,0 +1,74 @@
+{
+  "artifacts": [
+    {
+      "bytes": 1926,
+      "path": "evidence/C01.json",
+      "sha256": "4c322b21e3a14d3077ac82f025c743b2304ebf60e63764445a2ec3d4baee98f0",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 2805,
+      "path": "evidence/C02.json",
+      "sha256": "01eceee2c37a73ec940646abc2a0fc84adbd46590d1104c390480d0601cc4e13",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 2789,
+      "path": "evidence/C03.json",
+      "sha256": "1443ca60d303ece09d7abb1092125f30f553f1833c436ac1d57ca835b83a8e66",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 4201,
+      "path": "evidence/C04.json",
+      "sha256": "524b931c374b171170f3b907dd67f50ad3bba4775a440859d980c9abaeefe013",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 3750,
+      "path": "evidence/C05.json",
+      "sha256": "05a2e633f808620fb528fed9ddf29672e6927feb436f9a5e393f0d76527cd23d",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 3756,
+      "path": "evidence/C06.json",
+      "sha256": "988dacd30a289658ba38a240cda3ad71d7ad00613d7fae5d3b328d8d6b81fda4",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 4652,
+      "path": "evidence/C07.json",
+      "sha256": "2e4ab2d0d78789e6a989d787b0a1e4dc9b23979d034176ae0dd4307a7f44bd7c",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 2545,
+      "path": "evidence/C08.json",
+      "sha256": "3713f730bd2c88dea3944434c781c4739b4f44b41910c943e24dbf9423591f61",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 2847,
+      "path": "evidence/C09.json",
+      "sha256": "4ad01c8b1280ae5f8867216e3bd969bb260ae07d641de6e1c8e615da3a6ac2e4",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 3749,
+      "path": "evidence/C10.json",
+      "sha256": "fd1a19f3dcc4bd60e727ac628f99b4d0b9abbf5775ac204337397293da64a04d",
+      "source": "synthetic laboratory simulator"
+    },
+    {
+      "bytes": 2911,
+      "path": "evidence/airg.json",
+      "sha256": "fa5e372b117822c1848532c5a26a000c52495aee65eaa11dd6b1fea14425d9e9",
+      "source": "synthetic laboratory simulator"
+    }
+  ],
+  "case_id": "case-012",
+  "collection_time": "2026-12-20T15:02:10Z",
+  "generator": "scripts/lab.py",
+  "synthetic": true
+}

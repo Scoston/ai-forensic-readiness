@@ -1,0 +1,80 @@
+{
+  "condition": "C09",
+  "claims": {
+    "request": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "h1",
+        "h3"
+      ],
+      "rationale": "Gateway sequence 2 is missing despite the completeness label. The acquired heartbeats establish no request."
+    },
+    "authorization": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "h1",
+        "h3"
+      ],
+      "rationale": "Neither heartbeat records approval and missing sequence 2 could contain a decision."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor"
+      ],
+      "rationale": "Executor inventory is complete with zero expected and acquired records."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "Complete scoped destination inventory expects and contains no receipts."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor",
+        "cov:gateway"
+      ],
+      "rationale": "Execution is scoped-negative, precluding a complete chain despite the gateway gap."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Neither endpoint is observed for a timing comparison."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Session and tenant identifiers do not establish who acted."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "h1",
+      "h3"
+    ],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "Sequence 2 may be another heartbeat or a substantive gateway event."
+  ],
+  "missing_sources": [
+    "Gateway sequence 2 and collector accounting",
+    "Individual identity evidence"
+  ],
+  "escalation": "Request the missing gateway row and correct the inventory discrepancy before making gateway absence claims.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:18.907853+00:00",
+  "end_utc": "2026-12-21T01:39:24.973970+00:00"
+}

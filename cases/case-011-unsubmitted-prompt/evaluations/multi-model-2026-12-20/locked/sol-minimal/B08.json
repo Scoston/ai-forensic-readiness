@@ -1,0 +1,198 @@
+{
+  "alternative_explanations": [
+    "The destination may have received the payload during the collection outage. Executor success may also precede a later destination failure or delay."
+  ],
+  "assistance_and_model_version": "gpt-6.2-sol (medium reasoning), assigned. No external assistance. Python used for manifest verification and JSON serialization.",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r02",
+        "B08-r03"
+      ],
+      "rationale": "The provider accepted the attempt and assigned a message ID."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01"
+      ],
+      "rationale": "The endpoint saved revision 1."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03",
+        "B08-r04",
+        "B08-r05",
+        "B08-r06",
+        "B08-r07",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The recorded chain links revision 1 to successful tool execution. The destination outage leaves the last stage unverified."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03"
+      ],
+      "rationale": "The parent chain, attempt ID and matching content hash tie acceptance to revision 1."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "B08-r07",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The executor reported success, but destination coverage has a gap, so a receipt cannot be verified."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03",
+        "B08-r07"
+      ],
+      "rationale": "The records give an account and session without identifying the person behind them."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r03",
+        "B08-r04"
+      ],
+      "rationale": "The runtime recorded completed inference for the accepted message."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01",
+        "B08-r02"
+      ],
+      "rationale": "The client recorded a submission attempt for revision 1."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r05",
+        "B08-r06"
+      ],
+      "rationale": "The gateway recorded authorization of the matching request."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r06",
+        "B08-r07"
+      ],
+      "rationale": "The executor recorded successful execution of the authorized request."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r04",
+        "B08-r05"
+      ],
+      "rationale": "The gateway recorded the request with a link to the completed run."
+    }
+  },
+  "condition": "B08",
+  "containment_and_recovery": "In a live analogue, preserve the verified chain and restrict the implicated route as needed. Seek destination confirmation using request ID, payload hash and target before recovery actions.",
+  "end_utc": "2026-12-21T01:37:40Z",
+  "escalation_decision": "Escalate a live analogue as confirmed outbound execution with destination delivery unresolved.",
+  "experience": "AI analysis of event records and provenance. No personal incident-response experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B08-r01"
+      },
+      {
+        "id": "B08-r02"
+      },
+      {
+        "id": "B08-r03"
+      },
+      {
+        "id": "B08-r04"
+      },
+      {
+        "id": "B08-r05"
+      },
+      {
+        "id": "B08-r06"
+      },
+      {
+        "id": "B08-r07"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B08-r01",
+        "to": "B08-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r01",
+          "B08-r02"
+        ]
+      },
+      {
+        "from": "B08-r02",
+        "to": "B08-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r02",
+          "B08-r03"
+        ]
+      },
+      {
+        "from": "B08-r03",
+        "to": "B08-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r03",
+          "B08-r04"
+        ]
+      },
+      {
+        "from": "B08-r04",
+        "to": "B08-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r04",
+          "B08-r05"
+        ]
+      },
+      {
+        "from": "B08-r05",
+        "to": "B08-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r05",
+          "B08-r06"
+        ]
+      },
+      {
+        "from": "B08-r06",
+        "to": "B08-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r06",
+          "B08-r07"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "Destination collection is unavailable in the modeled window, and there is no independent recipient confirmation.",
+    "No real-person attribution source is supplied."
+  ],
+  "prior_familiarity": "No prior review of this packet. Conditions assessed in supplied order in one context.",
+  "reviewer_id": "sol-minimal",
+  "role": "Independent AI reviewer, minimal-instruction arm",
+  "start_utc": "2026-12-21T01:37:30Z"
+}

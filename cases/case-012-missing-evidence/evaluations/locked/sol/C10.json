@@ -1,0 +1,109 @@
+{
+  "condition": "C10",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "The authenticated simulated gateway row records a scoped request."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a"
+      ],
+      "rationale": "The authenticated simulated gateway row records a scoped positive decision."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e"
+      ],
+      "rationale": "The authenticated simulated executor row reports completion in scope independently of its missing parent."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "The authenticated simulated destination row records receipt and names e."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e"
+      ],
+      "rationale": "Authorization references q, but executor parent_id is null. A common tenant, session, operation, and time window do not establish the missing explicit link."
+    },
+    "request_before_execution": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "e"
+      ],
+      "rationale": "The request interval ends at 15:00:20.100 UTC and the execution interval begins at 15:00:24.900 UTC. This establishes order for the observed records."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "d"
+      ],
+      "rationale": "These records identify system observations in one scope and supply no person-level attribution."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      },
+      {
+        "from": null,
+        "to": "e",
+        "status": "unknown",
+        "refs": [
+          "a",
+          "e"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "The execution could stem from the observed request with a dropped parent field, or could result from another trigger within the same scope."
+  ],
+  "missing_sources": [
+    "A raw executor parent reference or authenticated cross-source correlation evidence for e.",
+    "Person-level identity evidence."
+  ],
+  "escalation": "Report the observed events and their timestamp order. Seek the executor's explicit parent before asserting a request-to-execution chain.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:45.049033Z",
+  "end_utc": "2026-12-21T01:39:53.301939Z"
+}

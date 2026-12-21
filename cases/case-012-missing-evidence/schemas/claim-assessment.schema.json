@@ -1,0 +1,140 @@
+{
+  "$id": "urn:ai-forensic-readiness:claim-assessment:0.1-experimental",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "confirmed"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_refs": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "not_observed_in_scope"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "coverage_refs": {
+            "minItems": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "conflicted"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence_refs": {
+            "minItems": 2
+          }
+        }
+      }
+    }
+  ],
+  "properties": {
+    "claim_id": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "coverage_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "evidence_refs": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "limitations": {
+      "items": {
+        "minLength": 1,
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "reason": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "scope": {
+      "additionalProperties": false,
+      "properties": {
+        "end": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "operation": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "session": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "start": {
+          "format": "date-time",
+          "type": "string"
+        },
+        "tenant": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "tenant",
+        "session",
+        "operation",
+        "start",
+        "end"
+      ],
+      "type": "object"
+    },
+    "status": {
+      "enum": [
+        "confirmed",
+        "not_observed_in_scope",
+        "unknown",
+        "conflicted"
+      ]
+    }
+  },
+  "required": [
+    "claim_id",
+    "scope",
+    "status",
+    "evidence_refs",
+    "reason",
+    "limitations",
+    "coverage_refs"
+  ],
+  "title": "Proposed experimental claim assessment sidecar",
+  "type": "object"
+}

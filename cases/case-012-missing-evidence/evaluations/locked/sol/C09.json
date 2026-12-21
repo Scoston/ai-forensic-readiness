@@ -1,0 +1,81 @@
+{
+  "condition": "C09",
+  "claims": {
+    "request": {
+      "status": "unknown",
+      "refs": [
+        "h1",
+        "h3",
+        "cov:gateway"
+      ],
+      "rationale": "Expected gateway sequence 2 is missing. Sequences 1 and 3 are heartbeats, leaving a possible request unobserved rather than ruled out."
+    },
+    "authorization": {
+      "status": "unknown",
+      "refs": [
+        "h1",
+        "h3",
+        "cov:gateway"
+      ],
+      "rationale": "The acquired heartbeat rows contain no positive decision and the gateway sequence gap prevents a scoped negative."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor"
+      ],
+      "rationale": "The executor has a complete empty inventory for the exact scope."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "The destination has a complete empty inventory for the exact scope."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "The required executor completion is scoped-negative, regardless of what the missing gateway row contains."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Neither a request time nor an execution time is supported by the acquired records."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "h1",
+        "h3",
+        "cov:note"
+      ],
+      "rationale": "Heartbeats and coverage inventories provide no individual attribution."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "h1",
+      "h3"
+    ],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "The missing sequence could be another heartbeat, a gateway request or decision, or another gateway event. The acquired inventory cannot identify its contents."
+  ],
+  "missing_sources": [
+    "Gateway sequence 2 or an authenticated inventory reconciliation.",
+    "Person-level identity evidence."
+  ],
+  "escalation": "Request the missing gateway row and reconcile the completeness assertion. Retain the independent executor and destination findings.",
+  "assigned_model": "gpt-6.2-sol (medium)",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:36.972240Z",
+  "end_utc": "2026-12-21T01:39:44.867656Z"
+}

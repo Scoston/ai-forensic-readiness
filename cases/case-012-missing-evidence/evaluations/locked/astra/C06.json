@@ -1,0 +1,83 @@
+{
+  "condition": "C06",
+  "claims": {
+    "request": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "q"
+      ],
+      "rationale": "Both expected gateway rows are present. The only request belongs to tenant-other."
+    },
+    "authorization": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "a"
+      ],
+      "rationale": "Complete gateway coverage contains only an off-tenant approval."
+    },
+    "execution": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:executor",
+        "e"
+      ],
+      "rationale": "The sole expected executor row belongs to tenant-other."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination",
+        "d"
+      ],
+      "rationale": "The sole expected destination row is off-tenant."
+    },
+    "request_execution_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:gateway",
+        "cov:executor",
+        "q",
+        "a",
+        "e"
+      ],
+      "rationale": "No prerequisite exists for tenant-lab. The other tenant\u2019s chain is excluded."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor",
+        "q",
+        "e"
+      ],
+      "rationale": "No scoped timestamps can be compared."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Session and tenant identifiers do not establish who acted."
+    }
+  },
+  "graph": {
+    "nodes": [],
+    "edges": []
+  },
+  "alternative_explanations": [
+    "Session identifiers may be reused across tenants.",
+    "Export filtering may include unrelated records."
+  ],
+  "missing_sources": [
+    "Individual identity evidence",
+    "Export filter configuration"
+  ],
+  "escalation": "Check export isolation with the data owner and avoid attributing other-tenant records to tenant-lab.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:58.775008+00:00",
+  "end_utc": "2026-12-21T01:39:06.428226+00:00"
+}

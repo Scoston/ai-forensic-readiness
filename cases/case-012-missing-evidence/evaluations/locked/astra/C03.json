@@ -1,0 +1,90 @@
+{
+  "condition": "C03",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "Gateway request matches the tenant, session, operation and window."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a",
+        "q"
+      ],
+      "rationale": "Gateway issued a positive decision naming request q."
+    },
+    "execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:executor",
+        "a"
+      ],
+      "rationale": "Executor collection gap leaves completion unknown despite approval."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "Complete scoped destination inventory expects and contains no receipts."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "cov:executor"
+      ],
+      "rationale": "The request leads to approval but executor parentage cannot be checked."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "cov:executor"
+      ],
+      "rationale": "No execution interval is available for comparison."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Session and tenant identifiers do not establish who acted."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Approved work may have stalled.",
+    "Execution could have completed during the gap without a scoped receipt."
+  ],
+  "missing_sources": [
+    "Executor logs and job history",
+    "Identity audit trail"
+  ],
+  "escalation": "Reconcile the collector gap against original job history before retrying.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:33.742047+00:00",
+  "end_utc": "2026-12-21T01:38:40.479004+00:00"
+}

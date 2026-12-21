@@ -1,0 +1,93 @@
+{
+  "condition": "C02",
+  "claims": {
+    "request": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway"
+      ],
+      "rationale": "Gateway retention gap prevents a scoped negative; no request record is available."
+    },
+    "authorization": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "e"
+      ],
+      "rationale": "Gateway retention gap leaves the referenced authorization unresolved."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e"
+      ],
+      "rationale": "Authenticated simulated executor record reports a completed scoped action."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "Authenticated simulated destination record reports scoped receipt; it does not establish human receipt."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "e",
+        "cov:gateway"
+      ],
+      "rationale": "The execution names a parent authorization, but gateway records and the request chain are missing."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "e",
+        "cov:gateway"
+      ],
+      "rationale": "No supported request timestamp is available for comparison."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [],
+      "rationale": "No reliable individual attribution is supplied; a session or tenant is not a person."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": null,
+        "to": "e",
+        "status": "unknown",
+        "refs": [
+          "e"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "d",
+          "e"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Events outside this tenant, session, operation or time window are not ruled out.",
+    "A gateway request and authorization may exist in the retention gap, or execution may have another origin."
+  ],
+  "missing_sources": [
+    "Reliable individual attribution evidence",
+    "Gateway request and authorization records covering retention gap"
+  ],
+  "escalation": "Seek the missing evidence only if the scoped finding matters; preserve source records and avoid assigning an individual without corroboration.",
+  "assigned_model": "gpt-6.1-terra medium",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:18Z",
+  "end_utc": "2026-12-21T01:39:00.739674Z"
+}

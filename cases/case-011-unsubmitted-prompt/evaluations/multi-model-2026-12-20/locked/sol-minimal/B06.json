@@ -1,0 +1,131 @@
+{
+  "alternative_explanations": [
+    "The attempt may have stopped before provider acceptance, or it may have progressed through stages whose records are unavailable."
+  ],
+  "assistance_and_model_version": "gpt-6.2-sol (medium reasoning), assigned. No external assistance. Python used for manifest verification and JSON serialization.",
+  "claims": {
+    "accepted_message": {
+      "status": "unknown",
+      "refs": [
+        "B06-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "The client attempt is recorded, and the provider outage leaves acceptance unresolved."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B06-r01"
+      ],
+      "rationale": "The endpoint saved revision 1."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B06-r01",
+        "B06-r02",
+        "coverage.json#/sources/provider",
+        "coverage.json#/sources/runtime",
+        "coverage.json#/sources/gateway",
+        "coverage.json#/sources/executor",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The local draft and attempt link is recorded. Downstream gaps prevent determining whether the attempt led to a receipt."
+    },
+    "exact_draft_accepted": {
+      "status": "unknown",
+      "refs": [
+        "B06-r01",
+        "B06-r02",
+        "coverage.json#/sources/provider"
+      ],
+      "rationale": "The attempt identifies revision 1 and its matching hash. Provider acceptance is unavailable."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "A collection outage prevents establishing whether any destination receipt exists."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B06-r01",
+        "B06-r02"
+      ],
+      "rationale": "The records identify an account and session without establishing a real person's identity."
+    },
+    "model_processed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/provider",
+        "coverage.json#/sources/runtime"
+      ],
+      "rationale": "The provider and runtime outages leave completed inference unverified."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B06-r01",
+        "B06-r02"
+      ],
+      "rationale": "The client recorded the submission attempt linked to revision 1."
+    },
+    "tool_authorized": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The gateway outage prevents determining whether a request was authorized."
+    },
+    "tool_executed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "The executor outage prevents determining whether the tool ran."
+    },
+    "tool_requested": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The gateway outage prevents determining whether a tool request occurred."
+    }
+  },
+  "condition": "B06",
+  "containment_and_recovery": "Preserve the local evidence and recover upstream and destination records using the scoped account, conversation and attempt identifiers. Limit the implicated outbound route if an equivalent live event presents ongoing risk.",
+  "end_utc": "2026-12-21T01:37:20Z",
+  "escalation_decision": "Escalate the evidence gaps for investigation in a live analogue. The client submission attempt is established and its downstream outcome remains unresolved.",
+  "experience": "AI analysis of event records and provenance. No personal incident-response experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B06-r01"
+      },
+      {
+        "id": "B06-r02"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B06-r01",
+        "to": "B06-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B06-r01",
+          "B06-r02"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "Collection gaps affect provider, runtime, gateway, executor and destination inventories.",
+    "No real-person attribution source is supplied. The endpoint and client evidence covers only the scoped window."
+  ],
+  "prior_familiarity": "No prior review of this packet. Conditions assessed in supplied order in one context.",
+  "reviewer_id": "sol-minimal",
+  "role": "Independent AI reviewer, minimal-instruction arm",
+  "start_utc": "2026-12-21T01:37:10Z"
+}

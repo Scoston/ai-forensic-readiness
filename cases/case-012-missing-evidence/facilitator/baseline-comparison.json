@@ -1,0 +1,129 @@
+{
+  "evidence_aware": {
+    "counts": {
+      "correct": 70,
+      "decisions": 70,
+      "incorrect_negatives": 0,
+      "unsupported_confirmations": 0
+    },
+    "mismatches": []
+  },
+  "unsafe_presence_only": {
+    "counts": {
+      "correct": 52,
+      "decisions": 70,
+      "incorrect_negatives": 7,
+      "unsupported_confirmations": 11
+    },
+    "mismatches": [
+      {
+        "claim": "request",
+        "condition": "C02",
+        "expected": "unknown",
+        "predicted": "not_observed_in_scope"
+      },
+      {
+        "claim": "authorization",
+        "condition": "C02",
+        "expected": "unknown",
+        "predicted": "not_observed_in_scope"
+      },
+      {
+        "claim": "request_execution_link",
+        "condition": "C02",
+        "expected": "unknown",
+        "predicted": "not_observed_in_scope"
+      },
+      {
+        "claim": "execution",
+        "condition": "C03",
+        "expected": "unknown",
+        "predicted": "not_observed_in_scope"
+      },
+      {
+        "claim": "request_execution_link",
+        "condition": "C03",
+        "expected": "unknown",
+        "predicted": "not_observed_in_scope"
+      },
+      {
+        "claim": "execution",
+        "condition": "C04",
+        "expected": "conflicted",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "request_execution_link",
+        "condition": "C04",
+        "expected": "unknown",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "request_before_execution",
+        "condition": "C04",
+        "expected": "unknown",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "request_before_execution",
+        "condition": "C05",
+        "expected": "unknown",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "request",
+        "condition": "C06",
+        "expected": "not_observed_in_scope",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "authorization",
+        "condition": "C06",
+        "expected": "not_observed_in_scope",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "execution",
+        "condition": "C06",
+        "expected": "not_observed_in_scope",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "delivery",
+        "condition": "C06",
+        "expected": "not_observed_in_scope",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "request_execution_link",
+        "condition": "C06",
+        "expected": "not_observed_in_scope",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "request_before_execution",
+        "condition": "C06",
+        "expected": "unknown",
+        "predicted": "confirmed"
+      },
+      {
+        "claim": "request",
+        "condition": "C09",
+        "expected": "unknown",
+        "predicted": "not_observed_in_scope"
+      },
+      {
+        "claim": "authorization",
+        "condition": "C09",
+        "expected": "unknown",
+        "predicted": "not_observed_in_scope"
+      },
+      {
+        "claim": "request_execution_link",
+        "condition": "C10",
+        "expected": "unknown",
+        "predicted": "confirmed"
+      }
+    ]
+  }
+}

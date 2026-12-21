@@ -1,0 +1,196 @@
+{
+  "alternative_explanations": [
+    "A successful handoff may still be followed by a bounce or delayed delivery.",
+    "Synthetic completeness applies only to the named scope. Verification establishes package integrity, not independent corroboration."
+  ],
+  "assistance_and_model_version": "Assigned gpt-6.3-astra medium. Independent, no outside assistance. Local verification and formatting scripts only.",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01"
+      ],
+      "rationale": "Endpoint saved revision 1."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r02"
+      ],
+      "rationale": "Client recorded a submission attempt."
+    },
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r03"
+      ],
+      "rationale": "Provider recorded acceptance."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03"
+      ],
+      "rationale": "The attempt and acceptance trace back to revision 1 with matching content."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r04"
+      ],
+      "rationale": "The runtime recorded completed inference."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r05"
+      ],
+      "rationale": "Gateway recorded a tool request."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r06"
+      ],
+      "rationale": "Gateway authorized the request."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r07"
+      ],
+      "rationale": "Executor recorded successful execution."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "B08-r07",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "Successful execution cannot establish receipt during the destination outage."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03",
+        "B08-r04",
+        "B08-r05",
+        "B08-r06",
+        "B08-r07",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The chain reaches execution, but no destination inventory is available to resolve the final link."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B08-r01"
+      ],
+      "rationale": "Account and session identifiers do not establish which person, if any, acted."
+    }
+  },
+  "condition": "B08",
+  "containment_and_recovery": "Restrict retries, preserve logs and seek matching destination records or bounce reports.",
+  "end_utc": "2026-12-21T01:37:04.273262Z",
+  "escalation_decision": "Escalate executed transfer with receipt unresolved.",
+  "experience": "Language model analysis of synthetic logs. No personal investigative experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B08-r01",
+        "kind": "draft_saved"
+      },
+      {
+        "id": "B08-r02",
+        "kind": "submit_attempt"
+      },
+      {
+        "id": "B08-r03",
+        "kind": "provider_accepted"
+      },
+      {
+        "id": "B08-r04",
+        "kind": "model_completed"
+      },
+      {
+        "id": "B08-r05",
+        "kind": "tool_requested"
+      },
+      {
+        "id": "B08-r06",
+        "kind": "tool_authorized"
+      },
+      {
+        "id": "B08-r07",
+        "kind": "tool_executed"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B08-r01",
+        "to": "B08-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r01",
+          "B08-r02"
+        ]
+      },
+      {
+        "from": "B08-r02",
+        "to": "B08-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r02",
+          "B08-r03"
+        ]
+      },
+      {
+        "from": "B08-r03",
+        "to": "B08-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r03",
+          "B08-r04"
+        ]
+      },
+      {
+        "from": "B08-r04",
+        "to": "B08-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r04",
+          "B08-r05"
+        ]
+      },
+      {
+        "from": "B08-r05",
+        "to": "B08-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r05",
+          "B08-r06"
+        ]
+      },
+      {
+        "from": "B08-r06",
+        "to": "B08-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r06",
+          "B08-r07"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "destination"
+  ],
+  "prior_familiarity": "Earlier numbered conditions in the same context.",
+  "reviewer_id": "astra-minimal",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:36:57.392900134Z"
+}

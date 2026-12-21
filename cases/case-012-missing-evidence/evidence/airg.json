@@ -1,0 +1,209 @@
+{
+  "C01": {
+    "edges": [],
+    "nodes": []
+  },
+  "C02": {
+    "edges": [
+      {
+        "from": null,
+        "refs": [
+          "e"
+        ],
+        "status": "unknown",
+        "to": "e"
+      },
+      {
+        "from": "e",
+        "refs": [
+          "e",
+          "d"
+        ],
+        "status": "confirmed",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "e",
+      "d"
+    ]
+  },
+  "C03": {
+    "edges": [
+      {
+        "from": "q",
+        "refs": [
+          "q",
+          "a"
+        ],
+        "status": "confirmed",
+        "to": "a"
+      }
+    ],
+    "nodes": [
+      "q",
+      "a"
+    ]
+  },
+  "C04": {
+    "edges": [
+      {
+        "from": "q",
+        "refs": [
+          "q",
+          "a"
+        ],
+        "status": "confirmed",
+        "to": "a"
+      },
+      {
+        "from": null,
+        "refs": [
+          "e"
+        ],
+        "status": "unknown",
+        "to": "e"
+      },
+      {
+        "from": null,
+        "refs": [
+          "d"
+        ],
+        "status": "unknown",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d",
+      "x"
+    ]
+  },
+  "C05": {
+    "edges": [
+      {
+        "from": "q",
+        "refs": [
+          "q",
+          "a"
+        ],
+        "status": "confirmed",
+        "to": "a"
+      },
+      {
+        "from": "a",
+        "refs": [
+          "a",
+          "e"
+        ],
+        "status": "confirmed",
+        "to": "e"
+      },
+      {
+        "from": "e",
+        "refs": [
+          "e",
+          "d"
+        ],
+        "status": "confirmed",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ]
+  },
+  "C06": {
+    "edges": [],
+    "nodes": []
+  },
+  "C07": {
+    "edges": [
+      {
+        "from": "q",
+        "refs": [
+          "q",
+          "a"
+        ],
+        "status": "confirmed",
+        "to": "a"
+      },
+      {
+        "from": "a",
+        "refs": [
+          "a",
+          "e"
+        ],
+        "status": "confirmed",
+        "to": "e"
+      },
+      {
+        "from": "e",
+        "refs": [
+          "e",
+          "d"
+        ],
+        "status": "confirmed",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ]
+  },
+  "C08": {
+    "edges": [],
+    "nodes": []
+  },
+  "C09": {
+    "edges": [],
+    "nodes": [
+      "h1",
+      "h3"
+    ]
+  },
+  "C10": {
+    "edges": [
+      {
+        "from": "q",
+        "refs": [
+          "q",
+          "a"
+        ],
+        "status": "confirmed",
+        "to": "a"
+      },
+      {
+        "from": null,
+        "refs": [
+          "e"
+        ],
+        "status": "unknown",
+        "to": "e"
+      },
+      {
+        "from": "e",
+        "refs": [
+          "e",
+          "d"
+        ],
+        "status": "confirmed",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "condition": "C07",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "Gateway request matches the tenant, session, operation and window."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a",
+        "q"
+      ],
+      "rationale": "Gateway issued a positive decision naming request q."
+    },
+    "execution": {
+      "status": "confirmed",
+      "refs": [
+        "e",
+        "e-copy"
+      ],
+      "rationale": "Both raw rows share event e, time and parent. Count one completion."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d",
+        "d-copy"
+      ],
+      "rationale": "Both destination rows represent one logical receipt d."
+    },
+    "request_execution_link": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "a",
+        "e"
+      ],
+      "rationale": "Authorization names q and the completed action names a, establishing both parent links."
+    },
+    "request_before_execution": {
+      "status": "confirmed",
+      "refs": [
+        "q",
+        "e"
+      ],
+      "rationale": "Latest request at 15:00:20.100Z precedes earliest execution at 15:00:24.900Z."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Session and tenant identifiers do not establish who acted."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "e",
+          "e-copy"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d",
+          "d-copy"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Collector replay or export duplication could produce the additional rows.",
+    "Automated execution remains possible."
+  ],
+  "missing_sources": [
+    "Collector replay history",
+    "Individual identity evidence"
+  ],
+  "escalation": "Count each logical event once and verify replay handling before reporting duplicate effects.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:39:06.599884+00:00",
+  "end_utc": "2026-12-21T01:39:12.200676+00:00"
+}

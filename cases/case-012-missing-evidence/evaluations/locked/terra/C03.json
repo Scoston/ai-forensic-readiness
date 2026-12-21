@@ -1,0 +1,85 @@
+{
+  "condition": "C03",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "Authenticated simulated gateway record reports a scoped request."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a"
+      ],
+      "rationale": "Authenticated simulated gateway record reports a scoped positive decision."
+    },
+    "execution": {
+      "status": "unknown",
+      "refs": [
+        "cov:executor"
+      ],
+      "rationale": "Collector gap leaves execution unobserved and uncertain."
+    },
+    "delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "cov:destination"
+      ],
+      "rationale": "Complete scoped destination inventory contains no receipt."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "cov:executor"
+      ],
+      "rationale": "The authorization names the request, but execution evidence is missing."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "cov:executor"
+      ],
+      "rationale": "The executor observation is missing."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [],
+      "rationale": "No reliable individual attribution is supplied; a session or tenant is not a person."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "q"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Events outside this tenant, session, operation or time window are not ruled out.",
+    "The authorized action may have executed during the collector gap or may never have executed."
+  ],
+  "missing_sources": [
+    "Reliable individual attribution evidence",
+    "Executor records covering collector gap"
+  ],
+  "escalation": "Seek the missing evidence only if the scoped finding matters; preserve source records and avoid assigning an individual without corroboration.",
+  "assigned_model": "gpt-6.1-terra medium",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:18Z",
+  "end_utc": "2026-12-21T01:39:00.739983Z"
+}

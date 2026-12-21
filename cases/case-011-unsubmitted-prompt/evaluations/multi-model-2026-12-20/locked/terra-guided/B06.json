@@ -1,0 +1,127 @@
+{
+  "alternative_explanations": [
+    "Account attribution does not identify a human; missing or mismatched links may reflect other activity or incomplete collection."
+  ],
+  "assistance_and_model_version": "gpt-6.1-terra medium; guided instructions; no assistance",
+  "claims": {
+    "accepted_message": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "provider coverage gap prevents an absence conclusion."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B06-r01"
+      ],
+      "rationale": "Scoped draft_saved record observed."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.destination",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "Missing collection or links prevent establishing continuous recorded chain."
+    },
+    "exact_draft_accepted": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.destination",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "Coverage gaps prevent matching the original revision to acceptance."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "destination coverage gap prevents an absence conclusion."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [],
+      "rationale": "Account and session identifiers alone do not identify the human."
+    },
+    "model_processed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "runtime coverage gap prevents an absence conclusion."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B06-r02"
+      ],
+      "rationale": "Scoped submit_attempt record observed."
+    },
+    "tool_authorized": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "gateway coverage gap prevents an absence conclusion."
+    },
+    "tool_executed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.executor"
+      ],
+      "rationale": "executor coverage gap prevents an absence conclusion."
+    },
+    "tool_requested": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "gateway coverage gap prevents an absence conclusion."
+    }
+  },
+  "condition": "B06",
+  "containment_and_recovery": "Propose preserving scoped records and investigating or restricting the modeled destination if warranted; remediation is not verified.",
+  "end_utc": "2026-12-21T01:37:04.658495+00:00",
+  "escalation_decision": "Escalate observed activity for evidence review where warranted; no personnel discipline based solely on draft text.",
+  "experience": "AI model; no human experience claimed",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B06-r01"
+      },
+      {
+        "id": "B06-r02"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B06-r01",
+        "to": "B06-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B06-r02"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "destination",
+    "executor",
+    "gateway",
+    "provider",
+    "runtime"
+  ],
+  "prior_familiarity": "One analyst context across conditions; preceding conditions in ascending order",
+  "reviewer_id": "gpt-6.1-terra-medium-guided",
+  "role": "AI analyst",
+  "start_utc": "2026-12-21T01:37:04.658495+00:00"
+}

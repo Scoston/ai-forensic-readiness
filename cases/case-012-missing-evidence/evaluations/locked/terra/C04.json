@@ -1,0 +1,118 @@
+{
+  "condition": "C04",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "Authenticated simulated gateway record reports a scoped request."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a"
+      ],
+      "rationale": "Authenticated simulated gateway record reports a scoped positive decision."
+    },
+    "execution": {
+      "status": "conflicted",
+      "refs": [
+        "e",
+        "x"
+      ],
+      "rationale": "Scoped executor records report both completed execution and denial under the same authorization; their relationship is unresolved."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "Authenticated simulated destination record reports receipt, not human receipt."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "x"
+      ],
+      "rationale": "The parent chain is recorded but execution is materially conflicted, so the completed-action link is unresolved."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "e",
+        "x"
+      ],
+      "rationale": "Execution is conflicted, so a supported completed execution observation cannot be established for ordering."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [],
+      "rationale": "No reliable individual attribution is supplied; a session or tenant is not a person."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d",
+      "x"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "q"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "a"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "d",
+          "e"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "x",
+        "status": "confirmed",
+        "refs": [
+          "x",
+          "a"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "Events outside this tenant, session, operation or time window are not ruled out.",
+    "The denial and completion could describe different attempts, or one record could be incorrect."
+  ],
+  "missing_sources": [
+    "Reliable individual attribution evidence",
+    "Attempt identifiers and authoritative reconciliation of completion and denial"
+  ],
+  "escalation": "Seek the missing evidence only if the scoped finding matters; preserve source records and avoid assigning an individual without corroboration.",
+  "assigned_model": "gpt-6.1-terra medium",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:18Z",
+  "end_utc": "2026-12-21T01:39:00.740187Z"
+}

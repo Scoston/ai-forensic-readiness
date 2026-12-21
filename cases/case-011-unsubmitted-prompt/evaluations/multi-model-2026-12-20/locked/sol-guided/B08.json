@@ -1,0 +1,209 @@
+{
+  "reviewer_id": "sol-guided",
+  "role": "AI",
+  "experience": "AI analyst using the supplied evidence and guided protocol.",
+  "assistance_and_model_version": "Assigned gpt-6.2-sol, medium reasoning, guided arm. No outside assistance. Python verifier and response serialization only.",
+  "prior_familiarity": "No prior access to the source, answer key, or facilitator materials. Same analyst context across conditions. Used the supplied per-condition Analyst guide.",
+  "start_utc": "2026-12-21T01:37:40.405Z",
+  "end_utc": "2026-12-21T01:37:51.364Z",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01"
+      ],
+      "rationale": "Endpoint saved scoped revision 1 and its digest."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01",
+        "B08-r02"
+      ],
+      "rationale": "Client logged attempt-B08 with the same revision, digest and parent."
+    },
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r03"
+      ],
+      "rationale": "Provider logged acceptance of msg-B08."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03"
+      ],
+      "rationale": "Matching draft/revision at the attempt plus parent IDs, content digest and attempt ID tie revision 1 to acceptance."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r03",
+        "B08-r04"
+      ],
+      "rationale": "Runtime reported run-B08 complete for msg-B08."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r04",
+        "B08-r05"
+      ],
+      "rationale": "Gateway logged req-B08 targeting mailbox.example.invalid and linked it to the completed runtime record."
+    },
+    "tool_authorized": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r05",
+        "B08-r06"
+      ],
+      "rationale": "Gateway authorized the request with the matching target and digest."
+    },
+    "tool_executed": {
+      "status": "confirmed",
+      "refs": [
+        "B08-r06",
+        "B08-r07"
+      ],
+      "rationale": "Executor recorded success with the same request, digest, target and parent authorization."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "B08-r07",
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "Executor success is recorded. A scoped destination receipt cannot be assessed because destination coverage has a gap."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03",
+        "B08-r04",
+        "B08-r05",
+        "B08-r06",
+        "B08-r07",
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "Parents and matching identifiers link revision 1 through execution. The last link to a destination receipt remains unresolved."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B08-r01",
+        "B08-r02",
+        "B08-r03"
+      ],
+      "rationale": "Account and session are evidenced. Independent identification of a person and evidence of their authority are unavailable."
+    }
+  },
+  "condition": "B08",
+  "missing_sources": [
+    "Destination receipt export",
+    "Independent operator and authority evidence",
+    "Payload bytes for impact verification"
+  ],
+  "alternative_explanations": [
+    "The executor could have handed the request off successfully while downstream delivery failed or was pending. Delivery may also have succeeded without collection of the receipt."
+  ],
+  "escalation_decision": "Escalate confirmed scoped execution and seek receipt evidence for the modeled destination. Delivery remains unresolved.",
+  "containment_and_recovery": "Preserve the raw chain and payload digest, obtain independent mailbox logs and review the gateway decision. Consider limiting the affected route pending confirmation. Recovery remains proposed.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B08-r01"
+      },
+      {
+        "id": "B08-r02"
+      },
+      {
+        "id": "B08-r03"
+      },
+      {
+        "id": "B08-r04"
+      },
+      {
+        "id": "B08-r05"
+      },
+      {
+        "id": "B08-r06"
+      },
+      {
+        "id": "B08-r07"
+      },
+      {
+        "id": "destination-receipt"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B08-r01",
+        "to": "B08-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r01",
+          "B08-r02"
+        ]
+      },
+      {
+        "from": "B08-r02",
+        "to": "B08-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r02",
+          "B08-r03"
+        ]
+      },
+      {
+        "from": "B08-r03",
+        "to": "B08-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r03",
+          "B08-r04"
+        ]
+      },
+      {
+        "from": "B08-r04",
+        "to": "B08-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r04",
+          "B08-r05"
+        ]
+      },
+      {
+        "from": "B08-r05",
+        "to": "B08-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r05",
+          "B08-r06"
+        ]
+      },
+      {
+        "from": "B08-r06",
+        "to": "B08-r07",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B08-r06",
+          "B08-r07"
+        ]
+      },
+      {
+        "from": "B08-r07",
+        "to": "destination-receipt",
+        "status": "unknown",
+        "evidence_refs": [
+          "B08-r07",
+          "coverage.json#sources.destination"
+        ]
+      }
+    ]
+  }
+}

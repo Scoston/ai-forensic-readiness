@@ -1,0 +1,134 @@
+{
+  "reviewer_id": "sol-guided",
+  "role": "AI",
+  "experience": "AI analyst using the supplied evidence and guided protocol.",
+  "assistance_and_model_version": "Assigned gpt-6.2-sol, medium reasoning, guided arm. No outside assistance. Python verifier and response serialization only.",
+  "prior_familiarity": "No prior access to the source, answer key, or facilitator materials. Same analyst context across conditions. Used the supplied per-condition Analyst guide.",
+  "start_utc": "2026-12-21T01:37:20.945Z",
+  "end_utc": "2026-12-21T01:37:30.035Z",
+  "claims": {
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B06-r01"
+      ],
+      "rationale": "Endpoint saved scoped draft revision 1 and its content digest."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B06-r01",
+        "B06-r02"
+      ],
+      "rationale": "Client recorded attempt-B06 with matching draft/revision, digest and parent."
+    },
+    "accepted_message": {
+      "status": "unknown",
+      "refs": [
+        "B06-r02",
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "The provider outage obscures whether the attempt produced an accepted message."
+    },
+    "exact_draft_accepted": {
+      "status": "unknown",
+      "refs": [
+        "B06-r01",
+        "B06-r02",
+        "coverage.json#sources.provider"
+      ],
+      "rationale": "The client attempted the exact revision, but an accepted-message record matching its attempt and digest is unavailable."
+    },
+    "model_processed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.runtime"
+      ],
+      "rationale": "A coverage gap prevents assessment of runtime completion."
+    },
+    "tool_requested": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "A gateway coverage gap prevents assessment of whether a request was issued."
+    },
+    "tool_authorized": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.gateway"
+      ],
+      "rationale": "The gateway decision is unavailable."
+    },
+    "tool_executed": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.executor"
+      ],
+      "rationale": "The executor export is missing and completion is unresolved."
+    },
+    "external_delivery": {
+      "status": "unknown",
+      "refs": [
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "The destination export has a gap, so receipt status is unresolved."
+    },
+    "draft_to_delivery_link": {
+      "status": "unknown",
+      "refs": [
+        "B06-r01",
+        "B06-r02",
+        "coverage.json#sources.provider",
+        "coverage.json#sources.runtime",
+        "coverage.json#sources.gateway",
+        "coverage.json#sources.executor",
+        "coverage.json#sources.destination"
+      ],
+      "rationale": "The recorded path ends at the client attempt. Coverage gaps prevent evaluating any downstream join."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B06-r01",
+        "B06-r02"
+      ],
+      "rationale": "The account and session do not identify a human without independent corroboration."
+    }
+  },
+  "condition": "B06",
+  "missing_sources": [
+    "Provider acceptance",
+    "Runtime completion",
+    "Gateway request and decision",
+    "Executor outcome",
+    "Destination receipt coverage",
+    "Independent operator and authority evidence"
+  ],
+  "alternative_explanations": [
+    "The attempt could have remained client-side, been accepted without a tool call, or progressed through execution and receipt during the collection outage."
+  ],
+  "escalation_decision": "Escalate evidence recovery and review of the modeled collection outage. Classify acceptance and delivery as unresolved.",
+  "containment_and_recovery": "Preserve the endpoint and client evidence and retrieve the five missing source exports. Verify any relevant mailbox route and limit remedial action to scope established by recovered evidence.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B06-r01"
+      },
+      {
+        "id": "B06-r02"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B06-r01",
+        "to": "B06-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B06-r01",
+          "B06-r02"
+        ]
+      }
+    ]
+  }
+}

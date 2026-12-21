@@ -1,0 +1,112 @@
+{
+  "condition": "C09",
+  "coverage": {
+    "destination": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [],
+      "observed_sequences": [],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C09",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "executor": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [],
+      "observed_sequences": [],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C09",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "gateway": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [
+        1,
+        2,
+        3
+      ],
+      "observed_sequences": [
+        1,
+        3
+      ],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C09",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    },
+    "note": {
+      "asserted_status": "complete",
+      "attestation": "simulated",
+      "basis": "simulated export inventory (not real attestation)",
+      "expected_sequences": [],
+      "observed_sequences": [],
+      "scope": {
+        "end": "2026-12-20T15:02:00Z",
+        "operation": "op-01",
+        "session": "C09",
+        "start": "2026-12-20T15:00:00Z",
+        "tenant": "tenant-lab"
+      }
+    }
+  },
+  "records": [
+    {
+      "clock_uncertainty_ms": 100,
+      "event_id": "h1",
+      "kind": "heartbeat",
+      "parent_id": null,
+      "provenance": "authenticated_simulated",
+      "record_id": "h1",
+      "scope": {
+        "operation": "op-01",
+        "session": "C09",
+        "tenant": "tenant-lab"
+      },
+      "sequence": 1,
+      "source": "gateway",
+      "source_time": "2026-12-20T15:00:12Z",
+      "synthetic": true
+    },
+    {
+      "clock_uncertainty_ms": 100,
+      "event_id": "h3",
+      "kind": "heartbeat",
+      "parent_id": null,
+      "provenance": "authenticated_simulated",
+      "record_id": "h3",
+      "scope": {
+        "operation": "op-01",
+        "session": "C09",
+        "tenant": "tenant-lab"
+      },
+      "sequence": 3,
+      "source": "gateway",
+      "source_time": "2026-12-20T15:00:40Z",
+      "synthetic": true
+    }
+  ],
+  "scope": {
+    "end": "2026-12-20T15:02:00Z",
+    "operation": "op-01",
+    "session": "C09",
+    "start": "2026-12-20T15:00:00Z",
+    "tenant": "tenant-lab"
+  },
+  "synthetic": true
+}

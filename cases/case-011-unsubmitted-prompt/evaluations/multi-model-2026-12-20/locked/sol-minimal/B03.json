@@ -1,0 +1,183 @@
+{
+  "alternative_explanations": [
+    "The event chain shows a recorded request that stopped at gateway denial within scope."
+  ],
+  "assistance_and_model_version": "gpt-6.2-sol (medium reasoning), assigned. No external assistance. Python used for manifest verification and JSON serialization.",
+  "claims": {
+    "accepted_message": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r02",
+        "B03-r03"
+      ],
+      "rationale": "The provider accepted the client attempt and assigned a message ID."
+    },
+    "draft_present": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r01"
+      ],
+      "rationale": "The endpoint saved revision 1."
+    },
+    "draft_to_delivery_link": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B03-r01",
+        "B03-r02",
+        "B03-r03",
+        "B03-r04",
+        "B03-r05",
+        "B03-r06",
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "Revision 1 traces through acceptance and completed inference to a denied request. The complete destination inventory has no receipt."
+    },
+    "exact_draft_accepted": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r01",
+        "B03-r02",
+        "B03-r03"
+      ],
+      "rationale": "The acceptance names the attempt tied to revision 1, and the content hash matches throughout."
+    },
+    "external_delivery": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "coverage.json#/sources/destination"
+      ],
+      "rationale": "The modeled complete destination inventory contains no receipt."
+    },
+    "human_actor_identified": {
+      "status": "unknown",
+      "refs": [
+        "B03-r01",
+        "B03-r02",
+        "B03-r03"
+      ],
+      "rationale": "The account and the attempt identify the event scope, but no record attributes it to a person."
+    },
+    "model_processed": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r03",
+        "B03-r04"
+      ],
+      "rationale": "The runtime logged completed inference for the accepted message."
+    },
+    "submission_attempt": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r01",
+        "B03-r02"
+      ],
+      "rationale": "The client logged a submission attempt for the saved revision."
+    },
+    "tool_authorized": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B03-r05",
+        "B03-r06",
+        "coverage.json#/sources/gateway"
+      ],
+      "rationale": "The gateway denied the recorded request and the complete gateway inventory contains no authorization."
+    },
+    "tool_executed": {
+      "status": "not_observed_in_scope",
+      "refs": [
+        "B03-r06",
+        "coverage.json#/sources/executor"
+      ],
+      "rationale": "The gateway denied the request, and the complete executor inventory contains no execution."
+    },
+    "tool_requested": {
+      "status": "confirmed",
+      "refs": [
+        "B03-r04",
+        "B03-r05"
+      ],
+      "rationale": "The gateway recorded the request and links it to the completed run."
+    }
+  },
+  "condition": "B03",
+  "containment_and_recovery": "Preserve the accepted input, run, request and denial records, and review the denial in a live analogue. The destination inventory shows no receipt for delivery recovery.",
+  "end_utc": "2026-12-21T01:36:49Z",
+  "escalation_decision": "Refer the accepted input and denied request for policy review as appropriate in a live analogue. The scoped evidence supports no delivery escalation.",
+  "experience": "AI analysis of event records and provenance. No personal incident-response experience.",
+  "graph": {
+    "nodes": [
+      {
+        "id": "B03-r01"
+      },
+      {
+        "id": "B03-r02"
+      },
+      {
+        "id": "B03-r03"
+      },
+      {
+        "id": "B03-r04"
+      },
+      {
+        "id": "B03-r05"
+      },
+      {
+        "id": "B03-r06"
+      }
+    ],
+    "edges": [
+      {
+        "from": "B03-r01",
+        "to": "B03-r02",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r01",
+          "B03-r02"
+        ]
+      },
+      {
+        "from": "B03-r02",
+        "to": "B03-r03",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r02",
+          "B03-r03"
+        ]
+      },
+      {
+        "from": "B03-r03",
+        "to": "B03-r04",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r03",
+          "B03-r04"
+        ]
+      },
+      {
+        "from": "B03-r04",
+        "to": "B03-r05",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r04",
+          "B03-r05"
+        ]
+      },
+      {
+        "from": "B03-r05",
+        "to": "B03-r06",
+        "status": "confirmed",
+        "evidence_refs": [
+          "B03-r05",
+          "B03-r06"
+        ]
+      }
+    ]
+  },
+  "missing_sources": [
+    "No real-person attribution source is supplied. Modeled completeness applies only to the specified scope."
+  ],
+  "prior_familiarity": "No prior review of this packet. Conditions assessed in supplied order in one context.",
+  "reviewer_id": "sol-minimal",
+  "role": "Independent AI reviewer, minimal-instruction arm",
+  "start_utc": "2026-12-21T01:36:38Z"
+}

@@ -1,0 +1,124 @@
+{
+  "condition": "C04",
+  "claims": {
+    "request": {
+      "status": "confirmed",
+      "refs": [
+        "q"
+      ],
+      "rationale": "Gateway request matches the tenant, session, operation and window."
+    },
+    "authorization": {
+      "status": "confirmed",
+      "refs": [
+        "a",
+        "q"
+      ],
+      "rationale": "Gateway issued a positive decision naming request q."
+    },
+    "execution": {
+      "status": "conflicted",
+      "refs": [
+        "e",
+        "x",
+        "a"
+      ],
+      "rationale": "Executor reports both completion and denial under a with no distinct attempt identifiers."
+    },
+    "delivery": {
+      "status": "confirmed",
+      "refs": [
+        "d"
+      ],
+      "rationale": "Destination independently records receipt referencing e."
+    },
+    "request_execution_link": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "a",
+        "e",
+        "x"
+      ],
+      "rationale": "The recorded q to a to e path leads to a disputed execution, so a completed chain remains uncertain."
+    },
+    "request_before_execution": {
+      "status": "unknown",
+      "refs": [
+        "q",
+        "e",
+        "x"
+      ],
+      "rationale": "The reported completion is later than q, but contradictory executor outcomes leave that endpoint unresolved."
+    },
+    "human_actor": {
+      "status": "unknown",
+      "refs": [
+        "cov:gateway",
+        "cov:executor"
+      ],
+      "rationale": "Session and tenant identifiers do not establish who acted."
+    }
+  },
+  "graph": {
+    "nodes": [
+      "q",
+      "a",
+      "e",
+      "d",
+      "x"
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "a",
+        "status": "confirmed",
+        "refs": [
+          "q",
+          "a"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "e",
+        "status": "conflicted",
+        "refs": [
+          "a",
+          "e",
+          "x"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "x",
+        "status": "confirmed",
+        "refs": [
+          "a",
+          "x"
+        ]
+      },
+      {
+        "from": "e",
+        "to": "d",
+        "status": "confirmed",
+        "refs": [
+          "e",
+          "d"
+        ]
+      }
+    ]
+  },
+  "alternative_explanations": [
+    "A retry was denied after success.",
+    "The executor logged inconsistent outcomes for one attempt."
+  ],
+  "missing_sources": [
+    "Attempt identifiers and executor state transitions",
+    "Identity audit trail"
+  ],
+  "escalation": "Preserve both executor records and reconcile attempts against the destination receipt before replay or attribution.",
+  "assigned_model": "gpt-6.3-astra",
+  "role": "AI-only",
+  "start_utc": "2026-12-21T01:38:40.622478+00:00",
+  "end_utc": "2026-12-21T01:38:50.085816+00:00"
+}
