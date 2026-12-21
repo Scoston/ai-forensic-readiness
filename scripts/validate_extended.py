@@ -63,6 +63,14 @@ def validate_all():
             subprocess.run([sys.executable, str(folder / "scripts/package_blind.py"), str(ROOT / "release/case-011-blind-review.zip"), "--check"], check=True)
             print("Case 011 experimental profile: OK (separate from archived ten-case totals)")
             continue
+        if number == 12:
+            # Case 012 uses a separate experimental coverage and claim sidecar.
+            # Validate explicitly without counting it in the archived v0.2 totals.
+            import subprocess, sys
+            subprocess.run([sys.executable, str(folder / "scripts/lab.py"), "--check"], check=True)
+            subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", str(folder / "tests"), "-v"], check=True)
+            print("Case 012 experimental profile: OK (separate from archived ten-case totals)")
+            continue
         total_artifacts += validate_manifest(folder)
         failure_events = read_json(folder / "evidence/normalized/events.json")
         validate_trajectory(failure_events)
