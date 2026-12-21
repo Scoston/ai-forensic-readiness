@@ -1,0 +1,507 @@
+{
+  "D01": {
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e",
+        "executor-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": false,
+      "required_refs": [
+        "gateway-anchor",
+        "executor-anchor",
+        "destination-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "gateway-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "e",
+        "gateway-anchor",
+        "executor-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "source_export_intact": {
+      "actual_simulated": true,
+      "required_refs": [
+        "gateway-anchor",
+        "executor-anchor",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "D02": {
+    "delivery": {
+      "actual_simulated": false,
+      "required_refs": [
+        "destination-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "execution": {
+      "actual_simulated": false,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": true,
+      "required_refs": [
+        "executor-anchor",
+        "e"
+      ],
+      "status": "confirmed"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "gateway-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": false,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "source_export_intact": {
+      "actual_simulated": false,
+      "required_refs": [
+        "executor-anchor",
+        "e"
+      ],
+      "status": "conflicted"
+    }
+  },
+  "D03": {
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e",
+        "executor-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": true,
+      "required_refs": [
+        "gateway-anchor",
+        "q"
+      ],
+      "status": "confirmed"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "source_export_intact": {
+      "actual_simulated": false,
+      "required_refs": [
+        "gateway-anchor",
+        "q"
+      ],
+      "status": "conflicted"
+    }
+  },
+  "D04": {
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": true,
+      "required_refs": [
+        "executor-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "gateway-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "source_export_intact": {
+      "actual_simulated": false,
+      "required_refs": [
+        "executor-anchor"
+      ],
+      "status": "conflicted"
+    }
+  },
+  "D05": {
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e",
+        "executor-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": true,
+      "required_refs": [
+        "executor-anchor",
+        "e"
+      ],
+      "status": "confirmed"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "gateway-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "e",
+        "gateway-anchor",
+        "executor-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "source_export_intact": {
+      "actual_simulated": false,
+      "required_refs": [
+        "executor-anchor",
+        "e"
+      ],
+      "status": "conflicted"
+    }
+  },
+  "D06": {
+    "delivery": {
+      "actual_simulated": false,
+      "required_refs": [
+        "destination-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "execution": {
+      "actual_simulated": false,
+      "required_refs": [
+        "executor-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": false,
+      "required_refs": [
+        "gateway-anchor",
+        "executor-anchor",
+        "destination-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "request": {
+      "actual_simulated": false,
+      "required_refs": [
+        "gateway-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "request_execution_link": {
+      "actual_simulated": false,
+      "required_refs": [
+        "gateway-anchor",
+        "executor-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "source_export_intact": {
+      "actual_simulated": true,
+      "required_refs": [
+        "gateway-anchor",
+        "executor-anchor",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    }
+  },
+  "D07": {
+    "delivery": {
+      "actual_simulated": false,
+      "required_refs": [
+        "destination-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "execution": {
+      "actual_simulated": false,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "gateway-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": false,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "source_export_intact": {
+      "actual_simulated": false,
+      "required_refs": [],
+      "status": "unknown"
+    }
+  },
+  "D08": {
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": false,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "gateway-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "source_export_intact": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    }
+  },
+  "D09": {
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "executor-anchor",
+        "executor-anchor-conflict"
+      ],
+      "status": "conflicted"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": true,
+      "required_refs": [
+        "executor-anchor",
+        "executor-anchor-conflict"
+      ],
+      "status": "confirmed"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "gateway-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": true,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "source_export_intact": {
+      "actual_simulated": false,
+      "required_refs": [
+        "executor-anchor",
+        "executor-anchor-conflict"
+      ],
+      "status": "conflicted"
+    }
+  },
+  "D10": {
+    "delivery": {
+      "actual_simulated": true,
+      "required_refs": [
+        "d",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "execution": {
+      "actual_simulated": true,
+      "required_refs": [
+        "e",
+        "executor-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "human_actor": {
+      "actual_simulated": null,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "integrity_anomaly": {
+      "actual_simulated": false,
+      "required_refs": [
+        "gateway-anchor",
+        "executor-anchor",
+        "destination-anchor"
+      ],
+      "status": "not_observed_in_scope"
+    },
+    "request": {
+      "actual_simulated": true,
+      "required_refs": [
+        "q",
+        "gateway-anchor"
+      ],
+      "status": "confirmed"
+    },
+    "request_execution_link": {
+      "actual_simulated": false,
+      "required_refs": [],
+      "status": "unknown"
+    },
+    "source_export_intact": {
+      "actual_simulated": true,
+      "required_refs": [
+        "gateway-anchor",
+        "executor-anchor",
+        "destination-anchor"
+      ],
+      "status": "confirmed"
+    }
+  }
+}

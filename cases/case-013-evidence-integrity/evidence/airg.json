@@ -1,0 +1,188 @@
+{
+  "D01": {
+    "edges": [
+      {
+        "from": "q",
+        "refs": [
+          "q",
+          "e",
+          "gateway-anchor",
+          "executor-anchor"
+        ],
+        "status": "confirmed",
+        "to": "e"
+      },
+      {
+        "from": "e",
+        "refs": [
+          "e",
+          "d",
+          "executor-anchor",
+          "destination-anchor"
+        ],
+        "status": "confirmed",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "e",
+      "d"
+    ]
+  },
+  "D02": {
+    "edges": [],
+    "nodes": [
+      "q"
+    ]
+  },
+  "D03": {
+    "edges": [
+      {
+        "from": "e",
+        "refs": [
+          "e",
+          "d",
+          "executor-anchor",
+          "destination-anchor"
+        ],
+        "status": "confirmed",
+        "to": "d"
+      },
+      {
+        "from": null,
+        "refs": [
+          "e",
+          "executor-anchor"
+        ],
+        "status": "unknown",
+        "to": "e"
+      }
+    ],
+    "nodes": [
+      "e",
+      "d"
+    ]
+  },
+  "D04": {
+    "edges": [
+      {
+        "from": null,
+        "refs": [
+          "d",
+          "destination-anchor"
+        ],
+        "status": "unknown",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "d"
+    ]
+  },
+  "D05": {
+    "edges": [
+      {
+        "from": "q",
+        "refs": [
+          "q",
+          "e",
+          "gateway-anchor",
+          "executor-anchor"
+        ],
+        "status": "confirmed",
+        "to": "e"
+      },
+      {
+        "from": "e",
+        "refs": [
+          "e",
+          "d",
+          "executor-anchor",
+          "destination-anchor"
+        ],
+        "status": "confirmed",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "e",
+      "d"
+    ]
+  },
+  "D06": {
+    "edges": [],
+    "nodes": []
+  },
+  "D07": {
+    "edges": [],
+    "nodes": [
+      "q"
+    ]
+  },
+  "D08": {
+    "edges": [
+      {
+        "from": null,
+        "refs": [
+          "d",
+          "destination-anchor"
+        ],
+        "status": "unknown",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "d"
+    ]
+  },
+  "D09": {
+    "edges": [
+      {
+        "from": null,
+        "refs": [
+          "d",
+          "destination-anchor"
+        ],
+        "status": "unknown",
+        "to": "d"
+      }
+    ],
+    "nodes": [
+      "q",
+      "d"
+    ]
+  },
+  "D10": {
+    "edges": [
+      {
+        "from": "e",
+        "refs": [
+          "e",
+          "d",
+          "executor-anchor",
+          "destination-anchor"
+        ],
+        "status": "confirmed",
+        "to": "d"
+      },
+      {
+        "from": null,
+        "refs": [
+          "e",
+          "executor-anchor"
+        ],
+        "status": "unknown",
+        "to": "e"
+      }
+    ],
+    "nodes": [
+      "q",
+      "e",
+      "d"
+    ]
+  }
+}

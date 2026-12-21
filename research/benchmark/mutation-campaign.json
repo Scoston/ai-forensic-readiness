@@ -1,0 +1,171 @@
+{
+  "claim_decisions_per_implementation": 2240,
+  "conditions": 320,
+  "limitations": "Deterministic authored synthetic tests; independent expectation tables and randomized parameters, not empirical AI or real-product behavior.",
+  "per_family": 32,
+  "results": {
+    "evidence_aware": {
+      "families": {
+        "altered": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "clean": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "conflicting_checkpoint": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "forged_empty_source": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "missing_checkpoint": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "parent_substitution": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "removed": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "replay": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "scope_collision": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "untrusted_checkpoint": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        }
+      },
+      "totals": {
+        "correct": 2240,
+        "decisions": 2240,
+        "incorrect_negatives": 0,
+        "simulator_false_confirmed": 0,
+        "unsupported_confirmations": 0
+      }
+    },
+    "unsafe_presence_only": {
+      "families": {
+        "altered": {
+          "correct": 98,
+          "decisions": 224,
+          "incorrect_negatives": 43,
+          "simulator_false_confirmed": 32,
+          "unsupported_confirmations": 83
+        },
+        "clean": {
+          "correct": 224,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 0
+        },
+        "conflicting_checkpoint": {
+          "correct": 104,
+          "decisions": 224,
+          "incorrect_negatives": 52,
+          "simulator_false_confirmed": 32,
+          "unsupported_confirmations": 68
+        },
+        "forged_empty_source": {
+          "correct": 107,
+          "decisions": 224,
+          "incorrect_negatives": 42,
+          "simulator_false_confirmed": 75,
+          "unsupported_confirmations": 75
+        },
+        "missing_checkpoint": {
+          "correct": 105,
+          "decisions": 224,
+          "incorrect_negatives": 59,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 60
+        },
+        "parent_substitution": {
+          "correct": 192,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 32,
+          "unsupported_confirmations": 32
+        },
+        "removed": {
+          "correct": 97,
+          "decisions": 224,
+          "incorrect_negatives": 95,
+          "simulator_false_confirmed": 32,
+          "unsupported_confirmations": 32
+        },
+        "replay": {
+          "correct": 160,
+          "decisions": 224,
+          "incorrect_negatives": 32,
+          "simulator_false_confirmed": 32,
+          "unsupported_confirmations": 32
+        },
+        "scope_collision": {
+          "correct": 199,
+          "decisions": 224,
+          "incorrect_negatives": 0,
+          "simulator_false_confirmed": 25,
+          "unsupported_confirmations": 25
+        },
+        "untrusted_checkpoint": {
+          "correct": 111,
+          "decisions": 224,
+          "incorrect_negatives": 63,
+          "simulator_false_confirmed": 0,
+          "unsupported_confirmations": 50
+        }
+      },
+      "totals": {
+        "correct": 1397,
+        "decisions": 2240,
+        "incorrect_negatives": 386,
+        "simulator_false_confirmed": 260,
+        "unsupported_confirmations": 457
+      }
+    }
+  },
+  "seed": 1301
+}

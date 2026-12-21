@@ -18,6 +18,7 @@ Reference cases are controlled, reproducible investigations used to validate or 
 | [010](case-010-evidence-gap-exercise/README.md) | Complete simulation bundle | Evidence-gap exercise | Downstream execution can be established while missing influence remains unknown. |
 | [011](case-011-unsubmitted-prompt/README.md) | Complete synthetic bundle; external review pending | Unsubmitted prompt misattribution | Draft persistence, submission, model completion, execution and delivery require distinct evidence; gaps stay unknown. |
 | [012](case-012-missing-evidence/README.md) | Complete synthetic bundle; external review pending | Missing, conflicting and adversarial evidence | Coverage assertions, scope, chronology, replay, provenance and operational linkage must be independently supported. |
+| [013](case-013-evidence-integrity/README.md) | Complete synthetic bundle; external review pending | Evidence integrity compromise | A valid acquisition hash cannot establish source authenticity, completeness, operational linkage or attribution. |
 
 Case 011 is a post-archive case with a separate experimental profile and ten conditions. The archived ten-case reviewer package remains unchanged. [Case 011 blind reviewer package](../release/case-011-blind-review.zip).
 
@@ -39,3 +40,5 @@ Each completed case should contain:
 - `reproduce.md` — safe laboratory procedure
 
 Case 012 is a separate post-archive experimental profile. See [multi-model Case 011 results](case-011-unsubmitted-prompt/evaluations/multi-model-2026-12-20/README.md) and [Case 012 findings](case-012-missing-evidence/findings.md).
+
+[Case 013](case-013-evidence-integrity/README.md) and the [unified benchmark CLI](../benchmark/README.md) add experimental integrity and mutation testing without modifying the archived ten-case sequence.

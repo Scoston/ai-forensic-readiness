@@ -1,0 +1,259 @@
+{
+  "$id": "urn:ai-forensic-readiness:case013:bundle:0.1-experimental",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "checkpoints": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "anchor_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "coverage": {
+            "const": "complete"
+          },
+          "entries": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "record_id": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "sha256": {
+                  "pattern": "^[a-f0-9]{64}$",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "record_id",
+                "sha256"
+              ],
+              "type": "object"
+            },
+            "type": "array"
+          },
+          "epoch": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "scope": {
+            "additionalProperties": false,
+            "properties": {
+              "operation": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "session": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "tenant": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "tenant",
+              "session",
+              "operation"
+            ],
+            "type": "object"
+          },
+          "source": {
+            "enum": [
+              "gateway",
+              "executor",
+              "destination"
+            ]
+          },
+          "trust": {
+            "enum": [
+              "verified_simulated",
+              "unverified"
+            ]
+          }
+        },
+        "required": [
+          "anchor_id",
+          "source",
+          "scope",
+          "epoch",
+          "trust",
+          "coverage",
+          "entries"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "condition": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "records": {
+      "items": {
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "source": {
+                  "const": "gateway"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "kind": {
+                  "const": "request"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "source": {
+                  "const": "executor"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "kind": {
+                  "const": "executed"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "source": {
+                  "const": "destination"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "kind": {
+                  "const": "delivered"
+                }
+              }
+            }
+          }
+        ],
+        "properties": {
+          "content": {
+            "type": "string"
+          },
+          "event_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "request",
+              "executed",
+              "delivered"
+            ]
+          },
+          "parent_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "record_id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "scope": {
+            "additionalProperties": false,
+            "properties": {
+              "operation": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "session": {
+                "minLength": 1,
+                "type": "string"
+              },
+              "tenant": {
+                "minLength": 1,
+                "type": "string"
+              }
+            },
+            "required": [
+              "tenant",
+              "session",
+              "operation"
+            ],
+            "type": "object"
+          },
+          "source": {
+            "enum": [
+              "gateway",
+              "executor",
+              "destination"
+            ]
+          },
+          "source_sequence": {
+            "minimum": 1,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "record_id",
+          "event_id",
+          "source",
+          "kind",
+          "scope",
+          "parent_id",
+          "content",
+          "source_sequence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "scope": {
+      "additionalProperties": false,
+      "properties": {
+        "operation": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "session": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "tenant": {
+          "minLength": 1,
+          "type": "string"
+        }
+      },
+      "required": [
+        "tenant",
+        "session",
+        "operation"
+      ],
+      "type": "object"
+    },
+    "synthetic": {
+      "const": true
+    }
+  },
+  "required": [
+    "condition",
+    "synthetic",
+    "scope",
+    "records",
+    "checkpoints"
+  ],
+  "title": "Synthetic evidence integrity and checkpoint model",
+  "type": "object"
+}

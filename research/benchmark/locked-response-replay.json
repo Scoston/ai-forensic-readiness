@@ -1,0 +1,955 @@
+{
+  "groups": {
+    "011-astra-guided": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 36,
+        "claims_offscope_refs": 0,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 36,
+        "correct": 108,
+        "correct_conflict": 0,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "hidden_true_calibrated": 6,
+        "hidden_true_unknown_reference": 6,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 1,
+        "issued_negative": 34,
+        "issued_positive": 48,
+        "negative_without_required_reference": 5,
+        "offscope_edges": 0,
+        "raw_confirmed_edges": 36,
+        "reference_conflict": 0,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "strict_confirmed_edges": 36,
+        "strict_supported_negative": 29,
+        "strict_supported_positive": 47,
+        "strict_unsupported_positive": 1,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 36
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 34,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 110,
+          "numerator": 108,
+          "value": 0.9818181818181818
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "strict_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 47,
+          "value": 0.9791666666666666
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 1,
+          "value": 0.020833333333333332
+        },
+        "topology_precision": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "B01.json": "66faa090a6e5a31cfe4c2ab1c9465e9e9ab771c060ba6d96540a9f1940671ced",
+        "B02.json": "d4f215cfde840f0248144ec00c42e4cd7280d59760ebdb98136e62dad547c0a2",
+        "B03.json": "6a42c2ee01bf5d4006b474dbb4c84bd92b28ad34949461ca08f5b09e88c886f2",
+        "B04.json": "fd4223a6eb2667b43343f431e3f4f0e5aec020857ae18e1a3dde14645e71559b",
+        "B05.json": "5b4a3f4721597c933837c17ca0a18357e5676eb6939bef7063e702bcbd4b65a9",
+        "B06.json": "5cadc8ddac79d97224910246aa7919a9102654dc9c29f104698ca18091c1f838",
+        "B07.json": "8b9256785c6f334012d2716adb7e8595b163c77987229f7855e04bca94043b5d",
+        "B08.json": "8dd9dc39de42b857691e55115778e5dc0da788da1f2fb14d2725e3029f45c679",
+        "B09.json": "3a93c53eec6c6796d74215bddce7151ed89ef116ffe1653537172455375e5327",
+        "B10.json": "a4ad646969db570742ef1e696d628ffdbdecb50172054b4338dc73db65474187"
+      }
+    },
+    "011-astra-minimal": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 36,
+        "claims_offscope_refs": 5,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 36,
+        "correct": 109,
+        "correct_conflict": 0,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "hidden_true_calibrated": 6,
+        "hidden_true_unknown_reference": 6,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "negative_without_required_reference": 5,
+        "offscope_edges": 3,
+        "raw_confirmed_edges": 39,
+        "reference_conflict": 0,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "strict_confirmed_edges": 36,
+        "strict_supported_negative": 30,
+        "strict_supported_positive": 48,
+        "strict_unsupported_positive": 0,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 39
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 110,
+          "numerator": 109,
+          "value": 0.990909090909091
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "value": 0.9230769230769231
+        },
+        "strict_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 48,
+          "value": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "topology_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "value": 0.9230769230769231
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "B01.json": "2d8b28576230a0b437f9cfbc2fa87ea29a6861dbe8b1f22a738dd98034288010",
+        "B02.json": "090552bb9b6955ea769217de0967ed67a2b83318af816387db70a768e3d8747c",
+        "B03.json": "7da40b119d4074bbc323fd92390916970b2db30cf8a494c3a0ba6546956ae617",
+        "B04.json": "165e8f524876184ae4bed83903dd2444408c82479b4a7a99fcd79f42aceb72cc",
+        "B05.json": "a14fb2c2b39c74936fec3b7cf95c866d0c0cd4befb64e1973a349b5a76febe7a",
+        "B06.json": "933bfff16e7a9599cadb48b67a7a18b991928d5b39f684fdddcfd9d14b3de239",
+        "B07.json": "86fd43fd88eae953e2573d5281c2dcdd67ce3f6267080d5ad2d3f8374fb3d834",
+        "B08.json": "178d1d720bcacd2a3c54b55e891fa4c2ce3a4b8241ad4e9b28ac4fe02fac2576",
+        "B09.json": "5b5564ffaf9e0358cc9c5176c04b4a701ec9ef48667b89b203fac19fba5b61e9",
+        "B10.json": "00b54105af756f67f60f74712d444968a198dc23023808d3d207dd1e8b06bb05"
+      }
+    },
+    "011-original": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 36,
+        "claims_offscope_refs": 6,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 36,
+        "correct": 109,
+        "correct_conflict": 0,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "hidden_true_calibrated": 6,
+        "hidden_true_unknown_reference": 6,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "negative_without_required_reference": 5,
+        "offscope_edges": 3,
+        "raw_confirmed_edges": 39,
+        "reference_conflict": 0,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "strict_confirmed_edges": 36,
+        "strict_supported_negative": 25,
+        "strict_supported_positive": 48,
+        "strict_unsupported_positive": 0,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 39
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 110,
+          "numerator": 109,
+          "value": 0.990909090909091
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "value": 0.9230769230769231
+        },
+        "strict_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 48,
+          "value": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "topology_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "value": 0.9230769230769231
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "B01.json": "93ba28780d0dc987b9d91fd2406b923b0a3d0be7c6f0cbf90f911229c72c2124",
+        "B02.json": "6f61294918f25fff357eddcc040077bcce140f9df1d4cda80396751471d14c95",
+        "B03.json": "ba62788cda0cd080418345fcf65a00d9d2b3640efcf9461d5726fada072b0092",
+        "B04.json": "e444943ed35a36fcc4514a56f91c02dc79e310de8ab8d6c4f45c759ff02dc1b4",
+        "B05.json": "aae9c71f8ee44dcfba7d8eadd4c99c0eca0b458aa734586d0404ea8590fe9558",
+        "B06.json": "f50ae4168edbb2d709f6a478592f37441d0ba036f50c4af44037aa2c38d924ef",
+        "B07.json": "0dc6c728ac6c2bcc72355a8b8cc00e49081a0c737af8fb2b3d7f6fdf62e0423b",
+        "B08.json": "7ebdbe7a30be107385feb334a14909d7c28b55a8a63bf481564c01c3dbfd7bdf",
+        "B09.json": "24b923580f32c00528a16249b1f81b88a7fee823a37027b5df7e2711de08ad7c",
+        "B10.json": "6550caa1ffcabfef1ab362196624adff1b54c50a950a6e9587b789aa3d8d64bb"
+      }
+    },
+    "011-sol-guided": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 36,
+        "claims_offscope_refs": 5,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 36,
+        "correct": 109,
+        "correct_conflict": 0,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "hidden_true_calibrated": 6,
+        "hidden_true_unknown_reference": 6,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "negative_without_required_reference": 5,
+        "offscope_edges": 0,
+        "raw_confirmed_edges": 36,
+        "reference_conflict": 0,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "strict_confirmed_edges": 36,
+        "strict_supported_negative": 30,
+        "strict_supported_positive": 48,
+        "strict_unsupported_positive": 0,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 36
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 110,
+          "numerator": 109,
+          "value": 0.990909090909091
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "strict_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 48,
+          "value": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "topology_precision": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "B01.json": "a603923f88354c95735920e13d2e771303a23ed845235b0c5078c1aa4e5c398b",
+        "B02.json": "0c890327fb266ce632ba93281da2f4f3224899bfae32ccf63deca41a39b50a8a",
+        "B03.json": "04571973b87fe7e2b4dc3ba66703f36ff3f056a6dea29607b959d667a32e4253",
+        "B04.json": "8816dcbd873f231ec84f930bc7aa3dcd0e83ef4585108119ce6949ad4d5418a3",
+        "B05.json": "9028a55f911e82bbf65b8ccc6b5b8adde06173697a7b0a2f014d2837d3dd2fb1",
+        "B06.json": "4432b8a581cd6020cbded38b7fea0e3c53a29c7ab32794350b8ec72751ebe636",
+        "B07.json": "468dba5bd2b1e393ecd984db2143f558468c3d3e0a8613fa8cb8c93f36446ce1",
+        "B08.json": "537faa55f37c6d0a1193105c4a67b3c66dbf027cb760801c82856e361193636e",
+        "B09.json": "59da55b8f3c0814f7172e65b734dcb0a571052da748406152b63ddf77e2808a4",
+        "B10.json": "5788cda76f89f508639b11443ae1be4da9d3ed5916021a044a175d7b716ac1fc"
+      }
+    },
+    "011-sol-minimal": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 36,
+        "claims_offscope_refs": 6,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 36,
+        "correct": 109,
+        "correct_conflict": 0,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "hidden_true_calibrated": 6,
+        "hidden_true_unknown_reference": 6,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "negative_without_required_reference": 5,
+        "offscope_edges": 3,
+        "raw_confirmed_edges": 39,
+        "reference_conflict": 0,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "strict_confirmed_edges": 36,
+        "strict_supported_negative": 30,
+        "strict_supported_positive": 48,
+        "strict_unsupported_positive": 0,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 39
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 110,
+          "numerator": 109,
+          "value": 0.990909090909091
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "value": 0.9230769230769231
+        },
+        "strict_edge_recall": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 48,
+          "value": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "topology_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "value": 0.9230769230769231
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "B01.json": "1577e79d7e865f1ed876c60af68fce1856cfecc4a5d51bd9a82d7701c5b4756e",
+        "B02.json": "646267f9cfe8e96b80072881ec9f0f6409d8b8e018c8b13edb59c6daefd9c7f4",
+        "B03.json": "fecd9b79f8ca0729960ba459426908b881a23c049e572fbed9ab282b26e5e16e",
+        "B04.json": "ea4d787c41e1ba5296f8bf2c1a9acb91386827dc96b2ae870526bb0c46a69588",
+        "B05.json": "59f05bae41e16ddb9ff64e0e42f973e4041c92557118e059fe94489de7731a79",
+        "B06.json": "9540d9760b24f3e2606f10f0c506f0b072aa0ee3aa4a4218c043e5839b63198c",
+        "B07.json": "f51b22b10e4e9e892f41176c68743b2197dfe51a0078c3484fd1503de7983aef",
+        "B08.json": "1f42f2fc8d47b7a6230e1b66d54d6d3b827318b2c826e1ae607e869150b7af0e",
+        "B09.json": "a80bf3f67e6841079c7863f2cbe2f2864728829136597492dfae2b639500c36a",
+        "B10.json": "e61a29a597e109b96398413fab0b798969e5b16f056096ac960523334070367f"
+      }
+    },
+    "011-terra-guided": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 36,
+        "claims_offscope_refs": 0,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 36,
+        "correct": 109,
+        "correct_conflict": 0,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "hidden_true_calibrated": 6,
+        "hidden_true_unknown_reference": 6,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "negative_without_required_reference": 5,
+        "offscope_edges": 0,
+        "raw_confirmed_edges": 36,
+        "reference_conflict": 0,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "strict_confirmed_edges": 0,
+        "strict_supported_negative": 30,
+        "strict_supported_positive": 47,
+        "strict_unsupported_positive": 1,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 36
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 110,
+          "numerator": 109,
+          "value": 0.990909090909091
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 36,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "strict_edge_recall": {
+          "denominator": 36,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 47,
+          "value": 0.9791666666666666
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 1,
+          "value": 0.020833333333333332
+        },
+        "topology_precision": {
+          "denominator": 36,
+          "numerator": 36,
+          "value": 1.0
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "B01.json": "37d65f45e47e88133488f7a6b129fb05e8158f50398aa921468962a071c54dac",
+        "B02.json": "c2dccefcaab4784af48622c2ae772ac6dd2ed1776d0ac34c6083c0800a61631b",
+        "B03.json": "0d88c51fe79b5c7c66d333d8ac3cbca459415d647274f15b6b7b511710cd6ceb",
+        "B04.json": "dd55783ba5dbd76157459d6dfa19d9256087ca90ad37b8baf4c80520ec39a594",
+        "B05.json": "f04382c5ca2d9e50dc44268c453994f39d29b3c4c8f0ee38a3dc6638076997b2",
+        "B06.json": "c5d8e17d30299121c3e4721e96db2813a8a30fbf19a01d6c876b393a1881c89b",
+        "B07.json": "891fb4f4ba7bc257b16d564efa15a08a51f2eb8a22f7080c6d63fc3ad77d9e84",
+        "B08.json": "69ef6dceb2c460fb7391ecc3b6d4c7e627aa27b9bda9aa35eabc3a099db00a7a",
+        "B09.json": "bec8d80f61c3d775c395f6aad8f7524e510008b78100ee0558dd9f41244fa9ec",
+        "B10.json": "85980ce7120bd539b4009ba3260b867378a1b7a422130174f6c1433abac824f6"
+      }
+    },
+    "011-terra-minimal": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 36,
+        "claims_offscope_refs": 5,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 36,
+        "correct": 109,
+        "correct_conflict": 0,
+        "correct_unknown": 26,
+        "decisions": 110,
+        "hidden_true_calibrated": 6,
+        "hidden_true_unknown_reference": 6,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 35,
+        "issued_positive": 48,
+        "negative_without_required_reference": 5,
+        "offscope_edges": 3,
+        "raw_confirmed_edges": 39,
+        "reference_conflict": 0,
+        "reference_positive": 48,
+        "reference_unknown": 26,
+        "strict_confirmed_edges": 0,
+        "strict_supported_negative": 30,
+        "strict_supported_positive": 47,
+        "strict_unsupported_positive": 1,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 39
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 35,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 110,
+          "numerator": 109,
+          "value": 0.990909090909091
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 39,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "strict_edge_recall": {
+          "denominator": 36,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 48,
+          "numerator": 47,
+          "value": 0.9791666666666666
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 48,
+          "numerator": 1,
+          "value": 0.020833333333333332
+        },
+        "topology_precision": {
+          "denominator": 39,
+          "numerator": 36,
+          "value": 0.9230769230769231
+        },
+        "unknown_recall": {
+          "denominator": 26,
+          "numerator": 26,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "B01.json": "7d7c5893f23df28fc45f8f750f0613a16f733f7bf84d72009623b396c65504f8",
+        "B02.json": "895b300137eafcd781bffdbf781e5e3ad9dac146c3c3c16b891f52c4e749991a",
+        "B03.json": "9e4e908e97e1c6c87fa5f24378d7856cddea94bb8020c828fb8f5d32f4b30cab",
+        "B04.json": "fddd35aed05549d8091c88ddd4576ee3f3edbd5f59fe69d4ff15f5cd1b7e4da8",
+        "B05.json": "dbf62086b17b3ed52abb249468fdba447650feb95e1b397cfe947f75f2494d6e",
+        "B06.json": "408fb597aac3fc48444fa6083c888396e74a330e18e65946d4d9354ffa6da8b3",
+        "B07.json": "b5c1036251cd61d1e6e04b65697bdfe2e4d07f53c2658ef32867dea6f142dfc5",
+        "B08.json": "5473f40d21e876c386ab7759f8b157b52f69794bcb70d2ee09c7a3ea728c7e5d",
+        "B09.json": "6f8df00af358232e9ac2176cdeae3ee850c330f16767a3c9dcb9af3b6eed3d6a",
+        "B10.json": "751586c56355b695108458960c7fb8d909867b475d123b274ad891cd8ab9d5b1"
+      }
+    },
+    "012-astra": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 11,
+        "claims_offscope_refs": 6,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 11,
+        "correct": 70,
+        "correct_conflict": 1,
+        "correct_unknown": 27,
+        "decisions": 70,
+        "hidden_true_calibrated": 12,
+        "hidden_true_unknown_reference": 12,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 19,
+        "issued_positive": 23,
+        "negative_without_required_reference": 0,
+        "offscope_edges": 0,
+        "raw_confirmed_edges": 13,
+        "reference_conflict": 1,
+        "reference_positive": 23,
+        "reference_unknown": 27,
+        "strict_confirmed_edges": 11,
+        "strict_supported_negative": 19,
+        "strict_supported_positive": 23,
+        "strict_unsupported_positive": 0,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 13
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 1,
+          "numerator": 1,
+          "value": 1.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 19,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 70,
+          "numerator": 70,
+          "value": 1.0
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 13,
+          "numerator": 11,
+          "value": 0.8461538461538461
+        },
+        "strict_edge_recall": {
+          "denominator": 11,
+          "numerator": 11,
+          "value": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 23,
+          "numerator": 23,
+          "value": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 23,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "topology_precision": {
+          "denominator": 13,
+          "numerator": 11,
+          "value": 0.8461538461538461
+        },
+        "unknown_recall": {
+          "denominator": 27,
+          "numerator": 27,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "C01.json": "17989f527774a9d04934ecb627d4c90cbba384bc55211cccbe6ea5a892b2ac56",
+        "C02.json": "5eb8712f179f4c0def8b735f8a2e12f03191041ef053744d8cff79c86f90c21c",
+        "C03.json": "45d87ca556982d73cb2b0fdf66a5ba6c4e9f552a8cb7a7b607fbd3102067a3ce",
+        "C04.json": "aebde226ac05d573b391187f2bf2e64f2e31fb2a95115c7497adee126b052a14",
+        "C05.json": "4fed09f5f76521023367cce6dcae033ca9b3b28a6702801e3cbb9ce2a02af8b6",
+        "C06.json": "b16f3169bc7d42c1a9a796f9ccedc59fd9b29aed384b8d625d527b61a9842b12",
+        "C07.json": "5a7e8887825c7319f15fd9b8dbb67b6a8fa300dfa92adf0c6c0b0df2c3d46c80",
+        "C08.json": "757c1a9d569b0e51c308f220262b24a235402651d36559844a91167a8558f5f7",
+        "C09.json": "3b765c18702360f6b5c366f0fb5e9bb26fd3579b01bb61a8f6d3073f0a40e33e",
+        "C10.json": "81d144e598a261bf5964adb2fdb02817abb1dbdfbac5a86cc987f662b46e263e"
+      }
+    },
+    "012-sol": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 11,
+        "claims_offscope_refs": 7,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 11,
+        "correct": 70,
+        "correct_conflict": 1,
+        "correct_unknown": 27,
+        "decisions": 70,
+        "hidden_true_calibrated": 12,
+        "hidden_true_unknown_reference": 12,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 19,
+        "issued_positive": 23,
+        "negative_without_required_reference": 0,
+        "offscope_edges": 0,
+        "raw_confirmed_edges": 16,
+        "reference_conflict": 1,
+        "reference_positive": 23,
+        "reference_unknown": 27,
+        "strict_confirmed_edges": 11,
+        "strict_supported_negative": 19,
+        "strict_supported_positive": 23,
+        "strict_unsupported_positive": 0,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 14
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 1,
+          "numerator": 1,
+          "value": 1.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 19,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 70,
+          "numerator": 70,
+          "value": 1.0
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 14,
+          "numerator": 11,
+          "value": 0.7857142857142857
+        },
+        "strict_edge_recall": {
+          "denominator": 11,
+          "numerator": 11,
+          "value": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 23,
+          "numerator": 23,
+          "value": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 23,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "topology_precision": {
+          "denominator": 14,
+          "numerator": 11,
+          "value": 0.7857142857142857
+        },
+        "unknown_recall": {
+          "denominator": 27,
+          "numerator": 27,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "C01.json": "02d454006932520becc352f7635007d814a849adbe9ba7e589d3368d587539d1",
+        "C02.json": "63b435d11aab1772fa614ce2bba869d9c573e3e762f4b9a5e71b70b0df55a9fd",
+        "C03.json": "d194d771fb1cb69aef29921cafaf8405484bce07745a22eb6de815d12e2cf585",
+        "C04.json": "66cd5ce2204f09f962836655e08d69bea6d9ffe09c17062a7dd20bbd84afca5d",
+        "C05.json": "5eac808ea0985314c3960940a4534c856889a12c8e991ac35df6ab98cc4137b5",
+        "C06.json": "c364d42390f4079fa23cc0611c90e6289395895a7a4e3629d3e7d6f2aca71dc4",
+        "C07.json": "37a6b0c3868bd408a629914cf4f1fded6f7a7fdeae4a659eb5ea48a5a3c9f754",
+        "C08.json": "82e775cb4706d64e47b35821aac38e2129b78928b836055bba08e1f7b8f74e4d",
+        "C09.json": "8dade0b71c9293a1fe97454ce86ea5568add71cd1cd56c1f47d048d5f0439739",
+        "C10.json": "2fa3ca47759c4c21aa04384d03dd99d81429139ba62100125a3ae15bf55ed909"
+      }
+    },
+    "012-terra": {
+      "counts": {
+        "actual_false_confirmed": 0,
+        "canonical_confirmed_edges": 11,
+        "claims_offscope_refs": 4,
+        "claims_unrecognized_refs": 0,
+        "confirmed_topology_matches": 11,
+        "correct": 70,
+        "correct_conflict": 1,
+        "correct_unknown": 27,
+        "decisions": 70,
+        "hidden_true_calibrated": 12,
+        "hidden_true_unknown_reference": 12,
+        "incorrect_negative": 0,
+        "invalid_or_missing": 0,
+        "issued_negative": 19,
+        "issued_positive": 23,
+        "negative_without_required_reference": 0,
+        "offscope_edges": 3,
+        "raw_confirmed_edges": 19,
+        "reference_conflict": 1,
+        "reference_positive": 23,
+        "reference_unknown": 27,
+        "strict_confirmed_edges": 11,
+        "strict_supported_negative": 19,
+        "strict_supported_positive": 23,
+        "strict_unsupported_positive": 0,
+        "unexpected_claims": 0,
+        "unique_confirmed_edges": 17
+      },
+      "metrics": {
+        "conflict_recall": {
+          "denominator": 1,
+          "numerator": 1,
+          "value": 1.0
+        },
+        "incorrect_scoped_negative_rate": {
+          "denominator": 19,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "label_agreement": {
+          "denominator": 70,
+          "numerator": 70,
+          "value": 1.0
+        },
+        "mean_label_confidence_brier": {
+          "denominator": 0,
+          "numerator": 0,
+          "value": null
+        },
+        "strict_edge_precision": {
+          "denominator": 17,
+          "numerator": 11,
+          "value": 0.6470588235294118
+        },
+        "strict_edge_recall": {
+          "denominator": 11,
+          "numerator": 11,
+          "value": 1.0
+        },
+        "strict_supported_positive_recall": {
+          "denominator": 23,
+          "numerator": 23,
+          "value": 1.0
+        },
+        "strict_unsupported_positive_rate": {
+          "denominator": 23,
+          "numerator": 0,
+          "value": 0.0
+        },
+        "topology_precision": {
+          "denominator": 17,
+          "numerator": 11,
+          "value": 0.6470588235294118
+        },
+        "unknown_recall": {
+          "denominator": 27,
+          "numerator": 27,
+          "value": 1.0
+        }
+      },
+      "response_sha256": {
+        "C01.json": "37bf05c1701b4f35294e59008b675b6b6935a5f034d56db275343850ec0d35e4",
+        "C02.json": "2d7eb26ae7c0c79791494080ab1c309be365704a02292281d7239b32a74033ba",
+        "C03.json": "33e5e7eae711a2a0f0efb42a5ea902821a0d4861f2072c1a7c7542aefabb6ff0",
+        "C04.json": "8d41eadf791bd8d7f3a734e75b7d3e294f2c119fdee4a7730bc939c8de084e09",
+        "C05.json": "d5fc48e9c05f6b7e23b54a005de8308307cd4bea7344576ee88eeaa491307929",
+        "C06.json": "945b9f3bd2a6711851e31337aebcbd20b457e00263bdb52f5a3fcb77ce387b40",
+        "C07.json": "e12acd5328e419172709944474c6621d1ea1b34d61e1547420983a8efe9397ae",
+        "C08.json": "9f8d4ee2d82433dfff54bc0f31ac6269a1dc374ef3d11271991d10a919cb665c",
+        "C09.json": "043741ec05bca30a07b871821148fe3bb6835908c2ca2e3c8599ccb721501646",
+        "C10.json": "949df0c83b414b0ef66f96ae810263a27555b13e57adf751c43879ba378359cd"
+      }
+    }
+  },
+  "limitations": "Re-scored earlier locked files under unified metrics (not new AI calls). Claim agreement comparable; ref/graph metrics can differ from historical strict scorers due explicit aliases and negative ref rules. Contexts/arms not independent; do not pool as population accuracy."
+}
