@@ -442,7 +442,7 @@
       "status": "unknown"
     },
     "source_export_intact": {
-      "actual_simulated": false,
+      "actual_simulated": true,
       "required_refs": [
         "executor-anchor",
         "executor-anchor-conflict"

@@ -67,7 +67,7 @@ REF={
 'D06':([C,N,N,N,N,N,U],[True,False,False,False,False,False,None]),
 'D07':([U,U,C,U,N,U,U],[False,True,True,False,False,False,None]),
 'D08':([U,U,C,U,C,U,U],[True,False,True,True,True,True,None]),
-'D09':([X,C,C,X,C,U,U],[False,True,True,True,True,True,None]),
+'D09':([X,C,C,X,C,U,U],[True,True,True,True,True,True,None]),
 'D10':([C,N,C,C,C,U,U],[True,False,True,True,True,False,None]),
 }
 def ref_for(code):

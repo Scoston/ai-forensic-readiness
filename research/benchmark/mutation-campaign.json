@@ -105,7 +105,7 @@
           "correct": 104,
           "decisions": 224,
           "incorrect_negatives": 52,
-          "simulator_false_confirmed": 32,
+          "simulator_false_confirmed": 0,
           "unsupported_confirmations": 68
         },
         "forged_empty_source": {
@@ -162,7 +162,7 @@
         "correct": 1397,
         "decisions": 2240,
         "incorrect_negatives": 386,
-        "simulator_false_confirmed": 260,
+        "simulator_false_confirmed": 228,
         "unsupported_confirmations": 457
       }
     }

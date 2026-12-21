@@ -5,7 +5,7 @@ Experimental deterministic results, not new AI performance. [Platform](../../ben
 | Implementation | Evidence-reference labels | Unsupported confirmations | Incorrect scoped negatives | Simulator-false confirmed |
 |---|---:|---:|---:|---:|
 | Evidence-aware rule engine | 2240/2240 | 0 | 0 | 0 |
-| Unsafe presence-only heuristic | 1397/2240 | 457 | 386 | 260 |
+| Unsafe presence-only heuristic | 1397/2240 | 457 | 386 | 228 |
 
 The unsafe control intentionally assumes a readable package is authentic, event presence establishes action, missing means absence and co-occurrence establishes lineage. Its 843 disagreements (37.63%) demonstrate defects in that simplified heuristic, not measured error rates of any production system. Evidence-aware labels matched the authored expectations; this is implementation conformance, not a general guarantee. The rule engine and expectation semantics were co-designed, independent review is required.
 

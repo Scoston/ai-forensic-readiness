@@ -46,7 +46,7 @@ def generate(seed=1301,per_family=32,root=ROOT):
                     alt['anchor_id']=target+'-anchor-conflict';b['checkpoints'].append(alt)
                 expected[STAGES[i]]=X if family=='conflicting_checkpoint' else U
                 expected.update(source_export_intact=X if family=='conflicting_checkpoint' else U,integrity_anomaly=C if family=='conflicting_checkpoint' else U)
-                if family=='conflicting_checkpoint':actual.update(source_export_intact=False,integrity_anomaly=True)
+                if family=='conflicting_checkpoint':actual.update(integrity_anomaly=True) # underlying collected rows still intact; anchor disagreement is the anomaly
             elif family=='scope_collision':
                 # An authenticated independent contextual record (same operation, other tenant)
                 # is included in export inventory; no target event is created.

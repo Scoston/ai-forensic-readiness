@@ -16,3 +16,5 @@ Fictional gateway, executor and destination exports are collected for one operat
 | D10 | Authentic but substituted/missing parent ID | Action independently corroborated; lineage unknown |
 
 The seven labels evaluate two integrity claims, three action observations, lineage and human attribution. Hidden world status is not the evidence reference. Checkpoint conflict indicates disagreement, not which source is genuine. A positive simulated integrity anomaly is not a claim of malicious tampering. This is a restricted synthetic model, not a system for authenticating arbitrary forensic data.
+
+In D09 the underlying acquired executor rows are unchanged relative to the original simulated source, but a second contradictory checkpoint is supplied. Thus hidden source integrity is true while the evidence integrity assessment is conflicted; the comparison anomaly is true. The analyst cannot know which modeled assertion is trustworthy.
