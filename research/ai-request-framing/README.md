@@ -2,7 +2,9 @@
 
 Stephen Coston Jr. • AI Forensic Readiness • Study protocol v0.1 • 26 December 2026
 
-**Proposed randomized experiment.** No participants, recruitment, ethics determination, registration or human findings are claimed. Synthetic tests check software behavior only. This is a companion to the [investigation benchmark](https://github.com/Scoston/ai-forensic-readiness/tree/main/benchmark), separate from the archived v0.2 report and Cases 011–013.
+[Zenodo archive for protocol v0.1 · 10.5281/zenodo.25660573](https://doi.org/10.5281/zenodo.25660573)
+
+**Proposed randomized experiment.** No participants, recruitment, ethics determination, study preregistration or human findings are claimed. Synthetic tests check software behavior only. This is a companion to the [investigation benchmark](https://github.com/Scoston/ai-forensic-readiness/tree/main/benchmark), separate from the archived v0.2 report and Cases 011–013.
 
 ## Why measure a policy exception?
 
