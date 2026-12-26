@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this study protocol and the commit used."
+title: "Does urgency in an AI investigator’s request change access decisions?"
+version: "0.1"
+date-released: "2026-12-26"
+authors:
+  - family-names: "Coston Jr."
+    given-names: "Stephen"
+url: "https://github.com/Scoston/ai-forensic-readiness/tree/main/research/ai-request-framing"
